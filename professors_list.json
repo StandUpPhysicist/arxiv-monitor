@@ -4108,6 +4108,17 @@
     "last_seen": "2026-08-13"
   },
   {
+    "name": "Clément Virally",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "CFT",
+      "String Theory"
+    ],
+    "count": 4,
+    "last_seen": "2026-11-30"
+  },
+  {
     "name": "Cong Zhang",
     "institution": "",
     "topics": [
@@ -5301,6 +5312,17 @@
     ],
     "count": 4,
     "last_seen": "2026-11-13"
+  },
+  {
+    "name": "Shai M. Chester",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "CFT",
+      "String Theory"
+    ],
+    "count": 4,
+    "last_seen": "2026-11-30"
   },
   {
     "name": "Shengzhi Jin",
@@ -7274,17 +7296,6 @@
     ],
     "count": 3,
     "last_seen": "2026-11-12"
-  },
-  {
-    "name": "Clément Virally",
-    "institution": "",
-    "topics": [
-      "AdS/CFT",
-      "CFT",
-      "String Theory"
-    ],
-    "count": 3,
-    "last_seen": "2026-11-07"
   },
   {
     "name": "Colin Rylands",
@@ -11314,6 +11325,17 @@
     "last_seen": "2026-11-06"
   },
   {
+    "name": "Niklas Beisert",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "CFT",
+      "String Theory"
+    ],
+    "count": 3,
+    "last_seen": "2026-11-30"
+  },
+  {
     "name": "Niko Jokela",
     "institution": "",
     "topics": [
@@ -12648,17 +12670,6 @@
     ],
     "count": 3,
     "last_seen": "2026-11-20"
-  },
-  {
-    "name": "Shai M. Chester",
-    "institution": "",
-    "topics": [
-      "AdS/CFT",
-      "CFT",
-      "String Theory"
-    ],
-    "count": 3,
-    "last_seen": "2026-09-28"
   },
   {
     "name": "Shao-Chen Ho",
@@ -14135,6 +14146,18 @@
     ],
     "count": 3,
     "last_seen": "2026-11-20"
+  },
+  {
+    "name": "Xuao Zhang",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "CFT",
+      "Quantum Gravity",
+      "String Theory"
+    ],
+    "count": 3,
+    "last_seen": "2026-11-30"
   },
   {
     "name": "Xue-Ke Song",
@@ -22410,17 +22433,6 @@
     "last_seen": "2026-10-01"
   },
   {
-    "name": "Niklas Beisert",
-    "institution": "",
-    "topics": [
-      "AdS/CFT",
-      "CFT",
-      "String Theory"
-    ],
-    "count": 2,
-    "last_seen": "2026-10-08"
-  },
-  {
     "name": "Nikolaos Tetradis",
     "institution": "",
     "topics": [
@@ -25813,16 +25825,6 @@
     "last_seen": "2026-10-08"
   },
   {
-    "name": "Xuao Zhang",
-    "institution": "",
-    "topics": [
-      "AdS/CFT",
-      "Quantum Gravity"
-    ],
-    "count": 2,
-    "last_seen": "2026-10-22"
-  },
-  {
     "name": "Xuwei Zhang",
     "institution": "",
     "topics": [
@@ -26949,6 +26951,16 @@
     "last_seen": "2026-11-10"
   },
   {
+    "name": "Bao-Duy Le",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "Entanglement & Geometry"
+    ],
+    "count": 1,
+    "last_seen": "2026-11-30"
+  },
+  {
     "name": "Behzad Eslam Panah",
     "institution": "",
     "topics": [
@@ -27265,6 +27277,17 @@
     ],
     "count": 1,
     "last_seen": "2026-09-28"
+  },
+  {
+    "name": "Danilo Lučić",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "CFT",
+      "String Theory"
+    ],
+    "count": 1,
+    "last_seen": "2026-11-30"
   },
   {
     "name": "David Andriot",
@@ -29318,6 +29341,16 @@
     "last_seen": "2026-10-06"
   },
   {
+    "name": "Rishi Mouland",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "CFT"
+    ],
+    "count": 1,
+    "last_seen": "2026-11-30"
+  },
+  {
     "name": "Roberto A. Sussman",
     "institution": "",
     "topics": [
@@ -29562,6 +29595,15 @@
     ],
     "count": 1,
     "last_seen": "2026-09-28"
+  },
+  {
+    "name": "Seung-Joo Lee",
+    "institution": "",
+    "topics": [
+      "String Theory"
+    ],
+    "count": 1,
+    "last_seen": "2026-11-30"
   },
   {
     "name": "Shalabh Gautam",
