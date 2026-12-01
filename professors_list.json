@@ -80,6 +80,17 @@
     "last_seen": "2026-11-26"
   },
   {
+    "name": "Limin Zeng",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "Celestial Holography",
+      "String Theory"
+    ],
+    "count": 14,
+    "last_seen": "2026-12-01"
+  },
+  {
     "name": "Ankit Anand",
     "institution": "",
     "topics": [
@@ -104,15 +115,14 @@
     "last_seen": "2026-10-12"
   },
   {
-    "name": "Limin Zeng",
+    "name": "Jonathan A. Rebouças",
     "institution": "",
     "topics": [
-      "AdS/CFT",
-      "Celestial Holography",
-      "String Theory"
+      "Asymptotic Symmetries",
+      "Entanglement & Geometry"
     ],
     "count": 13,
-    "last_seen": "2026-11-14"
+    "last_seen": "2026-12-01"
   },
   {
     "name": "M. M. Sheikh-Jabbari",
@@ -128,6 +138,15 @@
     "last_seen": "2026-11-09"
   },
   {
+    "name": "Edson Otoniel",
+    "institution": "",
+    "topics": [
+      "Entanglement & Geometry"
+    ],
+    "count": 12,
+    "last_seen": "2026-12-01"
+  },
+  {
     "name": "Javlon Rayimbaev",
     "institution": "",
     "topics": [
@@ -139,16 +158,6 @@
     ],
     "count": 12,
     "last_seen": "2026-10-25"
-  },
-  {
-    "name": "Jonathan A. Rebouças",
-    "institution": "",
-    "topics": [
-      "Asymptotic Symmetries",
-      "Entanglement & Geometry"
-    ],
-    "count": 12,
-    "last_seen": "2026-10-23"
   },
   {
     "name": "Saeed Noori Gashti",
@@ -197,15 +206,6 @@
     "last_seen": "2026-10-23"
   },
   {
-    "name": "Edson Otoniel",
-    "institution": "",
-    "topics": [
-      "Entanglement & Geometry"
-    ],
-    "count": 11,
-    "last_seen": "2026-10-23"
-  },
-  {
     "name": "Emmanuel N. Saridakis",
     "institution": "",
     "topics": [
@@ -228,6 +228,16 @@
     ],
     "count": 11,
     "last_seen": "2026-11-09"
+  },
+  {
+    "name": "Hiroki Matsui",
+    "institution": "",
+    "topics": [
+      "Asymptotic Symmetries",
+      "Quantum Gravity"
+    ],
+    "count": 11,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Nikolay Bobev",
@@ -295,6 +305,19 @@
     "last_seen": "2026-11-01"
   },
   {
+    "name": "H. Lu",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "Asymptotic Symmetries",
+      "CFT",
+      "Geometric Gravity",
+      "String Theory"
+    ],
+    "count": 10,
+    "last_seen": "2026-12-01"
+  },
+  {
     "name": "Henry W. Lin",
     "institution": "",
     "topics": [
@@ -316,16 +339,6 @@
     ],
     "count": 10,
     "last_seen": "2026-11-28"
-  },
-  {
-    "name": "Hiroki Matsui",
-    "institution": "",
-    "topics": [
-      "Asymptotic Symmetries",
-      "Quantum Gravity"
-    ],
-    "count": 10,
-    "last_seen": "2026-10-29"
   },
   {
     "name": "Kimet Jusufi",
@@ -408,19 +421,6 @@
     ],
     "count": 9,
     "last_seen": "2026-10-22"
-  },
-  {
-    "name": "H. Lu",
-    "institution": "",
-    "topics": [
-      "AdS/CFT",
-      "Asymptotic Symmetries",
-      "CFT",
-      "Geometric Gravity",
-      "String Theory"
-    ],
-    "count": 9,
-    "last_seen": "2026-11-12"
   },
   {
     "name": "Haitang Yang",
@@ -950,6 +950,15 @@
     "last_seen": "2026-11-14"
   },
   {
+    "name": "Badis Ydri",
+    "institution": "",
+    "topics": [
+      "AdS/CFT"
+    ],
+    "count": 7,
+    "last_seen": "2026-12-01"
+  },
+  {
     "name": "Baojun Wu",
     "institution": "",
     "topics": [
@@ -1187,6 +1196,18 @@
     ],
     "count": 7,
     "last_seen": "2026-11-07"
+  },
+  {
+    "name": "Robert B. Mann",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "CFT",
+      "Entanglement & Geometry",
+      "Geometric Gravity"
+    ],
+    "count": 7,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Roberto Tateo",
@@ -1462,15 +1483,6 @@
     ],
     "count": 6,
     "last_seen": "2026-07-02"
-  },
-  {
-    "name": "Badis Ydri",
-    "institution": "",
-    "topics": [
-      "AdS/CFT"
-    ],
-    "count": 6,
-    "last_seen": "2026-06-19"
   },
   {
     "name": "Bernardo Fraiman",
@@ -2151,17 +2163,6 @@
     ],
     "count": 6,
     "last_seen": "2026-10-02"
-  },
-  {
-    "name": "Robert B. Mann",
-    "institution": "",
-    "topics": [
-      "AdS/CFT",
-      "CFT",
-      "Entanglement & Geometry"
-    ],
-    "count": 6,
-    "last_seen": "2026-11-26"
   },
   {
     "name": "S. Martins-Filho",
@@ -5120,6 +5121,16 @@
     "last_seen": "2026-09-17"
   },
   {
+    "name": "Petarpa Boonserm",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "Geometric Gravity"
+    ],
+    "count": 4,
+    "last_seen": "2026-12-01"
+  },
+  {
     "name": "Pinak Banerjee",
     "institution": "",
     "topics": [
@@ -5312,6 +5323,16 @@
     ],
     "count": 4,
     "last_seen": "2026-11-13"
+  },
+  {
+    "name": "Seyed Naseh Sajadi",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "Geometric Gravity"
+    ],
+    "count": 4,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Shai M. Chester",
@@ -5619,6 +5640,17 @@
     ],
     "count": 4,
     "last_seen": "2026-10-15"
+  },
+  {
+    "name": "Zhenbin Yang",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "CFT",
+      "Entanglement & Geometry"
+    ],
+    "count": 4,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Zhoujian Cao",
@@ -6088,6 +6120,18 @@
     "last_seen": "2026-10-11"
   },
   {
+    "name": "Alexander Zhiboedov",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "CFT",
+      "Entanglement & Geometry",
+      "String Theory"
+    ],
+    "count": 3,
+    "last_seen": "2026-12-01"
+  },
+  {
     "name": "Alexandre G. M. Schmidt",
     "institution": "",
     "topics": [
@@ -6341,6 +6385,17 @@
     ],
     "count": 3,
     "last_seen": "2026-11-01"
+  },
+  {
+    "name": "Andreas Karch",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "CFT",
+      "Entanglement & Geometry"
+    ],
+    "count": 3,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Andreas Lymperis",
@@ -10026,6 +10081,16 @@
     "last_seen": "2026-07-03"
   },
   {
+    "name": "Li-Jun Tian",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "Entanglement & Geometry"
+    ],
+    "count": 3,
+    "last_seen": "2026-12-01"
+  },
+  {
     "name": "Liang Li",
     "institution": "",
     "topics": [
@@ -10035,6 +10100,29 @@
     ],
     "count": 3,
     "last_seen": "2026-08-30"
+  },
+  {
+    "name": "Liang Ma",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "CFT",
+      "Geometric Gravity",
+      "String Theory"
+    ],
+    "count": 3,
+    "last_seen": "2026-12-01"
+  },
+  {
+    "name": "Liangyu Chen",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "CFT",
+      "Entanglement & Geometry"
+    ],
+    "count": 3,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Lijing Shao",
@@ -11648,16 +11736,6 @@
     "last_seen": "2026-07-17"
   },
   {
-    "name": "Petarpa Boonserm",
-    "institution": "",
-    "topics": [
-      "AdS/CFT",
-      "Geometric Gravity"
-    ],
-    "count": 3,
-    "last_seen": "2026-08-23"
-  },
-  {
     "name": "Petr M. Lavrov",
     "institution": "",
     "topics": [
@@ -12642,16 +12720,6 @@
     ],
     "count": 3,
     "last_seen": "2026-11-15"
-  },
-  {
-    "name": "Seyed Naseh Sajadi",
-    "institution": "",
-    "topics": [
-      "AdS/CFT",
-      "Geometric Gravity"
-    ],
-    "count": 3,
-    "last_seen": "2026-08-23"
   },
   {
     "name": "Shahid Qaisar",
@@ -14614,15 +14682,6 @@
     "last_seen": "2026-07-18"
   },
   {
-    "name": "Zhenbin Yang",
-    "institution": "",
-    "topics": [
-      "AdS/CFT"
-    ],
-    "count": 3,
-    "last_seen": "2026-07-18"
-  },
-  {
     "name": "Zhengcheng Gu",
     "institution": "",
     "topics": [
@@ -15308,16 +15367,6 @@
     "last_seen": "2026-07-25"
   },
   {
-    "name": "Alexander Zhiboedov",
-    "institution": "",
-    "topics": [
-      "CFT",
-      "String Theory"
-    ],
-    "count": 2,
-    "last_seen": "2026-08-29"
-  },
-  {
     "name": "Alexandre Homrich",
     "institution": "",
     "topics": [
@@ -15585,16 +15634,6 @@
     ],
     "count": 2,
     "last_seen": "2026-08-01"
-  },
-  {
-    "name": "Andreas Karch",
-    "institution": "",
-    "topics": [
-      "AdS/CFT",
-      "CFT"
-    ],
-    "count": 2,
-    "last_seen": "2026-09-17"
   },
   {
     "name": "Andreas Schachner",
@@ -18686,6 +18725,17 @@
     "last_seen": "2026-08-14"
   },
   {
+    "name": "Guglielmo Grimaldi",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "Entanglement & Geometry",
+      "Quantum Gravity"
+    ],
+    "count": 2,
+    "last_seen": "2026-12-01"
+  },
+  {
     "name": "Guido Da Re",
     "institution": "",
     "topics": [
@@ -20938,15 +20988,6 @@
     "last_seen": "2026-10-23"
   },
   {
-    "name": "Li-Jun Tian",
-    "institution": "",
-    "topics": [
-      "AdS/CFT"
-    ],
-    "count": 2,
-    "last_seen": "2026-11-04"
-  },
-  {
     "name": "Li-Shuai Wang",
     "institution": "",
     "topics": [
@@ -20972,17 +21013,6 @@
     ],
     "count": 2,
     "last_seen": "2026-09-03"
-  },
-  {
-    "name": "Liang Ma",
-    "institution": "",
-    "topics": [
-      "AdS/CFT",
-      "CFT",
-      "String Theory"
-    ],
-    "count": 2,
-    "last_seen": "2026-11-12"
   },
   {
     "name": "Ling-Yan Hung",
@@ -26443,6 +26473,15 @@
     "last_seen": "2026-09-16"
   },
   {
+    "name": "A. Codello",
+    "institution": "",
+    "topics": [
+      "CFT"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
+  },
+  {
     "name": "A. Guvendi",
     "institution": "",
     "topics": [
@@ -26450,6 +26489,15 @@
     ],
     "count": 1,
     "last_seen": "2026-11-10"
+  },
+  {
+    "name": "A. Orizzonte",
+    "institution": "",
+    "topics": [
+      "Quantum Gravity"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "A. R. Hormigo-Molina",
@@ -26566,6 +26614,16 @@
     "last_seen": "2026-07-20"
   },
   {
+    "name": "Alan Zhang",
+    "institution": "",
+    "topics": [
+      "CFT",
+      "String Theory"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
+  },
+  {
     "name": "Albion Lawrence",
     "institution": "",
     "topics": [
@@ -26641,6 +26699,15 @@
     "last_seen": "2026-07-20"
   },
   {
+    "name": "Alexei Kitaev",
+    "institution": "",
+    "topics": [
+      "Entanglement & Geometry"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
+  },
+  {
     "name": "Ali Eghbali",
     "institution": "",
     "topics": [
@@ -26648,6 +26715,15 @@
     ],
     "count": 1,
     "last_seen": "2026-07-14"
+  },
+  {
+    "name": "Ali Riahinia",
+    "institution": "",
+    "topics": [
+      "Quantum Gravity"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Ali Shojai",
@@ -26684,6 +26760,15 @@
     ],
     "count": 1,
     "last_seen": "2026-06-02"
+  },
+  {
+    "name": "Amenallah Andolsi",
+    "institution": "",
+    "topics": [
+      "Entanglement & Geometry"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Amey P. Gaikwad",
@@ -26724,6 +26809,16 @@
     ],
     "count": 1,
     "last_seen": "2026-09-11"
+  },
+  {
+    "name": "Andrea Nützi",
+    "institution": "",
+    "topics": [
+      "Asymptotic Symmetries",
+      "Celestial Holography"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Andreas Kirchner",
@@ -26837,6 +26932,16 @@
     ],
     "count": 1,
     "last_seen": "2026-06-02"
+  },
+  {
+    "name": "Anıl Zenginoğlu",
+    "institution": "",
+    "topics": [
+      "Asymptotic Symmetries",
+      "Celestial Holography"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Armen Poghosyan",
@@ -26978,6 +27083,15 @@
     ],
     "count": 1,
     "last_seen": "2026-10-26"
+  },
+  {
+    "name": "Benjamin Koch",
+    "institution": "",
+    "topics": [
+      "Quantum Gravity"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Benjamin Leather",
@@ -27219,6 +27333,15 @@
     "last_seen": "2026-09-07"
   },
   {
+    "name": "Conghua Liu",
+    "institution": "",
+    "topics": [
+      "Geometric Gravity"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
+  },
+  {
     "name": "Connor Wolfe",
     "institution": "",
     "topics": [
@@ -27247,6 +27370,15 @@
     ],
     "count": 1,
     "last_seen": "2026-06-09"
+  },
+  {
+    "name": "Daniel Ranard",
+    "institution": "",
+    "topics": [
+      "Entanglement & Geometry"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Daniel Serrano",
@@ -27446,6 +27578,16 @@
     ],
     "count": 1,
     "last_seen": "2026-06-16"
+  },
+  {
+    "name": "Elisa Gramaglia",
+    "institution": "",
+    "topics": [
+      "CFT",
+      "Entanglement & Geometry"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Emanuel Gallo",
@@ -27684,6 +27826,15 @@
     "last_seen": "2026-10-12"
   },
   {
+    "name": "Ginestra Bianconi",
+    "institution": "",
+    "topics": [
+      "Quantum Gravity"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
+  },
+  {
     "name": "Giuseppe Fabiano",
     "institution": "",
     "topics": [
@@ -27719,17 +27870,6 @@
     ],
     "count": 1,
     "last_seen": "2026-11-17"
-  },
-  {
-    "name": "Guglielmo Grimaldi",
-    "institution": "",
-    "topics": [
-      "AdS/CFT",
-      "Entanglement & Geometry",
-      "Quantum Gravity"
-    ],
-    "count": 1,
-    "last_seen": "2026-10-27"
   },
   {
     "name": "Guillaume Baverez",
@@ -27815,6 +27955,15 @@
     ],
     "count": 1,
     "last_seen": "2026-11-13"
+  },
+  {
+    "name": "Hao Dai",
+    "institution": "",
+    "topics": [
+      "Entanglement & Geometry"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Harold Erbin",
@@ -27909,6 +28058,16 @@
     "last_seen": "2026-10-19"
   },
   {
+    "name": "Hirosi Ooguri",
+    "institution": "",
+    "topics": [
+      "CFT",
+      "Entanglement & Geometry"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
+  },
+  {
     "name": "Hong Y. Ling",
     "institution": "",
     "topics": [
@@ -27934,6 +28093,17 @@
     ],
     "count": 1,
     "last_seen": "2026-08-04"
+  },
+  {
+    "name": "Huajia Wang",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "CFT",
+      "Entanglement & Geometry"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "I. Rasulian",
@@ -27983,6 +28153,15 @@
     ],
     "count": 1,
     "last_seen": "2026-06-05"
+  },
+  {
+    "name": "Isaac H. Kim",
+    "institution": "",
+    "topics": [
+      "Entanglement & Geometry"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Iñaki Garay",
@@ -28166,6 +28345,15 @@
     ],
     "count": 1,
     "last_seen": "2026-06-05"
+  },
+  {
+    "name": "Jin Wang",
+    "institution": "",
+    "topics": [
+      "Geometric Gravity"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Jinzhao Sun",
@@ -28450,6 +28638,15 @@
     "last_seen": "2026-10-19"
   },
   {
+    "name": "L. Fatibene",
+    "institution": "",
+    "topics": [
+      "Quantum Gravity"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
+  },
+  {
     "name": "Leo Veissiere",
     "institution": "",
     "topics": [
@@ -28477,6 +28674,15 @@
     "last_seen": "2026-11-02"
   },
   {
+    "name": "Li-Guo Qin",
+    "institution": "",
+    "topics": [
+      "Entanglement & Geometry"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
+  },
+  {
     "name": "Li-Jie Xin",
     "institution": "",
     "topics": [
@@ -28502,17 +28708,6 @@
     ],
     "count": 1,
     "last_seen": "2026-06-15"
-  },
-  {
-    "name": "Liangyu Chen",
-    "institution": "",
-    "topics": [
-      "AdS/CFT",
-      "CFT",
-      "Entanglement & Geometry"
-    ],
-    "count": 1,
-    "last_seen": "2026-09-01"
   },
   {
     "name": "Lorenzo Küchler",
@@ -28861,6 +29056,16 @@
     ],
     "count": 1,
     "last_seen": "2026-08-25"
+  },
+  {
+    "name": "Mianqi Wang",
+    "institution": "",
+    "topics": [
+      "CFT",
+      "Entanglement & Geometry"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Miao Hu",
@@ -29560,6 +29765,17 @@
     "last_seen": "2026-08-03"
   },
   {
+    "name": "Sean A. Hartnoll",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "Entanglement & Geometry",
+      "String Theory"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
+  },
+  {
     "name": "Sebastian Vander Ploeg Fallon",
     "institution": "",
     "topics": [
@@ -29567,6 +29783,16 @@
     ],
     "count": 1,
     "last_seen": "2026-06-15"
+  },
+  {
+    "name": "Sebastiano Bernuzzi",
+    "institution": "",
+    "topics": [
+      "Asymptotic Symmetries",
+      "Celestial Holography"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Sebastián Nájera",
@@ -29787,6 +30013,15 @@
     ],
     "count": 1,
     "last_seen": "2026-06-02"
+  },
+  {
+    "name": "Srijit Bhattacharjee",
+    "institution": "",
+    "topics": [
+      "Entanglement & Geometry"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Stefano Bolognesi",
@@ -30216,6 +30451,16 @@
     "last_seen": "2026-09-01"
   },
   {
+    "name": "Ye Zhou",
+    "institution": "",
+    "topics": [
+      "CFT",
+      "String Theory"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
+  },
+  {
     "name": "Yen-Kheng Lim",
     "institution": "",
     "topics": [
@@ -30268,6 +30513,15 @@
     ],
     "count": 1,
     "last_seen": "2026-07-20"
+  },
+  {
+    "name": "Yu-Ge Chen",
+    "institution": "",
+    "topics": [
+      "Entanglement & Geometry"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
   },
   {
     "name": "Yu-Tao Hu",
@@ -30438,5 +30692,14 @@
     ],
     "count": 1,
     "last_seen": "2026-06-15"
+  },
+  {
+    "name": "Ángel Rincón",
+    "institution": "",
+    "topics": [
+      "Quantum Gravity"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-01"
   }
 ]

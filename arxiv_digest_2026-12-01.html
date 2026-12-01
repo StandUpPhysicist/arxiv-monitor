@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>arXiv Digest — 2026-12-01</title>
+<style>
+:root{
+  --bg:#0d1117;--surface:#161b22;--card:#1c2128;--border:#30363d;
+  --text:#e6edf3;--muted:#8b949e;--accent:#7c3aed;--link:#58a6ff;
+  --green:#3fb950;--yellow:#d29922;--pink:#f778ba;--tag:#1c2432;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter','Segoe UI',system-ui,sans-serif;
+     background:var(--bg);color:var(--text);line-height:1.6;font-size:15px}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.header{background:var(--surface);border-bottom:1px solid var(--border);padding:2rem 2.5rem}
+.header h1{font-size:1.65rem;font-weight:700;letter-spacing:-.02em;color:#fff;margin-bottom:.2rem}
+.tagline{color:var(--muted);font-size:.85rem;margin-bottom:1rem}
+.stats{display:flex;flex-wrap:wrap;gap:.45rem}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:6px;
+      padding:.28rem .7rem;font-size:.78rem;color:var(--muted)}
+.stat b{color:var(--text)}
+
+.container{max-width:960px;margin:0 auto;padding:1.5rem 2rem}
+.section-label{font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+               color:var(--muted);margin:1.5rem 0 .75rem;padding-bottom:.4rem;
+               border-bottom:1px solid var(--border)}
+
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;
+      padding:1.2rem 1.4rem;margin-bottom:.8rem;transition:border-color .15s}
+.card:hover{border-color:var(--accent)}
+.rank{float:right;font-size:1.4rem;font-weight:700;color:var(--border);margin-left:.75rem;line-height:1}
+
+.title{font-size:1.05rem;font-weight:600;margin-bottom:.4rem}
+.title a{color:var(--text)}
+.title a:hover{color:var(--link)}
+
+.meta{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin-bottom:.55rem;font-size:.82rem}
+.authors{color:var(--muted)}
+.aid{font-family:monospace;font-size:.76rem}
+.score{color:var(--yellow);font-weight:600}
+.bar-outer{display:inline-block;vertical-align:middle;background:var(--border);
+           border-radius:3px;height:5px;width:90px;margin-left:.35rem}
+.bar-inner{background:linear-gradient(90deg,var(--accent),var(--pink));
+           height:100%;border-radius:3px}
+.pdf{color:var(--green);font-size:.76rem;font-weight:500}
+
+.tags{display:flex;flex-wrap:wrap;gap:.3rem;margin-bottom:.55rem}
+.tag{background:var(--tag);color:var(--link);border:1px solid var(--border);
+     border-radius:20px;padding:.12rem .5rem;font-size:.73rem}
+.cat{color:var(--muted)}
+
+.abstract{color:var(--muted);font-size:.84rem;line-height:1.75}
+.abstract.clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.toggle{background:none;border:none;color:var(--link);cursor:pointer;font-size:.76rem;margin-top:.25rem;padding:0}
+.toggle:hover{text-decoration:underline}
+
+footer{text-align:center;padding:1.5rem;color:var(--muted);font-size:.76rem;
+       border-top:1px solid var(--border);margin-top:1rem}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>arXiv Daily Digest</h1>
+  <div class="tagline">
+    Quantum Gravity &middot; Holography &middot; AdS/CFT &middot; String Theory
+    &middot; Celestial Holography &middot; Asymptotic Symmetries &middot; CFT
+    &middot; Ryu-Takayanagi &middot; Entanglement &amp; Geometry
+  </div>
+  <div class="stats"><div class="stat">Generated: <b>Tuesday, December 1, 2026 at 19:39</b></div><div class="stat">Papers: <b>23</b></div><div class="stat">Categories: <b>hep-th, gr-qc, math-ph</b></div><div class="stat">AdS/CFT: <b>9</b></div><div class="stat">Entanglement &amp; Geometry: <b>8</b></div><div class="stat">CFT: <b>6</b></div><div class="stat">Quantum Gravity: <b>3</b></div><div class="stat">String Theory: <b>3</b></div><div class="stat">Geometric Gravity: <b>3</b></div></div>
+</div>
+<div class="container">
+  <div class="section-label">Papers ranked by relevance &mdash; click title to open on arXiv</div>
+  
+<div class="card">
+  <div class="rank">#1</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.39722v1" target="_blank">Lecture Notes in Loop Quantum Gravity. LN5: Holonomies and discrete connections</a></div>
+  <div class="meta">
+    <span class="authors">L. Fatibene, A. Orizzonte</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.39722v1" target="_blank">2611.39722v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.39722v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;10</span><div class="bar-outer"><div class="bar-inner" style="width:17%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">Quantum Gravity</span><span class="tag cat">gr-qc</span></div>
+  <div class="abstract clamp" id="a1">Let us review holonomies and how they correspond in a one-to-one way to gauge classes of connections. We shall also discretize connections on a finite lattice and show how gauge transformations act on discretized connections. This group action will depend only on adjacency properties encoded in the lattice, not on the details of how it is embedded in the manifold. Still the action is well-defined showing that the discrete representation of a connection as well as the discrete adjacency properties of the lattice in a manifold are closed and disconnected from the classical smooth properties. In view of this, we shall eventually be able to argue that smooth structures eventually arise in the classical limit, while the original quantum geometry is fundamentally discrete.</div>
+  <button class="toggle" onclick="tog(this,'a1')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#2</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.41791v1" target="_blank">A veiled BKL singularity and its holographic probes</a></div>
+  <div class="meta">
+    <span class="authors">Sean A. Hartnoll, Alexander Zhiboedov</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.41791v1" target="_blank">2611.41791v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.41791v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;9</span><div class="bar-outer"><div class="bar-inner" style="width:15%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">AdS/CFT</span><span class="tag">Entanglement &amp; Geometry</span><span class="tag">String Theory</span><span class="tag cat">hep-th</span><span class="tag cat">gr-qc</span></div>
+  <div class="abstract clamp" id="a2">We analyse an M-theory realisation of BKL chaos in the interior of a black hole dual to nonzero-temperature ABJM theory. We show that BKL bounces in the interior lead to complex extremal surfaces which we call holographic veils. Holographic veils effectively hide the physical, real black hole interior from boundary two-point correlation functions, which instead are governed by a complex Reissner-Nordström-like singularity. We demonstrate, however, that the real black hole interior can be probed by analytically continued entanglement entropy and by a model for the one-point function of heavy operators. In this way we are able to read off the locations of veils, bounces and interior Kasner exponents.</div>
+  <button class="toggle" onclick="tog(this,'a2')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#3</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.39299v1" target="_blank">A semiclassical ramp from RT surfaces</a></div>
+  <div class="meta">
+    <span class="authors">Huajia Wang, Zhenbin Yang</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.39299v1" target="_blank">2611.39299v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.39299v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;9</span><div class="bar-outer"><div class="bar-inner" style="width:15%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">AdS/CFT</span><span class="tag">CFT</span><span class="tag">Entanglement &amp; Geometry</span><span class="tag cat">hep-th</span></div>
+  <div class="abstract clamp" id="a3">We study the ramp in the modular spectral form factor (SFF) associated with a subregion of a semiclassical state in AdS/CFT. In cases of spherical regions in a vacuum state, the modular SFF reduces to the thermal SFF of hyperbolic black holes, with the ramp arising from the associated double-cone geometry. In AdS$_3$/CFT$_2$, this double-cone geometry is an analytic continuation of the annulus wormhole. We further consider two distant spherical sub-regions as a perturbation of the modular $U(1)$-symmetric setting. The modular SFF exhibits initial $T^2$ growth from two double-cones. We study how correlations between them give rise to a single linear ramp at late times.</div>
+  <button class="toggle" onclick="tog(this,'a3')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#4</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.41779v1" target="_blank">Hyperboloidal Evolution of the Einstein Equations at Null Infinity for Gravitational-Wave Extraction and Matching</a></div>
+  <div class="meta">
+    <span class="authors">Anıl Zenginoğlu, Andrea Nützi, Sebastiano Bernuzzi</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.41779v1" target="_blank">2611.41779v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.41779v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;8</span><div class="bar-outer"><div class="bar-inner" style="width:13%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">Asymptotic Symmetries</span><span class="tag">Celestial Holography</span><span class="tag cat">gr-qc</span></div>
+  <div class="abstract clamp" id="a4">We present a new scri-fixing approach for the (3+1) Einstein equations on spacelike slices extending to null infinity. The method enables accurate computation of gravitational radiation, including asymptotic charges and nonlinear memory. We demonstrate Cauchy-hyperboloidal waveform extraction for a binary-black-hole merger, finding subpercent agreement with characteristic extraction. We present the first Cauchy-hyperboloidal matching computation for a perturbed black hole, resolving quasinormal ringing and late-time tails, and enabling astrophysical applications.</div>
+  <button class="toggle" onclick="tog(this,'a4')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#5</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.39186v1" target="_blank">Entanglement Across A Conformal Interface Is Bounded Below By Energy Transmission</a></div>
+  <div class="meta">
+    <span class="authors">Elisa Gramaglia, Andreas Karch, Hirosi Ooguri et al.</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.39186v1" target="_blank">2611.39186v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.39186v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;7</span><div class="bar-outer"><div class="bar-inner" style="width:12%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">CFT</span><span class="tag">Entanglement &amp; Geometry</span><span class="tag cat">hep-th</span></div>
+  <div class="abstract clamp" id="a5">We prove the inequality $c_{LR}\leq c_{\mathrm{eff}}$ for generic conformal interfaces in any compact unitary conformal field theory in two dimensions. It relates the energy transmission coefficient $c_{LR}$ and the effective central charge $c_{\mathrm{eff}}$, which measures the entanglement across an interface. With a known upper bound for $c_{\mathrm{eff}}$, it gives $c_{LR}\leq c_{\mathrm{eff}}\leq\min(c_L,c_R)$, where $c_L$ and $c_R$ are the central charges on either side. The key step is relating $c_{LR}$ to the mixed second derivative of the entanglement entropy with respect to the endpoints of intervals symmetric about the interface, and applying strong subadditivity.</div>
+  <button class="toggle" onclick="tog(this,'a5')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#6</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.41150v1" target="_blank">General Eight-charge Dyonic Rotating AdS Black Holes in Gauged STU Supergravity</a></div>
+  <div class="meta">
+    <span class="authors">Liang Ma, H. Lu</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.41150v1" target="_blank">2611.41150v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.41150v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;6</span><div class="bar-outer"><div class="bar-inner" style="width:10%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">AdS/CFT</span><span class="tag">Geometric Gravity</span><span class="tag">String Theory</span><span class="tag cat">hep-th</span><span class="tag cat">gr-qc</span></div>
+  <div class="abstract clamp" id="a6">We present the most general exact solution for non-extremal rotating AdS black holes in four-dimensional gauged STU supergravity, with four independent electric and four independent magnetic charges. We identify various consistent truncations of the STU model, both supersymmetric or non-supersymmetric, and construct the corresponding solutions. We compare our results with the known special cases in the literature. We analyse the global structure, derive the black hole thermodynamics, evaluate the Euclidean on-shell action, derive the entropy-product relations and analyse the BPS-like limits. Two features deserve emphasis: (1) The general eight-charge rotating AdS black hole exhibits a conical singularity associated with the azimuthal angle; (2) Nontrivial scalar contributions enter the black hole first law. The latter feature has also been noted previously.</div>
+  <button class="toggle" onclick="tog(this,'a6')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#7</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.40866v1" target="_blank">Stochastic Thermodynamics of Black Hole Phase Transition in Extended Phase Space</a></div>
+  <div class="meta">
+    <span class="authors">Conghua Liu, Jin Wang</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.40866v1" target="_blank">2611.40866v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.40866v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;5</span><div class="bar-outer"><div class="bar-inner" style="width:8%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">Geometric Gravity</span><span class="tag cat">gr-qc</span></div>
+  <div class="abstract clamp" id="a7">Black holes provide one of the most profound arenas in which gravity and thermodynamics meet. In the extended phase space, they further exhibit phase transitions, criticality, and heat-engine cycles that closely resemble those of ordinary thermodynamic matter. Yet these behaviors have so far been formulated mainly at the macroscopic or ensemble level, leaving their fluctuations and irreversibility largely unexplored. Here, we present the first stochastic thermodynamic formulation of the black hole phase transitions in the extended phase space, grounded in a fully thermodynamic perspective and centered on their dynamical processes where fluctuations play a dominant role. We derive an integral fluctuation theorem and a Jarzynski-like equality, where the total entropy production can be identified as a sum of three contributions: the change in information entropy, the change in Bekenstein-Hawking entropy, and the entropy variation of the thermal bath. Moreover, we construct a stochastic Stirling black hole heat engine, whose efficiency can exceed the Carnot bound at the single-trajectory level. These theoretical predictions are validated through numerical simulations. Our framework establishes a direct bridge between conventional black hole thermodynamics and stochastic thermodynamics, offering new insights into black hole physics in the extended phase space.</div>
+  <button class="toggle" onclick="tog(this,'a7')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#8</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.41674v1" target="_blank">Constraining large $N$ CFTs from holographic entanglement</a></div>
+  <div class="meta">
+    <span class="authors">Guglielmo Grimaldi</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.41674v1" target="_blank">2611.41674v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.41674v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;4</span><div class="bar-outer"><div class="bar-inner" style="width:7%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">AdS/CFT</span><span class="tag cat">hep-th</span></div>
+  <div class="abstract clamp" id="a8">We prove that for general $d$-dimensional conformal field theories, the validity of a family of holographic entropy inequalities at large $N$ for any thermal state implies that the theory&#x27;s vacuum free energy dominates for every $β&gt; π\frac{\text{Vol}(\mathbb{S}^{d-1})}{\text{Vol}(\mathbb{S}^{d-2})} &gt; β_{\text{HP}}$, where $β_{\text{HP}}$ is the Hawking-Page phase transition threshold. Our argument makes no assumption on the theory&#x27;s spectrum, so we interpret it as a purely entropic understanding of spectrum sparsity in holographic theories. As an application of this result, we show that it predicts a phase transition in the mutual information for two disjoint ball regions in any dimension. Specializing to $d = 3$, we also prove that validity of the same family of inequalities at large $N$ for the vacuum implies an upper bound on the ratio $C_T/F_0$ between the stress-tensor two-point function coefficient and the sphere free energy $\frac{C_T}{F_0} \leq \frac{3}{π^3} \approx 0.09675$. We use both constraints to give support and refine the conjecture that holographic entropy inequalities are a property of large $N$ field theories, by checking them against weakly coupled $3d$ ABJM theory and $4d$ $N = 4$ SYM.</div>
+  <button class="toggle" onclick="tog(this,'a8')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#9</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.41655v1" target="_blank">Revisiting the holographic thermodynamics of charged Gauss--Bonnet AdS black holes</a></div>
+  <div class="meta">
+    <span class="authors">Limin Zeng</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.41655v1" target="_blank">2611.41655v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.41655v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;4</span><div class="bar-outer"><div class="bar-inner" style="width:7%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">AdS/CFT</span><span class="tag cat">hep-th</span><span class="tag cat">gr-qc</span></div>
+  <div class="abstract clamp" id="a9">We revisit the holographic thermodynamics of charged spherical Gauss--Bonnet AdS black holes. We minimize the free energy at the prescribed bath temperature, minus the external source times the curvature coupling, over horizon radius and coupling. In four bulk dimensions the logarithmic entropy makes this potential strictly convex in the coupling at positive bath temperature. When the minimizing coupling lies inside the allowed interval, its adjustment lowers the radial curvature and explains the two temperature turning points in the reference example. Two distinct radial minima can exchange preference at equal potential. In the higher-charge example a single preferred minimum reaches a coupling bound continuously. Numerical continuation at the three sources studied shows that the coexisting minima leave their coupling bounds in succession and merge at an interior critical point. A quartic expansion gives square-root closure of the radius, coupling, and entropy gaps. At the reference source it also gives a heat-capacity divergence with exponent two thirds on a temperature sweep at the critical charge and as the inverse distance in charge along coexistence. In five dimensions we give a fixed-coupling benchmark and compare the two coupling bounds at fixed source under two bath conditions, one using time normalized by the bare AdS length and the other using proper time on the boundary cylinder.</div>
+  <button class="toggle" onclick="tog(this,'a9')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#10</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.41306v1" target="_blank">Symmetries of Quantum Spacetime: Conserved Quantities within the $q$-desic Framework</a></div>
+  <div class="meta">
+    <span class="authors">Benjamin Koch, Ali Riahinia, Ángel Rincón</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.41306v1" target="_blank">2611.41306v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.41306v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;4</span><div class="bar-outer"><div class="bar-inner" style="width:7%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">Quantum Gravity</span><span class="tag cat">gr-qc</span><span class="tag cat">hep-th</span></div>
+  <div class="abstract clamp" id="a10">Classical spacetime symmetries can be characterised in terms of Killing vectors. When combined with geodesic motion, these vectors allow to identify the conserved quantities along particle trajectories. In quantum spacetime, however, an effective motion of test particles can be encoded by $q$-desics. This generalisation of the geodesic equation is governed by expectation values of quantised geometric operators. In this framework, the classical correspondence between symmetries $\leftrightarrow$ Killing vectors $\leftrightarrow$ conserved quantities needs to be revisited. In this paper we establish this relation within the quantum gravitational $q$-desic framework. We generalise the Killing vectors to this framework and derive the associated conserved quantities. We further analyse the reparametrisation gauge freedom of the $q$-desic equations and clarify the role of affine and non-affine parametrisations. Particular attention is devoted to the evolution of the four velocity norm. Our results establish a symmetry framework for $q$-desics and extend the classical link between spacetime invariance, conserved quantities, and particle motion into the quantum-gravitational regime.</div>
+  <button class="toggle" onclick="tog(this,'a10')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#11</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.41052v1" target="_blank">Entanglement Entropy for coupled Inverted Harmonic Oscillators</a></div>
+  <div class="meta">
+    <span class="authors">Srijit Bhattacharjee</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.41052v1" target="_blank">2611.41052v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.41052v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;4</span><div class="bar-outer"><div class="bar-inner" style="width:7%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">Entanglement &amp; Geometry</span><span class="tag cat">quant-ph</span><span class="tag cat">hep-th</span></div>
+  <div class="abstract clamp" id="a11">The entanglement characteristics of unstable systems in quantum mechanics have been relatively under-researched. In this note, we study the entanglement entropy for the one- dimensional coupled inverted harmonic oscillators. Due to the presence of an inverted parabolic potential, this system possesses runaway solutions. By promoting the eigenfunctions of the Hamiltonian to be members of a Rigged Hilbert space, we find the entanglement entropy in biorthogonal formulation for a chain of inverted oscillators. The obtained results are compared with those of harmonic chains.</div>
+  <button class="toggle" onclick="tog(this,'a11')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#12</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.39093v1" target="_blank">Horizon resonances, near-extremal thermodynamics and singular non-BPS black holes in Calabi-Yau compactifications</a></div>
+  <div class="meta">
+    <span class="authors">Alan Zhang, Ye Zhou</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.39093v1" target="_blank">2611.39093v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.39093v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;4</span><div class="bar-outer"><div class="bar-inner" style="width:7%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">CFT</span><span class="tag">String Theory</span><span class="tag cat">hep-th</span><span class="tag cat">gr-qc</span><span class="tag cat">math-ph</span></div>
+  <div class="abstract clamp" id="a12">The standard BPS and non-BPS black holes of supergravity have integer near-horizon scaling exponents, and their horizons have been expected to be smooth. We show that integer exponents are not enough. A resonance between modes of exponents one and two forces a logarithm at the extremal horizon, and this obstruction is visible from infinity: it fixes a universal, sign-definite $T^5\log T$ term in the near-extremal free energy, the thermal trace of resonant renormalization-group running in the near-horizon throat. In $\mathcal{N}=2$ supergravity with a cubic prepotential, a selection rule of special geometry removes the resonance on the aligned branch of non-BPS attractors, which explains why the non-BPS black holes of the symmetric models are smooth. Off this branch the integer spectrum itself is lost: we prove that every other non-degenerate stable non-BPS attractor with nonzero central charge has an exponent between zero and one. In every two-modulus Calabi-Yau compactification with a non-degenerate cubic form, such attractors fill open cones of charges, with exponents as small as desired, and their extremal horizons are singular for generic asymptotic moduli. At vanishing central charge the resonance can be the leading obstruction, as a cubic prepotential with integer coefficients shows.</div>
+  <button class="toggle" onclick="tog(this,'a12')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#13</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.41448v1" target="_blank">The wormhole phase of coupled double-scaled SYK caps long-chord order parameters</a></div>
+  <div class="meta">
+    <span class="authors">Hao Dai, Yu-Ge Chen, Li-Guo Qin et al.</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.41448v1" target="_blank">2611.41448v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.41448v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;3</span><div class="bar-outer"><div class="bar-inner" style="width:5%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">Entanglement &amp; Geometry</span><span class="tag cat">hep-th</span></div>
+  <div class="abstract clamp" id="a13">We couple two Berkooz-Brukner-Jia-Mamroud (BBJM) models (double-scaled SYK with an integrable commuting-SYK deformation) by a Maldacena-Qi bilinear, and extend the cylinder-phase chord rules to the second chord species. In the cylinder every chord carries a species-blind traveling penalty $e^{-μL}$, with $L$ the chord length, while crossings keep the BBJM weights. Because the penalty depends only on the time separation the bilocal saddle collapses to one dimension, and the cylinder phase is, at the level of the chord rules and the saddle, a BBJM chord model in a linear confining potential of slope $μ=pη$, with $η$ the coefficient of the microscopic bilinear. The potential caps long-chord order parameters. For the quasi-integrable phase the order parameter saturates at $|g_z(β/2)|\simeq 2κ^2/μ^2$, against $κ^2β^2/4$ in the disk; more generally any saddle whose order parameter must grow like $β^2$ over the whole circle is unavailable. The response of the bulk geodesic length is therefore suppressed by a factor 20 to $2\times10^4$ relative to the disk phase, and for $d=2$ no flavor-broken saddle survives above $μ^*\simeq0.31$ for $κ=0.6$ to $0.85$. The wormhole is thus robust in the interior of its own phase, consistent with the reported insensitivity of the teleportation signal to the destruction of chaos; the reason is the geometry of the phase, not the sector probed. The phase boundary itself follows from an action difference; at leading order the Hawking-Page temperature is universal, $ηβ_{\mathrm{HP}}=2\mathrm{arccosh}(2)$, with the deformation entering only at $O(|D|/p^2)$.</div>
+  <button class="toggle" onclick="tog(this,'a13')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#14</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.40160v1" target="_blank">Soft graviton theorems and the quantum equivalence principle</a></div>
+  <div class="meta">
+    <span class="authors">Hiroki Matsui</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.40160v1" target="_blank">2611.40160v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.40160v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;3</span><div class="bar-outer"><div class="bar-inner" style="width:5%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">Asymptotic Symmetries</span><span class="tag cat">hep-th</span><span class="tag cat">gr-qc</span><span class="tag cat">quant-ph</span></div>
+  <div class="abstract clamp" id="a14">The quantum equivalence principle states that the rest, inertial and gravitational mass operators of a system with internal energy levels are equal. We investigate how much of this statement follows from the on-shell consistency of a massless spin-two particle, treating stable internal levels as massive one-particle states at tree level. The leading and subleading soft theorems fix, respectively, the gravitational charge and the coupling to the Lorentz generators on each level and each degenerate multiplet, but do not determine the transitions between levels of different mass. For these transitions, we match the long-range exchange fixed by mass-changing on-shell amplitudes to a test Hamiltonian, assuming a regular local derivative expansion truncated at dipole order. The invariant off-diagonal coupling is then a combination of the potential and momentum-dependent terms, and it vanishes for gravity. Independently of the soft theorems, coupling to a local conserved stress tensor whose charges generate Poincaré transformations gives equal mass operators in a uniform weak field.</div>
+  <button class="toggle" onclick="tog(this,'a14')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#15</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.40067v1" target="_blank">Emergent gravity from entropy</a></div>
+  <div class="meta">
+    <span class="authors">Ginestra Bianconi</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.40067v1" target="_blank">2611.40067v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.40067v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;3</span><div class="bar-outer"><div class="bar-inner" style="width:5%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">Quantum Gravity</span><span class="tag cat">gr-qc</span><span class="tag cat">hep-th</span></div>
+  <div class="abstract clamp" id="a15">Emergence, the ability of effective field theories to capture a system&#x27;s phenomenology at different scales, is a central theme in theoretical physics and statistical mechanics. In this work, Quantum Gravity from Entropy (QGfE) is proposed as the high-energy completion of the Emergent Gravity from Entropy (EGfE) and thus, in the weak-field limit, General Relativity (GR) itself. In QGfE, the quantum gravity quest is addressed by introducing the geometry-field (GF), a quantum field of dimension one that shadows the true metric. Specifically, the GF admits a non-zero fundamental state describing the geometry of the manifold by means of the GF-tetrad and GF-connection. The curvature and the matter fields appear in the QGfE action only through their individual coupling with the fluctuations of the GF. Close to the fundamental state, the fluctuations of the GF are massive with a mass given by the Planck mass, while at the same time, the QGfE preserves a massless graviton. The Emergent Gravity from Entropy (EGfE) action, which is expressed in terms of the Gravity from Entropy (GfE) action, is the effective theory of QGfE, obtained for energy scales of the GF much lower than the Planck scale. The proposed QGfE provides a quantum gravity framework to derive EGfE and thus, in its weak-field limit, classical GR, from an underlying quantum field theory. The introduction of the GF emerges as a key element to achieve this goal, with its massive fluctuations providing insights for the interpretation of the dark sector.</div>
+  <button class="toggle" onclick="tog(this,'a15')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#16</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.39791v1" target="_blank">Modular tomography of perturbative quantum causal shadows II: Local positivity</a></div>
+  <div class="meta">
+    <span class="authors">Liangyu Chen</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.39791v1" target="_blank">2611.39791v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.39791v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;3</span><div class="bar-outer"><div class="bar-inner" style="width:5%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">AdS/CFT</span><span class="tag">CFT</span><span class="tag cat">hep-th</span></div>
+  <div class="abstract clamp" id="a16">In vacuum AdS$_3$/CFT$_2$, Paper I related a positive boundary modular response to a radial average of the displacement of a quantum extremal surface (QES) probed by a single Euclidean scalar insertion. Here we upgrade that averaged inequality to exact local positivity using only the same scalar species, and apply the resulting tomography to the scalar QES. Scanning the scale of one boundary insertion determines the proper displacement profile $H$ from ideal data and directly gives the leading spatial area of the causal shadow, yet an explicit smooth counterexample shows that strictly positive averages at every scale can conceal a localized negative displacement. In the same tree-level Einstein regime, we extend Paper I&#x27;s complete-graph $AA$ and cross-channel remainder bounds to finite coherent superpositions of Euclidean preparations, including horizon-flux interference. Finite preparation derivatives act as commuting polynomial multipliers along the compactified horizon, generating normalized states that sample $H$ with weights proportional to $|p|^2$ for arbitrary polynomials $p$. For any bounded profile, positivity of all finite moment matrices at a single scan center is equivalent to $H\ge 0$ almost everywhere. In the ordered limit, this upgrades boundary relative-entropy monotonicity to local nonnegativity and enforces a rigidity saturation criterion, while a shifted finite boost window suppresses both tree-level remainders by powers of $G_N$. For the scalar QES, the entropy source, gravitational propagation, and probe averaging factorize, yielding exact area and central-thickness benchmarks and sharp deconvolution-free pointwise bounds on $H$.</div>
+  <button class="toggle" onclick="tog(this,'a16')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#17</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.39785v1" target="_blank">Modular tomography of perturbative quantum causal shadows I: Averaged positivity</a></div>
+  <div class="meta">
+    <span class="authors">Liangyu Chen</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.39785v1" target="_blank">2611.39785v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.39785v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;3</span><div class="bar-outer"><div class="bar-inner" style="width:5%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">AdS/CFT</span><span class="tag">CFT</span><span class="tag cat">hep-th</span></div>
+  <div class="abstract clamp" id="a17">Correlations between disconnected bulk regions can lift a classical degeneracy between the extremal and causal surfaces, producing a perturbative quantum causal shadow, as shown by Chen and Wang. However, it remained unclear how the positivity of this displacement is encoded in the boundary theory. Here we address this question in vacuum $\text{AdS}_3/\text{CFT}_2$ by constructing a positive full-modular response $\mathcal{P}[f]\geq 0$ from relative-entropy monotonicity, where $|f\rangle$ is a normalized pure Euclidean boundary probe state prepared by a single scalar insertion. In Einstein gravity with two minimally coupled scalar fields, its growing cross-channel contribution measures a radial average of the quantum extremal surface (QES) displacement weighted by the horizon null-energy flux of the dual bulk wavepacket. We establish this relation non-circularly by matching the transverse scattering source against an independent generalized-entropy calculation of the QES displacement, verified via a two-variable Selberg integral. To transfer the boundary sign constraint to this geometric response, we control both the complete same-side ($AA$) contribution and the integrated cross-channel large-boost remainder at tree level in the specified bulk theory. For every fixed single-insertion preparation, the complete $AA$ response is $O(e^{-β})$ at large Rindler boost rapidity $β$, and the rescaled cross-channel remainder $e^{-β}r_\times(β)$ decays as $O(e^{-β})$ via an exact Mellin discontinuity estimate. A positive Laplace projection therefore isolates the growing cross response and yields an all-scale averaged boundary inequality for the correlation-induced QES displacement.</div>
+  <button class="toggle" onclick="tog(this,'a17')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#18</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.39454v1" target="_blank">Endpoint Entropy and Emergent Grassmannian Geometry in BFSS/BMN Systems</a></div>
+  <div class="meta">
+    <span class="authors">Badis Ydri</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.39454v1" target="_blank">2611.39454v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.39454v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;3</span><div class="bar-outer"><div class="bar-inner" style="width:5%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">AdS/CFT</span><span class="tag cat">hep-th</span><span class="tag cat">gr-qc</span><span class="tag cat">hep-lat</span></div>
+  <div class="abstract clamp" id="a18">We develop a Gram--Wishart--Stiefel formulation of the $N=2$, large-$d$ BFSS/BMN endpoint theory. After absorbing the large-$R$ aligned contribution into a shifted Gaussian kernel, the model separates into radial Wishart eigenvalues, relative Stiefel angles, a nonperturbative Bessel sector and a transverse Harish--Chandra--Itzykson--Zuber (HCIZ) interaction. The Bessel kernel shifts the endpoint mass and supplies an inverse Wishart--Stiefel prefactor, removing the spurious doubled entropy. In the stable rank-two regime this yields the symmetric--Wishart saddle and the universal continuum D-channel coefficient $C_{2,D}^{W}=-2(d-2)$. In BFSS4 ($d=3$), the $O(3)$ angular integral reduces to a $c$-resolved HCIZ problem with a boundary saddle, giving $C_{2,D}^{\rm bdry,+}=-1$ after Bessel dressing. In BFSS3 ($d=2$), the relative Grassmannian collapses and the singular Stiefel/Wishart measure produces a boundary layer with $C_{2,D}^{\rm bdry}=-2$. In BFSS2 ($d=1$), rank collapse leaves a purely radial threshold logarithm with $C_{2,D}^{\rm rad}=-2$. The rank-two endpoint construction produces a relative Grassmannian $\mathrm{Gr}(2,d)$, whose two principal angles are invariant singular-value coordinates, while its full $2(d-2)$ dimensions count relative angular fluctuation modes. The equivalent Schur--Ingham--Siegel matrix-ball picture exhibits an interior saddle for $d\geq4$, a boundary stratum at $d=3$, a singular-value corner at $d=2$ and rank collapse at $d=1$. For $d\geq4$, the two endpoint two-planes generically span a four-dimensional subspace of $\mathbb{R}^d$. The relative Grassmannian may thus be interpreted as the configuration space of a relational four-dimensional geometry, whose emergence and successive degenerations govern the endpoint entropy hierarchy.</div>
+  <button class="toggle" onclick="tog(this,'a18')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#19</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.39300v1" target="_blank">Charged Soliton/Black Hole Phase Transitions in Higher-Order Lovelock Gravities</a></div>
+  <div class="meta">
+    <span class="authors">Seyed Naseh Sajadi, Robert B. Mann, Petarpa Boonserm</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.39300v1" target="_blank">2611.39300v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.39300v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;3</span><div class="bar-outer"><div class="bar-inner" style="width:5%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">AdS/CFT</span><span class="tag">Geometric Gravity</span><span class="tag cat">gr-qc</span><span class="tag cat">hep-th</span></div>
+  <div class="abstract clamp" id="a19">We investigate the thermodynamics and phase structure of charged black holes in arbitrary-dimensional Lovelock--Maxwell theory. Using the covariant phase space formalism, we derive the conserved charges associated with spacetime symmetries and compute the thermodynamic quantities of static, spherically symmetric black hole solutions, including the temperature, Wald entropy, and the thermodynamic potentials conjugate to the Lovelock coupling constants and electric charge. We verify the first law of black hole thermodynamics and obtain the corresponding Smarr relation. We then study the phase transition between planar charged AdS black holes and AdS soliton solutions. The soliton geometry is constructed through a double analytic continuation of the planar black hole metric, accompanied by an analytic continuation of the electromagnetic charge. Working in the grand-canonical ensemble, we evaluate the Euclidean free energies of the competing configurations and analyze their dependence on the temperature, electric potential, and magnetic flux. Our results demonstrate the existence of black hole--soliton phase transitions and identify the regions of parameter space in which each phase is thermodynamically preferred.</div>
+  <button class="toggle" onclick="tog(this,'a19')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#20</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.39085v1" target="_blank">Conformal Minimal Models from Functional Dimensional Regularization</a></div>
+  <div class="meta">
+    <span class="authors">A. Codello</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.39085v1" target="_blank">2611.39085v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.39085v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;3</span><div class="bar-outer"><div class="bar-inner" style="width:5%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">CFT</span><span class="tag cat">hep-th</span><span class="tag cat">cond-mat.stat-mech</span><span class="tag cat">math-ph</span></div>
+  <div class="abstract clamp" id="a20">Can the Renormalization Group (RG), with no input from conformal symmetry, reconstruct the data of the two-dimensional Conformal Minimal Models (CMM)? We show that it can, with a one-loop functional flow that fits in two lines. Functional Dimensional Regularization (FDR), in the essential scheme at second order of the derivative expansion, reduces to one equation for the potential and one constraint for the field redefinition that keeps the wave-function renormalization fixed. Removing the redundant operators turns the anomalous dimension into an eigenvalue and makes the space of scaling solutions one-dimensional, as in the local potential approximation. Scaling solutions are then spikes of a one-parameter shooting problem in every $2\le d\le 4$: stacked in $d$, they form the Cordillera of CMM, whose ridges branch off the Gaussian at each upper critical dimension $d_c=2n/(n-1)$ and end, in $d=2$, on the minimal model $\mathcal{M}_{n+1,n+2}$. The spin-zero spectrum stays real and evolves continuously from the Gaussian operators $\varphi^k$ to the Kac primaries. Directly in $d=2$, $η$ and $ν$ are within 8% and 6.4% of the exact values for Ising, and the errors decrease along the series, down to 0.7% and 0.02% for $\mathcal{M}_{11,12}$; above $d=2$ the spectrum agrees with Conformal Bootstrap data in fractional dimensions. To our knowledge, this is the first RG description of all the CMM, from their upper critical dimensions down to two dimensions.</div>
+  <button class="toggle" onclick="tog(this,'a20')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#21</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.41726v1" target="_blank">Optical appearance of radially stable quantum-improved thin-shell wormholes supported by cosmic Chaplygin gases</a></div>
+  <div class="meta">
+    <span class="authors">Jonathan A. Rebouças, Edson Otoniel</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.41726v1" target="_blank">2611.41726v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.41726v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;3</span><div class="bar-outer"><div class="bar-inner" style="width:5%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">Entanglement &amp; Geometry</span><span class="tag cat">gr-qc</span></div>
+  <div class="abstract clamp" id="a21">We study the optical appearance and radial support of symmetric thin-shell wormholes built from quantum-improved Schwarzschild exteriors. Two proper-time prescriptions of asymptotically safe gravity, B and C, supply the running Newton couplings used to improve the metric with a common infrared scale identification. Their distinct treatments of gravitational fluctuations enter classical light propagation through the effective metric. The supporting generalized and modified cosmic Chaplygin gases are phenomenological surface fluids, with real negative-density branches and material calibration fixed during each perturbation. In the respective parameter slices studied, the generalized gas admits throats with linear radial stability between the seed photon sphere and innermost stable circular orbit, whereas stable modified-gas sectors lie below the photon sphere. At equal mass and normalized deformation, C shifts the orbital and critical scales farther inward than B. Ray tracing of celestial sources and orbiting disks resolves this prescription dependence. For a matched outer cut, C loses a celestial source-image order accessible in B. With an inclined observer-side disk truncated at the innermost stable circular orbit, a throat below the photon sphere reproduces the image of the black hole with the same exterior. An outer cut can remove returning disk contributions, while illuminating a second disk adds internal arcs along transmitted rays. A central dark region can persist without a horizon. Radially supported examples realize both optical regimes. The combined analysis connects the quantum-running dependence of the geometry to material viability and source-dependent image structure.</div>
+  <button class="toggle" onclick="tog(this,'a21')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#22</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.40020v1" target="_blank">AKLT Entanglement via Quantum Filtering</a></div>
+  <div class="meta">
+    <span class="authors">Amenallah Andolsi</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.40020v1" target="_blank">2611.40020v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.40020v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;3</span><div class="bar-outer"><div class="bar-inner" style="width:5%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">Entanglement &amp; Geometry</span><span class="tag cat">quant-ph</span><span class="tag cat">math-ph</span></div>
+  <div class="abstract clamp" id="a22">Local measurements on the spin-1 Affleck--Kennedy--Lieb--Tasaki (AKLT) chain can preserve entanglement between distant parties when the outcomes are retained. We describe this protocol through the hidden quantum Markov filter on the virtual qubit and compare two choices of target systems: the two edge qubits of an open segment and two physical spins in the infinite chain. For the edges, a determinant identity gives an exact basis-dependent decay law for average concurrence and negativity. The conditional entanglement entropy and the Holevo information carried by the record sum to one bit. For physical spins, the record-free state is separable beyond nearest neighbors, although its mutual information has a nonzero leading term of order $9^{-r}$. Cartesian measurements make every conditional spin pair locally unitarily equivalent to the nearest-neighbor state. Measurements in the $S^z$ basis instead suppress average negativity by a factor of $3^{-(r-1)}$. At distance two, a non-Cartesian projective basis gives an exact average negativity greater than the nearest-neighbor value. We also relate Ohya&#x27;s degree of entanglement to the hashing bound and show how its sign distinguishes the edge ensembles from the entangled physical-spin examples considered here.</div>
+  <button class="toggle" onclick="tog(this,'a22')">Show more &#9660;</button>
+</div>
+<div class="card">
+  <div class="rank">#23</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.39255v1" target="_blank">Topological phases and extendible states</a></div>
+  <div class="meta">
+    <span class="authors">Isaac H. Kim, Alexei Kitaev, Daniel Ranard</span>
+    <a class="aid" href="https://arxiv.org/abs/2611.39255v1" target="_blank">2611.39255v1</a>
+    <a class="pdf" href="https://arxiv.org/pdf/2611.39255v1" target="_blank">[PDF]</a>
+    <span class="score">Score&nbsp;3</span><div class="bar-outer"><div class="bar-inner" style="width:5%"></div></div>
+  </div>
+  <div class="tags"><span class="tag">Entanglement &amp; Geometry</span><span class="tag cat">quant-ph</span><span class="tag cat">cond-mat.str-el</span><span class="tag cat">math-ph</span></div>
+  <div class="abstract clamp" id="a23">Gapped lattice Hamiltonians often exhibit topological properties at low energy, described by topological quantum field theory. However, this connection is difficult to make precise. Part of the difficulty is that not all gapped systems actually behave this way, with fractons providing a counterexample. We present locally testable conditions on the ground state or Hamiltonian that guarantee topological properties. These conditions distinguish ordinary topological phases from systems like fractons, offering a candidate definition for a genuine topological phase. We find the following conditions are closely related, or in some cases equivalent: (1) the ability to extend local patches of the state using quantum channels, (2) the existence of the state on certain immersed manifolds, (3) the indistinguishability of zero-energy states on a ball, and (4) the mobility of localized excitations. We take the first, local extendibility, as our starting point. This condition is invariant under constant-depth circuits and provides a more flexible axiom for the recent entanglement bootstrap program. As one application, we build efficient quantum circuits that prepare the ground states of commuting Hamiltonians satisfying the third condition. We also initiate the use of our framework to extract topological invariants. For instance, we propose a circuit-invariant definition of topological entanglement entropy. We leave the approximate setting to future work.</div>
+  <button class="toggle" onclick="tog(this,'a23')">Show more &#9660;</button>
+</div>
+</div>
+<footer>arXiv Monitor &middot; Tuesday, December 1, 2026 at 19:39</footer>
+<script>
+function tog(btn,id){
+  var el=document.getElementById(id),cl=el.classList;
+  if(cl.contains('clamp')){cl.remove('clamp');btn.textContent='Show less ▲';}
+  else{cl.add('clamp');btn.textContent='Show more ▼';}
+}
+</script>
+</body>
+</html>
