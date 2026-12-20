@@ -1,6 +1,6 @@
 # Researcher Tracker
 
-_Updated 2026-12-19 &middot; 3546 researchers tracked_
+_Updated 2026-12-20 &middot; 3546 researchers tracked_
 
 | # | Name | Institution | Topics | Appearances | Last Seen |
 |---|------|-------------|--------|:-----------:|-----------|
@@ -14,11 +14,11 @@ _Updated 2026-12-19 &middot; 3546 researchers tracked_
 | 8 | Limin Zeng | — | AdS/CFT, Celestial Holography, String Theory | 15 | 2026-12-03 |
 | 9 | Manuel E. Rodrigues | — | Entanglement & Geometry, Geometric Gravity, String Theory | 15 | 2026-11-03 |
 | 10 | Qiang Wen | — | AdS/CFT, CFT, Entanglement & Geometry | 15 | 2026-11-26 |
-| 11 | Ankit Anand | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 13 | 2026-11-21 |
-| 12 | Debarshi Basu | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 13 | 2026-10-12 |
-| 13 | Henry W. Lin | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity, String Theory | 13 | 2026-12-18 |
-| 14 | M. M. Sheikh-Jabbari | — | AdS/CFT, CFT, Celestial Holography, Quantum Gravity +1 | 13 | 2026-11-09 |
-| 15 | Nikolay Bobev | — | AdS/CFT, CFT, Geometric Gravity, String Theory | 13 | 2026-12-19 |
+| 11 | Nikolay Bobev | — | AdS/CFT, CFT, Geometric Gravity, String Theory | 14 | 2026-12-20 |
+| 12 | Ankit Anand | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 13 | 2026-11-21 |
+| 13 | Debarshi Basu | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 13 | 2026-10-12 |
+| 14 | Henry W. Lin | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity, String Theory | 13 | 2026-12-18 |
+| 15 | M. M. Sheikh-Jabbari | — | AdS/CFT, CFT, Celestial Holography, Quantum Gravity +1 | 13 | 2026-11-09 |
 | 16 | Javlon Rayimbaev | — | AdS/CFT, Asymptotic Symmetries, Entanglement & Geometry, Geometric Gravity +1 | 12 | 2026-10-25 |
 | 17 | Luis F. Alday | — | AdS/CFT, Asymptotic Symmetries, CFT, String Theory | 12 | 2026-12-19 |
 | 18 | Orlando Luongo | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 12 | 2026-12-03 |
@@ -31,603 +31,603 @@ _Updated 2026-12-19 &middot; 3546 researchers tracked_
 | 25 | H. Lu | — | AdS/CFT, Asymptotic Symmetries, CFT, Geometric Gravity +1 | 11 | 2026-12-03 |
 | 26 | H. Yavartanoo | — | AdS/CFT, CFT, Celestial Holography, String Theory | 11 | 2026-11-09 |
 | 27 | Hiroki Matsui | — | Asymptotic Symmetries, Quantum Gravity | 11 | 2026-12-01 |
-| 28 | Kimet Jusufi | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 11 | 2026-12-04 |
-| 29 | Masataka Watanabe | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 11 | 2026-12-17 |
-| 30 | Yifan Wang | — | AdS/CFT, CFT, String Theory | 11 | 2026-12-18 |
-| 31 | Zhijin Li | — | CFT | 11 | 2026-11-21 |
-| 32 | Ahmad Sheykhi | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 10 | 2026-11-21 |
-| 33 | Anirudh Pradhan | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 10 | 2026-12-17 |
-| 34 | Chengxun Yuan | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 10 | 2026-11-01 |
-| 35 | Hewei Frederic Jia | — | AdS/CFT, CFT, Entanglement & Geometry | 10 | 2026-11-28 |
-| 36 | Ilija Burić | — | AdS/CFT, CFT, String Theory | 10 | 2026-12-11 |
-| 37 | Kenya Tasuki | — | AdS/CFT, CFT, Entanglement & Geometry | 10 | 2026-12-17 |
-| 38 | Pietro Benetti Genolini | — | AdS/CFT, CFT, String Theory | 10 | 2026-12-19 |
-| 39 | Prabwal Phukon | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 10 | 2026-11-11 |
-| 40 | Sangheon Yun | — | AdS/CFT, CFT, Geometric Gravity, String Theory | 10 | 2026-09-22 |
-| 41 | Xian-Hui Ge | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 10 | 2026-11-04 |
-| 42 | Akihiro Miyata | — | AdS/CFT, CFT, Entanglement & Geometry | 9 | 2026-12-10 |
-| 43 | Alex Kehagias | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 9 | 2026-09-26 |
-| 44 | Andrei Parnachev | — | AdS/CFT, CFT, String Theory | 9 | 2026-11-19 |
-| 45 | Baojun Wu | — | CFT, Quantum Gravity | 9 | 2026-12-10 |
-| 46 | Bin Chen | — | AdS/CFT, CFT, Celestial Holography, Entanglement & Geometry +1 | 9 | 2026-12-10 |
-| 47 | Cheng Peng | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity +1 | 9 | 2026-12-16 |
-| 48 | Chikun Ding | — | AdS/CFT, Entanglement & Geometry | 9 | 2026-10-22 |
-| 49 | David A. Lowe | — | AdS/CFT, Asymptotic Symmetries, CFT, Celestial Holography +1 | 9 | 2026-12-06 |
-| 50 | Di Wu | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 9 | 2026-12-10 |
-| 51 | Haitang Yang | — | AdS/CFT, CFT, Entanglement & Geometry | 9 | 2026-10-16 |
-| 52 | Houwen Wu | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 9 | 2026-11-21 |
-| 53 | James Sparks | — | AdS/CFT, CFT, String Theory | 9 | 2026-12-19 |
-| 54 | Jesse van Muiden | — | AdS/CFT, CFT, String Theory | 9 | 2026-11-27 |
-| 55 | Jonah Kudler-Flam | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 9 | 2026-12-04 |
-| 56 | Junggi Yoon | — | AdS/CFT, CFT, Entanglement & Geometry | 9 | 2026-12-19 |
-| 57 | K. K. Nandi | — | Entanglement & Geometry, Quantum Gravity, String Theory | 9 | 2026-07-02 |
-| 58 | Ken K. W. Ma | — | String Theory | 9 | 2026-08-09 |
-| 59 | Kotaro Shinmyo | — | AdS/CFT, CFT, Celestial Holography, Quantum Gravity | 9 | 2026-11-05 |
-| 60 | Kristan Jensen | — | AdS/CFT, Asymptotic Symmetries, CFT, Entanglement & Geometry +1 | 9 | 2026-12-04 |
-| 61 | Lorenz Eberhardt | — | AdS/CFT, CFT, String Theory | 9 | 2026-12-14 |
-| 62 | Nicolas Kovensky | — | AdS/CFT, CFT, String Theory | 9 | 2026-12-12 |
-| 63 | Norihiro Iizuka | — | AdS/CFT, Entanglement & Geometry | 9 | 2026-10-02 |
-| 64 | René Meyer | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 9 | 2026-12-05 |
-| 65 | Robert B. Mann | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity | 9 | 2026-12-19 |
-| 66 | Shuxuan Ying | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 9 | 2026-11-21 |
-| 67 | Song He | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 9 | 2026-10-25 |
-| 68 | Soo-Jong Rey | — | Entanglement & Geometry, String Theory | 9 | 2026-07-10 |
-| 69 | Sourav Maji | — | AdS/CFT, CFT, Celestial Holography, String Theory | 9 | 2026-10-10 |
-| 70 | Sridip Pal | — | AdS/CFT, CFT, Entanglement & Geometry | 9 | 2026-11-12 |
-| 71 | Sungjoon Kim | — | CFT, String Theory | 9 | 2026-09-24 |
-| 72 | Thomas Van Riet | — | AdS/CFT, String Theory | 9 | 2026-12-19 |
-| 73 | Timm Wrase | — | AdS/CFT, String Theory | 9 | 2026-12-19 |
-| 74 | Xingyang Yu | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 9 | 2026-12-16 |
-| 75 | Yu-Xiao Liu | — | AdS/CFT, CFT, Geometric Gravity | 9 | 2026-10-22 |
-| 76 | Yuebing Zhou | — | AdS/CFT, Entanglement & Geometry | 9 | 2026-10-22 |
-| 77 | Zihan Wang | — | AdS/CFT, String Theory | 9 | 2026-12-12 |
-| 78 | A. Bhattacharya | — | Entanglement & Geometry, String Theory | 8 | 2026-07-15 |
-| 79 | Ahmadjon Abdujabbarov | — | Entanglement & Geometry, Quantum Gravity | 8 | 2026-08-15 |
-| 80 | Alessia Platania | — | CFT, Entanglement & Geometry, Quantum Gravity, String Theory | 8 | 2026-12-18 |
-| 81 | Alex Tarana | — | AdS/CFT, Quantum Gravity | 8 | 2026-11-26 |
-| 82 | Andrea Conti | — | AdS/CFT, CFT, String Theory | 8 | 2026-12-10 |
-| 83 | Carlos Nunez | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 8 | 2026-12-10 |
-| 84 | Chethan Krishnan | — | AdS/CFT, CFT, Quantum Gravity | 8 | 2026-12-10 |
-| 85 | Daichi Takeda | — | AdS/CFT, CFT, Quantum Gravity | 8 | 2026-09-19 |
-| 86 | David Brizuela | — | Geometric Gravity, Quantum Gravity | 8 | 2026-09-27 |
-| 87 | De-liang Zhong | — | AdS/CFT, CFT, String Theory | 8 | 2026-11-27 |
-| 88 | Diego Hidalgo | — | AdS/CFT, Asymptotic Symmetries, CFT, Celestial Holography +1 | 8 | 2026-12-13 |
-| 89 | Florian Gaar | — | AdS/CFT, String Theory | 8 | 2026-12-19 |
-| 90 | Francesco Sannino | — | CFT, Geometric Gravity, Quantum Gravity | 8 | 2026-11-13 |
-| 91 | Gefei Cai | — | CFT, Quantum Gravity | 8 | 2026-12-10 |
-| 92 | Hiroki Wada | — | String Theory | 8 | 2026-11-11 |
-| 93 | Jacopo Papalini | — | AdS/CFT, Quantum Gravity | 8 | 2026-11-26 |
-| 94 | K. Ghaderi | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 8 | 2026-08-09 |
-| 95 | Lorenzo Russo | — | AdS/CFT, Quantum Gravity | 8 | 2026-11-26 |
-| 96 | M. Zeyauddin | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 8 | 2026-08-09 |
-| 97 | Mauricio Cataldo | — | Entanglement & Geometry | 8 | 2026-11-18 |
-| 98 | Mohammad Ali-Akbari | — | AdS/CFT, CFT, Entanglement & Geometry | 8 | 2026-08-19 |
-| 99 | Mohammad R. Garousi | — | AdS/CFT, String Theory | 8 | 2026-12-19 |
-| 100 | Parinya Karndumri | — | AdS/CFT, CFT, String Theory | 8 | 2026-11-26 |
-| 101 | Pasquale Calabrese | — | CFT, Entanglement & Geometry | 8 | 2026-12-10 |
-| 102 | Renata Ferrero | — | Quantum Gravity | 8 | 2026-12-19 |
-| 103 | Sanjar Shaymatov | — | AdS/CFT, Quantum Gravity | 8 | 2026-11-01 |
-| 104 | Shan-Ping Wu | — | AdS/CFT, CFT, Geometric Gravity | 8 | 2026-10-22 |
-| 105 | Shao-Wen Wei | — | AdS/CFT, CFT, Geometric Gravity | 8 | 2026-10-22 |
-| 106 | Sheng Long | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 8 | 2026-11-14 |
-| 107 | Siqing Yu | — | AdS/CFT, CFT, Quantum Gravity, String Theory | 8 | 2026-11-05 |
-| 108 | Sounak Pal | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 8 | 2026-12-17 |
-| 109 | W. Zhu | — | CFT | 8 | 2026-11-08 |
-| 110 | Xiangdong Zhang | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity, Quantum Gravity | 8 | 2026-12-17 |
-| 111 | Xin Sun | — | CFT, Quantum Gravity | 8 | 2026-12-10 |
-| 112 | Yin Tang | — | AdS/CFT, CFT, Entanglement & Geometry | 8 | 2026-11-08 |
-| 113 | Yongwei Guo | — | CFT | 8 | 2026-11-21 |
-| 114 | Yu Tian | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography, Entanglement & Geometry +1 | 8 | 2026-12-18 |
-| 115 | Yu-fan Zheng | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography | 8 | 2026-08-15 |
-| 116 | Zhencheng Wang | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 8 | 2026-12-04 |
-| 117 | İzzet Sakallı | — | AdS/CFT, CFT, Geometric Gravity, Quantum Gravity | 8 | 2026-11-04 |
-| 118 | Adil Belhaj | — | AdS/CFT, String Theory | 7 | 2026-11-14 |
-| 119 | Aidan Herderschee | — | AdS/CFT, CFT, String Theory | 7 | 2026-12-18 |
-| 120 | Andreas Schachner | — | AdS/CFT, String Theory | 7 | 2026-12-19 |
-| 121 | Arjun Bagchi | — | AdS/CFT, CFT, Celestial Holography | 7 | 2026-10-31 |
-| 122 | Astrid Eichhorn | — | Quantum Gravity, String Theory | 7 | 2026-11-14 |
-| 123 | Badis Ydri | — | AdS/CFT | 7 | 2026-12-01 |
-| 124 | Benjamin Knorr | — | Asymptotic Symmetries, Quantum Gravity | 7 | 2026-12-18 |
-| 125 | Dmitry S. Ageev | — | AdS/CFT, CFT, Celestial Holography | 7 | 2026-12-04 |
-| 126 | Eric Perlmutter | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 7 | 2026-11-27 |
-| 127 | Farruh Atamurotov | — | Entanglement & Geometry | 7 | 2026-09-16 |
-| 128 | Felipe Diaz | — | AdS/CFT, Asymptotic Symmetries, CFT, Celestial Holography | 7 | 2026-12-19 |
-| 129 | Filippo Revello | — | AdS/CFT, CFT | 7 | 2026-12-19 |
-| 130 | Francisco Tello-Ortiz | — | Entanglement & Geometry, Geometric Gravity | 7 | 2026-10-29 |
-| 131 | Fridrik Freyr Gautason | — | AdS/CFT, CFT, Geometric Gravity, String Theory | 7 | 2026-12-19 |
-| 132 | G. F. Akhtaryanova | — | Entanglement & Geometry | 7 | 2026-08-23 |
-| 133 | Giuseppe Gaetano Luciano | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity, Quantum Gravity | 7 | 2026-09-26 |
-| 134 | Hassan Hassanabadi | — | AdS/CFT, Geometric Gravity | 7 | 2026-11-18 |
-| 135 | Hernando Quevedo | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 7 | 2026-10-03 |
-| 136 | Ian Moult | — | AdS/CFT, CFT, Celestial Holography | 7 | 2026-09-06 |
-| 137 | Jerome P. Gauntlett | — | AdS/CFT, String Theory | 7 | 2026-12-19 |
-| 138 | Juanyi Yang | — | AdS/CFT, Asymptotic Symmetries, CFT, Celestial Holography | 7 | 2026-12-06 |
-| 139 | Junho Hong | — | AdS/CFT, Quantum Gravity, String Theory | 7 | 2026-11-13 |
-| 140 | Jyotirmoy Mukherjee | — | AdS/CFT, CFT | 7 | 2026-11-11 |
-| 141 | Kiarash Naderi | — | AdS/CFT, CFT, Quantum Gravity, String Theory | 7 | 2026-12-12 |
-| 142 | Nathan Benjamin | — | CFT | 7 | 2026-12-17 |
-| 143 | Niayesh Afshordi | — | Quantum Gravity | 7 | 2026-11-12 |
-| 144 | Ning Bao | — | AdS/CFT, CFT, Entanglement & Geometry | 7 | 2026-08-29 |
-| 145 | Ricardo Espíndola | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 7 | 2026-12-12 |
-| 146 | Robert C. Myers | — | AdS/CFT, CFT, Celestial Holography, Entanglement & Geometry | 7 | 2026-12-10 |
-| 147 | Roberto Tateo | — | AdS/CFT, CFT, String Theory | 7 | 2026-11-26 |
-| 148 | Sabyasachi Maulik | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 7 | 2026-07-16 |
-| 149 | Saul Ramos-Sanchez | — | String Theory | 7 | 2026-12-17 |
-| 150 | Sebastian De Haro | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 7 | 2026-10-23 |
-| 151 | Shai M. Chester | — | AdS/CFT, CFT, String Theory | 7 | 2026-12-17 |
-| 152 | Shaun D. Hampton | — | AdS/CFT, CFT, String Theory | 7 | 2026-11-18 |
-| 153 | Sunandan Gangopadhyay | — | Geometric Gravity, Quantum Gravity | 7 | 2026-09-03 |
-| 154 | Takamasa Kanai | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 7 | 2026-10-07 |
-| 155 | Thomas G. Mertens | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 7 | 2026-11-01 |
-| 156 | Wu-zhong Guo | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 7 | 2026-11-21 |
-| 157 | Xi Yin | — | AdS/CFT, CFT, String Theory | 7 | 2026-11-26 |
-| 158 | Xiang Li | — | AdS/CFT, CFT | 7 | 2026-11-05 |
-| 159 | Xiang-Gan Liu | — | String Theory | 7 | 2026-12-17 |
-| 160 | Xin-Xiang Ju | — | AdS/CFT, CFT, Entanglement & Geometry | 7 | 2026-11-19 |
-| 161 | Ya-Wen Sun | — | AdS/CFT, CFT, Entanglement & Geometry | 7 | 2026-08-13 |
-| 162 | Yang Lei | — | AdS/CFT, CFT, Quantum Gravity, String Theory | 7 | 2026-12-19 |
-| 163 | Yu-Die Wan | — | AdS/CFT, Geometric Gravity, String Theory | 7 | 2026-12-17 |
-| 164 | Zixia Wei | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 7 | 2026-07-03 |
-| 165 | Abdullah Guvendi | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 6 | 2026-11-18 |
-| 166 | Adolfo Guarino | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-17 |
-| 167 | Alexander F. Kemper | — | Entanglement & Geometry | 6 | 2026-12-05 |
-| 168 | Alexandre Belin | — | AdS/CFT, CFT, String Theory | 6 | 2026-10-08 |
-| 169 | Aliasghar Parvizi | — | Celestial Holography, Quantum Gravity | 6 | 2026-10-04 |
-| 170 | Amir A. Khodahami | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 6 | 2026-11-21 |
-| 171 | Andrea Campoleoni | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography | 6 | 2026-12-19 |
-| 172 | Andrea Cristofoli | — | Asymptotic Symmetries, Geometric Gravity | 6 | 2026-09-12 |
-| 173 | Arnaud Delfante | — | AdS/CFT, Asymptotic Symmetries, CFT, Celestial Holography | 6 | 2026-12-19 |
-| 174 | Atakan Hilmi Fırat | — | CFT, String Theory | 6 | 2026-07-02 |
-| 175 | Ayan Banerjee | — | Entanglement & Geometry | 6 | 2026-12-17 |
-| 176 | Bernardo Fraiman | — | Quantum Gravity, String Theory | 6 | 2026-07-25 |
-| 177 | Bin Zhu | — | AdS/CFT, CFT, Celestial Holography, Quantum Gravity | 6 | 2026-12-19 |
-| 178 | Bojko N. Bakalov | — | Entanglement & Geometry | 6 | 2026-12-05 |
-| 179 | Bruno Valeixo Bento | — | AdS/CFT, String Theory | 6 | 2026-10-22 |
-| 180 | Carolina Matté Gregory | — | AdS/CFT, CFT, String Theory | 6 | 2026-11-12 |
-| 181 | Celio R. Muniz | — | Asymptotic Symmetries, Entanglement & Geometry, Quantum Gravity | 6 | 2026-12-07 |
-| 182 | Chen-Te Ma | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 6 | 2026-11-12 |
-| 183 | Chiara Toldo | — | AdS/CFT, String Theory | 6 | 2026-11-22 |
-| 184 | Cyril Closset | — | CFT | 6 | 2026-12-18 |
-| 185 | Daisuke Yoshida | — | Asymptotic Symmetries, Entanglement & Geometry | 6 | 2026-06-14 |
-| 186 | Daniele Oriti | — | Quantum Gravity | 6 | 2026-10-01 |
-| 187 | David Poland | — | CFT | 6 | 2026-12-10 |
-| 188 | Dimitrios Chatzis | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 6 | 2026-10-02 |
-| 189 | Dimitrios Toulikas | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-17 |
-| 190 | Dušan Đorđ ević | — | Asymptotic Symmetries, Celestial Holography, Entanglement & Geometry | 6 | 2026-08-15 |
-| 191 | Ernesto Contreras | — | AdS/CFT, Geometric Gravity | 6 | 2026-08-02 |
-| 192 | Ewain Gwynne | — | Quantum Gravity | 6 | 2026-12-14 |
-| 193 | Fabian Ruehle | — | String Theory | 6 | 2026-12-10 |
-| 194 | Feng-Yin Cheng | — | Asymptotic Symmetries, Quantum Gravity | 6 | 2026-09-12 |
-| 195 | Foad Parsaei | — | Entanglement & Geometry | 6 | 2026-10-24 |
-| 196 | Francesco Del Porro | — | Entanglement & Geometry, Quantum Gravity | 6 | 2026-11-19 |
-| 197 | Gabriele Di Ubaldo | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 6 | 2026-11-27 |
-| 198 | Gong Cheng | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 6 | 2026-11-11 |
-| 199 | Hajime Nagoya | — | CFT | 6 | 2026-11-01 |
-| 200 | Hare Krishna | — | AdS/CFT, CFT, Celestial Holography, Entanglement & Geometry +1 | 6 | 2026-08-15 |
-| 201 | Hongbao Zhang | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography, Entanglement & Geometry +1 | 6 | 2026-12-18 |
-| 202 | Hua-Bi Zeng | — | AdS/CFT | 6 | 2026-10-02 |
-| 203 | Hyun Jeong | — | Asymptotic Symmetries, Geometric Gravity | 6 | 2026-09-12 |
-| 204 | Hyun-Sik Jeong | — | AdS/CFT, CFT, Entanglement & Geometry | 6 | 2026-11-21 |
-| 205 | Ignatios Antoniadis | — | Quantum Gravity, String Theory | 6 | 2026-08-14 |
-| 206 | Ioannis Dalianis | — | Geometric Gravity, Quantum Gravity | 6 | 2026-09-24 |
-| 207 | Ioannis Tsiares | — | CFT, String Theory | 6 | 2026-11-06 |
-| 208 | Iosif Bena | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-17 |
-| 209 | Ivan Gusev | — | AdS/CFT, CFT, String Theory | 6 | 2026-10-11 |
-| 210 | Ivano Basile | — | AdS/CFT, CFT, Quantum Gravity, String Theory | 6 | 2026-12-18 |
-| 211 | J. Frenkel | — | Quantum Gravity | 6 | 2026-10-18 |
-| 212 | Jaber I. Taher | — | Entanglement & Geometry | 6 | 2026-12-05 |
-| 213 | Jackson R. Fliss | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity +1 | 6 | 2026-11-12 |
-| 214 | Jacqueline Caminiti | — | AdS/CFT, CFT, Entanglement & Geometry | 6 | 2026-11-14 |
-| 215 | Jason Miller | — | CFT, Quantum Gravity | 6 | 2026-10-25 |
-| 216 | Javier Moreno | — | AdS/CFT, CFT, Quantum Gravity | 6 | 2026-10-20 |
-| 217 | Jia Tian | — | AdS/CFT, CFT | 6 | 2026-11-27 |
-| 218 | Jia-Zhou Liu | — | AdS/CFT, Geometric Gravity | 6 | 2026-10-22 |
-| 219 | Jiang Long | — | Asymptotic Symmetries, CFT, Celestial Holography | 6 | 2026-08-02 |
-| 220 | Jorge E. Santos | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-17 |
-| 221 | Joydeep Naskar | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 6 | 2026-12-19 |
-| 222 | Julian H. Toro | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-12 |
-| 223 | Jun Nian | — | AdS/CFT, Geometric Gravity | 6 | 2026-12-18 |
-| 224 | Kaho Yoshimura | — | Asymptotic Symmetries, Geometric Gravity | 6 | 2026-06-14 |
-| 225 | Katsuki Aoki | — | Asymptotic Symmetries, Geometric Gravity | 6 | 2026-09-12 |
-| 226 | Keun-Young Kim | — | AdS/CFT, CFT, Entanglement & Geometry | 6 | 2026-11-21 |
-| 227 | Kuang-Hung Chou | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 6 | 2026-07-26 |
-| 228 | Kwan Yun | — | AdS/CFT, CFT, Entanglement & Geometry | 6 | 2026-11-21 |
-| 229 | Kyung-Sun Lee | — | AdS/CFT, CFT, Entanglement & Geometry | 6 | 2026-12-19 |
-| 230 | Li Li | — | AdS/CFT | 6 | 2026-10-02 |
-| 231 | M. Ali-Akbari | — | AdS/CFT, Entanglement & Geometry | 6 | 2026-11-17 |
-| 232 | M. Elbistan | — | Asymptotic Symmetries | 6 | 2026-10-03 |
-| 233 | M. Yousaf | — | Entanglement & Geometry, Quantum Gravity | 6 | 2026-09-16 |
-| 234 | Madison Hammond | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 6 | 2026-10-02 |
-| 235 | Mangesh Mandlik | — | AdS/CFT, CFT, Geometric Gravity | 6 | 2026-10-07 |
-| 236 | Manuel Del Piano | — | Geometric Gravity, Quantum Gravity | 6 | 2026-11-13 |
-| 237 | Mariana Graña | — | Quantum Gravity, String Theory | 6 | 2026-09-24 |
-| 238 | Mario Trigiante | — | AdS/CFT, Geometric Gravity, String Theory | 6 | 2026-07-30 |
-| 239 | Masashi Kawahira | — | String Theory | 6 | 2026-09-03 |
-| 240 | Matteo Selle | — | AdS/CFT, CFT, Entanglement & Geometry | 6 | 2026-12-18 |
-| 241 | Michal P. Heller | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity | 6 | 2026-08-13 |
-| 242 | Michèle Levi | — | AdS/CFT, String Theory | 6 | 2026-11-01 |
-| 243 | Miquel Aparici | — | AdS/CFT, String Theory | 6 | 2026-10-22 |
-| 244 | Mukund Rangamani | — | AdS/CFT, CFT, String Theory | 6 | 2026-11-12 |
-| 245 | Naman Agarwal | — | String Theory | 6 | 2026-12-18 |
-| 246 | Nathan McStay | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-13 |
-| 247 | Nele Callebaut | — | AdS/CFT, CFT, Entanglement & Geometry | 6 | 2026-12-18 |
-| 248 | Niccolò Cribiori | — | AdS/CFT, String Theory | 6 | 2026-12-19 |
-| 249 | Nick E. Mavromatos | — | Quantum Gravity, String Theory | 6 | 2026-12-19 |
-| 250 | P. -M. Zhang | — | Asymptotic Symmetries | 6 | 2026-10-03 |
-| 251 | P. A. Horvathy | — | Asymptotic Symmetries | 6 | 2026-10-03 |
-| 252 | Panos Betzios | — | AdS/CFT, CFT, Entanglement & Geometry | 6 | 2026-12-03 |
-| 253 | Pedro Bargueño | — | AdS/CFT, Geometric Gravity | 6 | 2026-08-02 |
-| 254 | Peng Cheng | — | AdS/CFT, Asymptotic Symmetries, Geometric Gravity | 6 | 2026-10-03 |
-| 255 | Prokopii Anempodistov | — | AdS/CFT, Quantum Gravity, String Theory | 6 | 2026-12-17 |
-| 256 | Raghav G. Jha | — | Entanglement & Geometry | 6 | 2026-12-05 |
-| 257 | Raphaël Dulac | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-17 |
-| 258 | Ratul Mahanta | — | String Theory | 6 | 2026-12-18 |
-| 259 | Reiko Liu | — | AdS/CFT, CFT, Celestial Holography | 6 | 2026-11-24 |
-| 260 | Ricardo T. Santamaria | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 6 | 2026-10-02 |
-| 261 | Roukaya Dekhil | — | Quantum Gravity, String Theory | 6 | 2026-12-17 |
-| 262 | S. Martins-Filho | — | Quantum Gravity | 6 | 2026-10-18 |
-| 263 | Samuel L. Braunstein | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 6 | 2026-08-15 |
-| 264 | Sara Rastgoo | — | Entanglement & Geometry | 6 | 2026-10-24 |
-| 265 | Sean Seet | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-13 |
-| 266 | Sebastian Waeber | — | AdS/CFT, CFT | 6 | 2026-11-03 |
-| 267 | Seokchang Hong | — | Geometric Gravity | 6 | 2026-10-24 |
-| 268 | Sergei D. Odintsov | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 6 | 2026-12-08 |
-| 269 | Sergio Iguri | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-12 |
-| 270 | Seyed Morteza Hosseini | — | AdS/CFT, CFT | 6 | 2026-10-08 |
-| 271 | Shan-Ming Ruan | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 6 | 2026-11-05 |
-| 272 | Shengzhi Jin | — | CFT, Quantum Gravity | 6 | 2026-12-10 |
-| 273 | Simon Pekar | — | AdS/CFT, CFT, Celestial Holography, String Theory | 6 | 2026-12-10 |
-| 274 | Soumen Pari | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 6 | 2026-11-27 |
-| 275 | Stefan A. Kurlyand | — | AdS/CFT, CFT, String Theory | 6 | 2026-11-14 |
-| 276 | Stefano Giusto | — | AdS/CFT, CFT, String Theory | 6 | 2026-09-20 |
-| 277 | Subham Roy | — | AdS/CFT, String Theory | 6 | 2026-11-21 |
-| 278 | Suzanne Bintanja | — | AdS/CFT, CFT, Celestial Holography, Quantum Gravity +1 | 6 | 2026-10-29 |
-| 279 | Themistocles Zikopoulos | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-10 |
-| 280 | Theodore Erler | — | CFT, String Theory | 6 | 2026-07-02 |
-| 281 | Tokiro Numasawa | — | CFT, Quantum Gravity, String Theory | 6 | 2026-11-22 |
-| 282 | Tomás Ortín | — | Quantum Gravity, String Theory | 6 | 2026-10-12 |
-| 283 | Vaishnavi Patil | — | AdS/CFT, CFT, Celestial Holography, Entanglement & Geometry +1 | 6 | 2026-08-15 |
-| 284 | Vatsal Garg | — | AdS/CFT, Entanglement & Geometry | 6 | 2026-12-19 |
-| 285 | Vinícius Bernardes | — | CFT, String Theory | 6 | 2026-07-02 |
-| 286 | Vladimir Kazakov | — | AdS/CFT, Quantum Gravity, String Theory | 6 | 2026-12-17 |
-| 287 | Wen-Jie Ma | — | AdS/CFT, CFT, Celestial Holography | 6 | 2026-11-24 |
-| 288 | Xuanting Ji | — | AdS/CFT, Entanglement & Geometry | 6 | 2026-09-11 |
-| 289 | Yifan Liu | — | CFT | 6 | 2026-08-23 |
-| 290 | Yuan Miao | — | CFT | 6 | 2026-06-27 |
-| 291 | Yuan Zhong | — | AdS/CFT, Celestial Holography, String Theory | 6 | 2026-12-17 |
-| 292 | Yuta Hamada | — | Entanglement & Geometry, Quantum Gravity, String Theory | 6 | 2026-10-24 |
-| 293 | Zhehan Li | — | AdS/CFT, CFT | 6 | 2026-11-27 |
-| 294 | Zhen-Tao He | — | AdS/CFT, Celestial Holography, String Theory | 6 | 2026-12-17 |
-| 295 | Zhenbin Yang | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 6 | 2026-12-05 |
-| 296 | Zheng-Wen Long | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 6 | 2026-09-17 |
-| 297 | Zhi-Wei Wang | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 6 | 2026-08-15 |
-| 298 | Zimo Sun | — | AdS/CFT, CFT | 6 | 2026-11-08 |
-| 299 | Abat Muratov | — | AdS/CFT, Entanglement & Geometry | 5 | 2026-10-25 |
-| 300 | Abhishake Sadhukhan | — | AdS/CFT, Entanglement & Geometry, String Theory | 5 | 2026-10-10 |
-| 301 | Aditya Sharma | — | AdS/CFT, CFT, Celestial Holography | 5 | 2026-11-28 |
-| 302 | Adrian Kent | — | Quantum Gravity | 5 | 2026-11-21 |
-| 303 | Ahmed Rakin Kamal | — | AdS/CFT, String Theory | 5 | 2026-12-17 |
-| 304 | Alejandro Ruipérez | — | AdS/CFT, CFT, Geometric Gravity, String Theory | 5 | 2026-08-28 |
-| 305 | Alessandro Fumagalli | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-12-03 |
-| 306 | Alessandro Vichi | — | AdS/CFT, CFT | 5 | 2026-11-05 |
-| 307 | Alexandre Arbey | — | Quantum Gravity | 5 | 2026-10-08 |
-| 308 | Amitava Choudhuri | — | Geometric Gravity, String Theory | 5 | 2026-10-30 |
-| 309 | Anastasios C. Petkou | — | AdS/CFT, CFT, String Theory | 5 | 2026-10-09 |
-| 310 | Andreas Blommaert | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 5 | 2026-09-27 |
-| 311 | Andrew Strominger | — | AdS/CFT, Asymptotic Symmetries, String Theory | 5 | 2026-12-03 |
-| 312 | Anıl Zenginoğlu | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography, String Theory | 5 | 2026-12-17 |
-| 313 | Arnav Advant | — | CFT | 5 | 2026-11-06 |
-| 314 | Arpan Bhattacharyya | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography, Entanglement & Geometry | 5 | 2026-08-22 |
-| 315 | Arun Kumar | — | Geometric Gravity, Quantum Gravity | 5 | 2026-07-02 |
-| 316 | Asato Tsuchiya | — | CFT, String Theory | 5 | 2026-11-11 |
-| 317 | Asikur Rahaman | — | CFT | 5 | 2026-11-06 |
-| 318 | Aude Corbeel | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-10-23 |
-| 319 | Ben Freivogel | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-12-03 |
-| 320 | Bianca Dittrich | — | AdS/CFT, Geometric Gravity, Quantum Gravity, String Theory | 5 | 2026-10-14 |
-| 321 | Bo Wang | — | AdS/CFT, CFT, String Theory | 5 | 2026-09-18 |
-| 322 | Bruno Sivilotti | — | AdS/CFT, CFT, Celestial Holography, Entanglement & Geometry | 5 | 2026-12-10 |
-| 323 | Ce Shen | — | Entanglement & Geometry | 5 | 2026-09-25 |
-| 324 | Chen Zhou | — | AdS/CFT, Quantum Gravity | 5 | 2026-11-01 |
-| 325 | Cristóbal Corral | — | AdS/CFT, CFT, String Theory | 5 | 2026-11-06 |
-| 326 | Cumrun Vafa | — | Quantum Gravity, String Theory | 5 | 2026-12-05 |
-| 327 | Davide Batic | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-11-12 |
-| 328 | Dawid Maskalaniec | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 5 | 2026-12-04 |
-| 329 | Denys Dutykh | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-11-12 |
-| 330 | Dionysios Anninos | — | Quantum Gravity | 5 | 2026-10-30 |
-| 331 | Dirk Schuricht | — | CFT, Entanglement & Geometry | 5 | 2026-12-04 |
-| 332 | Domenico Seminara | — | AdS/CFT, Quantum Gravity | 5 | 2026-11-26 |
-| 333 | Douglas Stanford | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-12-05 |
-| 334 | Edoardo Colombo | — | AdS/CFT, String Theory | 5 | 2026-12-17 |
-| 335 | Enrico Turetta | — | AdS/CFT, CFT, String Theory | 5 | 2026-12-17 |
-| 336 | Euihun Joung | — | AdS/CFT, Entanglement & Geometry, String Theory | 5 | 2026-12-19 |
-| 337 | Evan McDonough | — | Quantum Gravity, String Theory | 5 | 2026-08-01 |
-| 338 | F. Javier Marañón-González | — | CFT, Celestial Holography, Geometric Gravity | 5 | 2026-07-16 |
-| 339 | Federico Castellani | — | AdS/CFT, String Theory | 5 | 2026-08-28 |
-| 340 | Federico Compagnin | — | String Theory | 5 | 2026-12-19 |
-| 341 | Freddy P. Zen | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-11-22 |
-| 342 | Fuminori Okabayashi | — | AdS/CFT, Entanglement & Geometry | 5 | 2026-09-25 |
-| 343 | Geoffrey Compère | — | Asymptotic Symmetries | 5 | 2026-10-02 |
-| 344 | Grant N. Remmen | — | AdS/CFT, Asymptotic Symmetries, Geometric Gravity, Quantum Gravity +1 | 5 | 2026-12-17 |
-| 345 | Haifeng Tang | — | AdS/CFT | 5 | 2026-07-18 |
-| 346 | Harsh Anand | — | CFT | 5 | 2026-11-06 |
-| 347 | Hussain Gohar | — | Entanglement & Geometry, Geometric Gravity | 5 | 2026-10-16 |
-| 348 | J. Andrade | — | Geometric Gravity | 5 | 2026-09-10 |
-| 349 | Jacob March | — | AdS/CFT, CFT, Entanglement & Geometry | 5 | 2026-08-29 |
-| 350 | Jaeha Park | — | AdS/CFT, String Theory | 5 | 2026-11-20 |
-| 351 | Javier Olmedo | — | Quantum Gravity | 5 | 2026-12-09 |
-| 352 | Ji-seong Chae | — | AdS/CFT, CFT, String Theory | 5 | 2026-11-18 |
-| 353 | Jiayue Yang | — | AdS/CFT, Entanglement & Geometry | 5 | 2026-12-19 |
-| 354 | Jitendra Pal | — | AdS/CFT, Entanglement & Geometry | 5 | 2026-12-11 |
-| 355 | Johanna Erdmenger | — | AdS/CFT, CFT, String Theory | 5 | 2026-08-22 |
-| 356 | Joydeep Chakravarty | — | AdS/CFT, CFT | 5 | 2026-12-19 |
-| 357 | Justin R. David | — | AdS/CFT, CFT, Entanglement & Geometry | 5 | 2026-08-22 |
-| 358 | Kabir Bajaj | — | AdS/CFT, CFT, String Theory | 5 | 2026-11-13 |
-| 359 | Kazuharu Bamba | — | Entanglement & Geometry, Geometric Gravity | 5 | 2026-10-29 |
-| 360 | Kevin Nguyen | — | AdS/CFT, Asymptotic Symmetries, CFT, Celestial Holography | 5 | 2026-12-17 |
-| 361 | Koji Hashimoto | — | AdS/CFT, CFT | 5 | 2026-09-19 |
-| 362 | Kosei Fujiki | — | AdS/CFT, CFT, Quantum Gravity | 5 | 2026-08-06 |
-| 363 | Leonardo Sanhueza | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography | 5 | 2026-11-23 |
-| 364 | Lin-Qing Chen | — | Quantum Gravity | 5 | 2026-10-08 |
-| 365 | Lorenzo Herres | — | AdS/CFT, Asymptotic Symmetries, Geometric Gravity | 5 | 2026-12-04 |
-| 366 | Luca Ciambelli | — | Asymptotic Symmetries, Celestial Holography | 5 | 2026-11-23 |
-| 367 | Luca Griguolo | — | AdS/CFT, Quantum Gravity | 5 | 2026-11-26 |
-| 368 | Luca Tagliacozzo | — | CFT, Entanglement & Geometry | 5 | 2026-07-12 |
-| 369 | Luciano Petruzziello | — | Quantum Gravity | 5 | 2026-10-08 |
-| 370 | Luis Avilés | — | AdS/CFT, Asymptotic Symmetries, Entanglement & Geometry | 5 | 2026-12-13 |
-| 371 | M. Zeeshan Gul | — | Geometric Gravity | 5 | 2026-09-10 |
-| 372 | Malay K. Nandy | — | Asymptotic Symmetries, Geometric Gravity, Quantum Gravity | 5 | 2026-09-06 |
-| 373 | Marc Henneaux | — | Asymptotic Symmetries, Celestial Holography, String Theory | 5 | 2026-09-12 |
-| 374 | Matthew Dodelson | — | AdS/CFT, CFT, Quantum Gravity | 5 | 2026-10-25 |
-| 375 | Matthias R. Gaberdiel | — | AdS/CFT, CFT, String Theory | 5 | 2026-12-12 |
-| 376 | Michaël Sarrazin | — | String Theory | 5 | 2026-12-19 |
-| 377 | Miguel Hernandez-Segura | — | String Theory | 5 | 2026-11-20 |
-| 378 | Miguel Montero | — | AdS/CFT, CFT, String Theory | 5 | 2026-10-22 |
-| 379 | Milena Skvortsova | — | Entanglement & Geometry, Quantum Gravity | 5 | 2026-09-06 |
-| 380 | Ming Zhang | — | AdS/CFT, Entanglement & Geometry | 5 | 2026-12-19 |
-| 381 | Moisés Bravo-Gaete | — | AdS/CFT, Quantum Gravity | 5 | 2026-11-20 |
-| 382 | Mozib Bin Awal | — | AdS/CFT, CFT, Geometric Gravity | 5 | 2026-11-11 |
-| 383 | Muhammad Zahid | — | AdS/CFT, Entanglement & Geometry | 5 | 2026-10-25 |
-| 384 | Nakwoo Kim | — | AdS/CFT, String Theory | 5 | 2026-11-21 |
-| 385 | Naoto Kan | — | String Theory | 5 | 2026-12-11 |
-| 386 | Nicolò Primi | — | AdS/CFT, CFT, String Theory | 5 | 2026-11-26 |
-| 387 | Nihar Ranjan Ghosh | — | Asymptotic Symmetries, Geometric Gravity, Quantum Gravity | 5 | 2026-09-06 |
-| 388 | Oriana Labrin | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography | 5 | 2026-11-28 |
-| 389 | Orr Sela | — | AdS/CFT, Entanglement & Geometry, String Theory | 5 | 2026-11-05 |
-| 390 | Oscar Fuentealba | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography | 5 | 2026-12-13 |
-| 391 | Oscar Varela | — | AdS/CFT, CFT, String Theory | 5 | 2026-11-27 |
-| 392 | Pabitra Ray | — | CFT | 5 | 2026-11-06 |
-| 393 | Panagiotis Dorlis | — | Quantum Gravity | 5 | 2026-12-19 |
-| 394 | Partha Nandi | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 5 | 2026-09-12 |
-| 395 | Patharadanai Nuchino | — | AdS/CFT, CFT, String Theory | 5 | 2026-11-26 |
-| 396 | Pedro G. S. Fernandes | — | Quantum Gravity, String Theory | 5 | 2026-11-14 |
-| 397 | Pedro Vicente Marto | — | AdS/CFT, String Theory | 5 | 2026-11-27 |
-| 398 | Phongpichit Channuie | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 5 | 2026-09-01 |
-| 399 | Prahar Mitra | — | Asymptotic Symmetries, Celestial Holography | 5 | 2026-11-23 |
-| 400 | Pujian Mao | — | Asymptotic Symmetries, Celestial Holography | 5 | 2026-12-18 |
-| 401 | Run-Qiu Yang | — | AdS/CFT | 5 | 2026-10-29 |
-| 402 | Rustam Ibadov | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-12-16 |
-| 403 | S. K. Maurya | — | Entanglement & Geometry | 5 | 2026-11-04 |
-| 404 | Saeed Ullah Khan | — | AdS/CFT, Entanglement & Geometry | 5 | 2026-10-25 |
-| 405 | Samuel Brian | — | Quantum Gravity | 5 | 2026-10-30 |
-| 406 | Samuel Fedida | — | Quantum Gravity | 5 | 2026-11-21 |
-| 407 | Saptaswa Ghosh | — | AdS/CFT, CFT, Celestial Holography, String Theory | 5 | 2026-12-17 |
-| 408 | Sarben Sarkar | — | Quantum Gravity | 5 | 2026-12-19 |
-| 409 | Sardor Murodov | — | Asymptotic Symmetries, Entanglement & Geometry, Quantum Gravity | 5 | 2026-12-19 |
-| 410 | Scott Collier | — | CFT, String Theory | 5 | 2026-12-05 |
-| 411 | Seiji Terashima | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 5 | 2026-10-22 |
-| 412 | Sergey N. Solodukhin | — | AdS/CFT, CFT, Entanglement & Geometry | 5 | 2026-12-04 |
-| 413 | Shahar Hod | — | Geometric Gravity | 5 | 2026-09-27 |
-| 414 | Shinji Hirano | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-08-26 |
-| 415 | Shiraz Minwalla | — | CFT | 5 | 2026-11-06 |
-| 416 | Shoichiro Miyashita | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-07-12 |
-| 417 | Shota Komatsu | — | AdS/CFT, CFT, String Theory | 5 | 2026-12-14 |
-| 418 | Shuang-Qing Wu | — | AdS/CFT, CFT, Geometric Gravity, String Theory | 5 | 2026-12-10 |
-| 419 | Sriram Akella | — | Entanglement & Geometry | 5 | 2026-11-12 |
-| 420 | Steffen Gielen | — | Quantum Gravity | 5 | 2026-10-05 |
-| 421 | Suchetan Das | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-12-12 |
-| 422 | Sumit R. Das | — | AdS/CFT, CFT, String Theory | 5 | 2026-08-01 |
-| 423 | Sébastien Robert | — | Asymptotic Symmetries, Celestial Holography | 5 | 2026-09-12 |
-| 424 | T. Banks | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-12-10 |
-| 425 | Tadashi Takayanagi | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-08-06 |
-| 426 | Takanori Anegawa | — | AdS/CFT, Entanglement & Geometry | 5 | 2026-10-02 |
-| 427 | Tatsuya Seko | — | CFT, String Theory | 5 | 2026-11-11 |
-| 428 | Tolaniddin Nurmukhamedov | — | AdS/CFT, Entanglement & Geometry | 5 | 2026-10-25 |
-| 429 | Tomasz Pawłowski | — | Quantum Gravity | 5 | 2026-08-06 |
-| 430 | Tsvi Piran | — | Geometric Gravity | 5 | 2026-09-27 |
-| 431 | Ulf Lindström | — | AdS/CFT, CFT, String Theory | 5 | 2026-11-10 |
-| 432 | Vasco Gonçalves | — | AdS/CFT, CFT | 5 | 2026-12-12 |
-| 433 | Victor Ivo | — | AdS/CFT, String Theory | 5 | 2026-12-18 |
-| 434 | Vincent Vennin | — | Entanglement & Geometry, Quantum Gravity | 5 | 2026-10-08 |
-| 435 | Vipul Kumar | — | CFT | 5 | 2026-11-06 |
-| 436 | Vishnu Rajagopal | — | Quantum Gravity | 5 | 2026-12-19 |
-| 437 | Weiwei Wang | — | AdS/CFT, Entanglement & Geometry | 5 | 2026-10-25 |
-| 438 | Wen-Bin Liu | — | Asymptotic Symmetries | 5 | 2026-10-02 |
-| 439 | Yang Liu | — | String Theory | 5 | 2026-11-01 |
-| 440 | Yasutaka Koga | — | AdS/CFT, CFT, Quantum Gravity | 5 | 2026-10-25 |
-| 441 | Yiru Wang | — | AdS/CFT, Asymptotic Symmetries, CFT, Celestial Holography | 5 | 2026-12-06 |
-| 442 | Yu Nakayama | — | CFT | 5 | 2026-11-05 |
-| 443 | Yu-ki Suzuki | — | AdS/CFT, CFT, Celestial Holography, Quantum Gravity | 5 | 2026-11-15 |
-| 444 | Zezhou Hu | — | AdS/CFT, CFT, Celestial Holography, String Theory | 5 | 2026-11-24 |
-| 445 | Zhengwei Liu | — | AdS/CFT, Quantum Gravity | 5 | 2026-12-16 |
-| 446 | Zoltan Bajnok | — | AdS/CFT, CFT, Entanglement & Geometry | 5 | 2026-11-07 |
-| 447 | Álvaro Mozota Frauca | — | Quantum Gravity | 5 | 2026-07-03 |
-| 448 | Abay Zhakenov | — | CFT | 4 | 2026-08-15 |
-| 449 | Abhirup Bhattacharya | — | AdS/CFT, CFT, Quantum Gravity | 4 | 2026-08-27 |
-| 450 | Abhisek Sahu | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 4 | 2026-10-08 |
-| 451 | Ahmad Al-Badawi | — | AdS/CFT, Geometric Gravity | 4 | 2026-09-10 |
-| 452 | Ahmed Almheiri | — | AdS/CFT, CFT, Quantum Gravity | 4 | 2026-12-03 |
-| 453 | Akira Otsuki | — | Entanglement & Geometry | 4 | 2026-11-27 |
-| 454 | Alek Bedroya | — | Quantum Gravity | 4 | 2026-08-14 |
-| 455 | Alessandro Piazza | — | AdS/CFT, CFT | 4 | 2026-11-05 |
-| 456 | Alessandro Tomasiello | — | AdS/CFT, String Theory | 4 | 2026-12-19 |
-| 457 | Alexander Zhiboedov | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 4 | 2026-12-03 |
-| 458 | Alfonso V. Ramallo | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 4 | 2026-08-27 |
-| 459 | Alfredo Guevara | — | AdS/CFT, Asymptotic Symmetries, String Theory | 4 | 2026-10-10 |
-| 460 | Allah Ditta | — | Entanglement & Geometry | 4 | 2026-08-15 |
-| 461 | Andrea Nützi | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography | 4 | 2026-12-09 |
-| 462 | André G. Henriques | — | CFT | 4 | 2026-12-11 |
-| 463 | Angel M. Uranga | — | AdS/CFT, CFT, String Theory | 4 | 2026-07-16 |
-| 464 | Anirudhda Shinde | — | Geometric Gravity | 4 | 2026-10-07 |
-| 465 | Anuar Idrissov | — | Geometric Gravity, Quantum Gravity | 4 | 2026-10-03 |
-| 466 | Anupam Mazumdar | — | AdS/CFT, Quantum Gravity | 4 | 2026-10-08 |
-| 467 | Apor Roth | — | CFT | 4 | 2026-12-07 |
-| 468 | Aravind Aikot | — | AdS/CFT, String Theory | 4 | 2026-12-19 |
-| 469 | Arpad Hegedus | — | CFT | 4 | 2026-12-07 |
-| 470 | Arthur Hebecker | — | AdS/CFT, String Theory | 4 | 2026-11-27 |
-| 471 | Ashoke Sen | — | String Theory | 4 | 2026-10-22 |
-| 472 | Aytül Filiz | — | AdS/CFT, CFT, Quantum Gravity | 4 | 2026-06-27 |
-| 473 | B. Turimov | — | Entanglement & Geometry | 4 | 2026-10-21 |
-| 474 | Bartlomiej Czech | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity | 4 | 2026-12-12 |
-| 475 | Bekzod Rahmatov | — | Asymptotic Symmetries, Entanglement & Geometry, Quantum Gravity | 4 | 2026-09-19 |
-| 476 | Beni Yoshida | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 4 | 2026-12-10 |
-| 477 | Biao Lian | — | CFT, Entanglement & Geometry | 4 | 2026-12-04 |
-| 478 | Bob Knighton | — | AdS/CFT, CFT, String Theory | 4 | 2026-12-12 |
-| 479 | Bobby Ezhuthachan | — | AdS/CFT, CFT, Entanglement & Geometry | 4 | 2026-11-21 |
-| 480 | Bowen Chen | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 4 | 2026-12-12 |
-| 481 | Bowen Shi | — | CFT, Entanglement & Geometry | 4 | 2026-12-04 |
-| 482 | Brandon C. Rayhaun | — | CFT | 4 | 2026-09-03 |
-| 483 | Camille Eloy | — | AdS/CFT, Geometric Gravity, String Theory | 4 | 2026-12-17 |
-| 484 | Carlos E. Romero-Figueroa | — | AdS/CFT, Geometric Gravity | 4 | 2026-10-22 |
-| 485 | Changhyun Ahn | — | Asymptotic Symmetries, CFT, Celestial Holography, String Theory | 4 | 2026-10-07 |
-| 486 | Charlie Cummings | — | Entanglement & Geometry | 4 | 2026-09-19 |
-| 487 | Christian Aoufia | — | Quantum Gravity, String Theory | 4 | 2026-10-23 |
-| 488 | Christoph F. Uhlemann | — | AdS/CFT, String Theory | 4 | 2026-10-01 |
-| 489 | ChunJun Cao | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 4 | 2026-08-13 |
-| 490 | Clara Roldán-Domínguez | — | AdS/CFT, CFT, String Theory | 4 | 2026-12-17 |
-| 491 | Clément Virally | — | AdS/CFT, CFT, String Theory | 4 | 2026-11-30 |
-| 492 | Cong Zhang | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 4 | 2026-11-10 |
-| 493 | Daniel Grumiller | — | AdS/CFT, Asymptotic Symmetries, CFT, Celestial Holography | 4 | 2026-12-17 |
-| 494 | Daniel Junghans | — | String Theory | 4 | 2026-10-01 |
-| 495 | Daniel Robbins | — | AdS/CFT, String Theory | 4 | 2026-11-21 |
-| 496 | Daniele R. Pavarini | — | AdS/CFT, CFT, String Theory | 4 | 2026-12-17 |
-| 497 | David Dudal | — | AdS/CFT, Geometric Gravity | 4 | 2026-11-07 |
-| 498 | David H. Wu | — | Quantum Gravity, String Theory | 4 | 2026-12-11 |
-| 499 | David Kubiznak | — | AdS/CFT, CFT, Geometric Gravity | 4 | 2026-11-12 |
-| 500 | Deep Mazumdar | — | AdS/CFT, Asymptotic Symmetries, CFT | 4 | 2026-08-21 |
-| 501 | Dhruba Jyoti Gogoi | — | AdS/CFT | 4 | 2026-07-10 |
-| 502 | Eduardo Casali | — | AdS/CFT, String Theory | 4 | 2026-12-05 |
-| 503 | Edward Witten | — | AdS/CFT, CFT, Entanglement & Geometry | 4 | 2026-06-19 |
-| 504 | Eleftherios Papantonopoulos | — | AdS/CFT, CFT, Entanglement & Geometry | 4 | 2026-12-04 |
-| 505 | Eleonora Alfinito | — | AdS/CFT, Entanglement & Geometry | 4 | 2026-06-21 |
-| 506 | Elli Pomoni | — | CFT, String Theory | 4 | 2026-11-21 |
-| 507 | Emil Have | — | Celestial Holography | 4 | 2026-10-24 |
-| 508 | Emil J. Martinec | — | AdS/CFT, Quantum Gravity, String Theory | 4 | 2026-11-26 |
-| 509 | Emil Otis Rosanowski | — | Entanglement & Geometry, String Theory | 4 | 2026-12-19 |
-| 510 | Erdem Sucu | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 4 | 2026-11-04 |
-| 511 | Eric Lescano | — | Celestial Holography, String Theory | 4 | 2026-12-05 |
-| 512 | Eveliina Peltola | — | CFT | 4 | 2026-08-26 |
-| 513 | Fabiana De Cesare | — | AdS/CFT, CFT | 4 | 2026-07-24 |
-| 514 | Fabiano Feleppa | — | Celestial Holography, Quantum Gravity | 4 | 2026-11-27 |
-| 515 | Fabio Mantegazza | — | AdS/CFT, CFT, String Theory | 4 | 2026-11-21 |
-| 516 | Faisal Javed | — | AdS/CFT, Entanglement & Geometry | 4 | 2026-11-21 |
-| 517 | Faizuddin Ahmed | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 4 | 2026-09-04 |
-| 518 | Fech Scen Khoo | — | Entanglement & Geometry | 4 | 2026-10-31 |
-| 519 | Federico Ambrosino | — | AdS/CFT, CFT, String Theory | 4 | 2026-10-24 |
-| 520 | Fernando M. Belchior | — | Quantum Gravity | 4 | 2026-09-03 |
-| 521 | Fiona K. Seibold | — | String Theory | 4 | 2026-12-07 |
-| 522 | Francesco Ferrarin | — | CFT, Quantum Gravity, String Theory | 4 | 2026-11-07 |
-| 523 | Gabriel Arenas-Henriquez | — | AdS/CFT, CFT, Geometric Gravity, String Theory | 4 | 2026-11-19 |
-| 524 | Gabriel Menezes | — | Asymptotic Symmetries, Celestial Holography | 4 | 2026-08-01 |
-| 525 | Gautam Mandal | — | Entanglement & Geometry, String Theory | 4 | 2026-10-27 |
-| 526 | Giorgio Pizzolo | — | Asymptotic Symmetries, Celestial Holography | 4 | 2026-12-04 |
-| 527 | Giovanni Cataldi | — | Entanglement & Geometry, String Theory | 4 | 2026-12-19 |
-| 528 | Giuseppe Dibitetto | — | AdS/CFT, CFT, String Theory | 4 | 2026-06-06 |
-| 529 | Giuseppe Sudano | — | AdS/CFT, CFT, String Theory | 4 | 2026-12-17 |
-| 530 | Gokhan Alkac | — | AdS/CFT, CFT, Geometric Gravity | 4 | 2026-09-29 |
-| 531 | Goksu C. Toga | — | Entanglement & Geometry | 4 | 2026-09-26 |
-| 532 | Guanda Lin | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 4 | 2026-09-12 |
-| 533 | Guilherme Leite Pimentel | — | AdS/CFT, Quantum Gravity | 4 | 2026-10-30 |
-| 534 | Gustavo J. Turiaci | — | AdS/CFT, Geometric Gravity, Quantum Gravity, String Theory | 4 | 2026-10-16 |
-| 535 | H. T. Özer | — | AdS/CFT, CFT, Quantum Gravity | 4 | 2026-06-27 |
-| 536 | Hamed Adami | — | AdS/CFT, CFT | 4 | 2026-11-07 |
-| 537 | Hans Peter Nilles | — | String Theory | 4 | 2026-12-17 |
-| 538 | Hee-Cheol Kim | — | String Theory | 4 | 2026-07-31 |
-| 539 | Hemwati Nandan | — | Entanglement & Geometry, Quantum Gravity | 4 | 2026-12-09 |
-| 540 | Hongguang Liu | — | AdS/CFT, Quantum Gravity | 4 | 2026-12-11 |
-| 541 | Ian Le Meur | — | String Theory | 4 | 2026-12-07 |
-| 542 | Izzet Sakalli | — | AdS/CFT, CFT, Geometric Gravity | 4 | 2026-09-04 |
-| 543 | Jafar Sadeghi | — | AdS/CFT, Geometric Gravity | 4 | 2026-11-04 |
-| 544 | James E. Tener | — | CFT | 4 | 2026-12-11 |
-| 545 | Jeevan Chandra | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 4 | 2026-10-24 |
-| 546 | Jelle Hartong | — | Asymptotic Symmetries, Celestial Holography | 4 | 2026-12-11 |
-| 547 | Jeremy van der Heijden | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity, Quantum Gravity | 4 | 2026-12-10 |
-| 548 | Ji Hoon Lee | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 4 | 2026-12-14 |
-| 549 | Jiaju Zhang | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 4 | 2026-10-21 |
-| 550 | Jingchao Zhang | — | AdS/CFT, Quantum Gravity | 4 | 2026-07-16 |
-| 551 | John McGreevy | — | CFT | 4 | 2026-11-05 |
-| 552 | Jonathan Whittle | — | AdS/CFT, String Theory | 4 | 2026-10-02 |
-| 553 | Jordan Cotler | — | CFT, Quantum Gravity | 4 | 2026-09-26 |
-| 554 | Jose Luis Blázquez-Salcedo | — | Entanglement & Geometry | 4 | 2026-10-31 |
-| 555 | Joseph Smith | — | String Theory | 4 | 2026-12-07 |
-| 556 | José Luis V. Cerdeira | — | Quantum Gravity, String Theory | 4 | 2026-10-12 |
-| 557 | Juan F. Pedraza | — | AdS/CFT, CFT, Entanglement & Geometry | 4 | 2026-08-22 |
-| 558 | Julien Barrat | — | CFT | 4 | 2026-12-11 |
-| 559 | Junchen Rong | — | CFT | 4 | 2026-11-06 |
-| 560 | Jutta Kunz | — | Entanglement & Geometry | 4 | 2026-10-31 |
-| 561 | Kai Xu | — | Quantum Gravity, String Theory | 4 | 2026-07-31 |
-| 562 | Kai-Yu Zhang | — | Asymptotic Symmetries, Celestial Holography, Geometric Gravity | 4 | 2026-12-17 |
-| 563 | Kanato Goto | — | Entanglement & Geometry, Quantum Gravity | 4 | 2026-12-18 |
-| 564 | Keiju Murata | — | AdS/CFT, CFT, Quantum Gravity | 4 | 2026-10-22 |
-| 565 | Kenta Suzuki | — | AdS/CFT, CFT, Celestial Holography, Entanglement & Geometry | 4 | 2026-12-18 |
-| 566 | Kentaroh Yoshida | — | AdS/CFT, String Theory | 4 | 2026-12-11 |
-| 567 | Ki-Seok Kim | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 4 | 2026-12-06 |
-| 568 | Klaas Parmentier | — | AdS/CFT, CFT, String Theory | 4 | 2026-11-14 |
-| 569 | Kokin Cho | — | Entanglement & Geometry | 4 | 2026-11-27 |
-| 570 | Komeil Babaei Velni | — | Entanglement & Geometry, String Theory | 4 | 2026-12-16 |
-| 571 | Lena Funcke | — | Entanglement & Geometry, String Theory | 4 | 2026-12-19 |
-| 572 | Leo Rodriguez | — | AdS/CFT, Entanglement & Geometry, String Theory | 4 | 2026-12-09 |
-| 573 | Leopoldo A. Pando Zayas | — | AdS/CFT, Quantum Gravity | 4 | 2026-07-16 |
-| 574 | Li-Jun Tian | — | AdS/CFT, Entanglement & Geometry | 4 | 2026-12-03 |
-| 575 | Liang Ma | — | AdS/CFT, CFT, Geometric Gravity, String Theory | 4 | 2026-12-03 |
-| 576 | Ling Lin | — | String Theory | 4 | 2026-11-21 |
-| 577 | Ling-Zheng Xia | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 4 | 2026-11-13 |
-| 578 | Lixin Xu | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 4 | 2026-11-13 |
-| 579 | Luca V. Iliesiu | — | Entanglement & Geometry, Quantum Gravity | 4 | 2026-11-27 |
-| 580 | Luis A. Anchordoqui | — | Quantum Gravity | 4 | 2026-08-14 |
-| 581 | Luis Manuel González-Romero | — | Entanglement & Geometry | 4 | 2026-10-31 |
-| 582 | Lukas Kaufmann | — | Quantum Gravity, String Theory | 4 | 2026-12-19 |
-| 583 | Lukas W. Lindwasser | — | AdS/CFT, Quantum Gravity | 4 | 2026-10-30 |
-| 584 | M. C. Araújo | — | Entanglement & Geometry | 4 | 2026-10-19 |
-| 585 | Mahdi Kord Zangeneh | — | AdS/CFT, CFT, Celestial Holography, Entanglement & Geometry | 4 | 2026-10-15 |
-| 586 | Mao-Zhong Shao | — | AdS/CFT | 4 | 2026-12-19 |
-| 587 | Marc S. Klinger | — | Asymptotic Symmetries | 4 | 2026-07-11 |
-| 588 | Marcela Cárdenas | — | AdS/CFT, Asymptotic Symmetries, Geometric Gravity | 4 | 2026-11-28 |
-| 589 | Marco Refuto | — | Celestial Holography, Quantum Gravity | 4 | 2026-12-05 |
-| 590 | Maria Derda | — | Asymptotic Symmetries, CFT | 4 | 2026-12-12 |
-| 591 | Marija Tomašević | — | Entanglement & Geometry, String Theory | 4 | 2026-06-19 |
-| 592 | Mark Van Raamsdonk | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity, Quantum Gravity +1 | 4 | 2026-11-05 |
-| 593 | Maryem Jemri | — | AdS/CFT, String Theory | 4 | 2026-11-14 |
-| 594 | Matteo Beccaria | — | AdS/CFT, Entanglement & Geometry | 4 | 2026-06-21 |
-| 595 | Mauricio Valenzuela | — | CFT, Celestial Holography | 4 | 2026-09-02 |
-| 596 | Mehdi Ahmadi-Jahmani | — | Celestial Holography | 4 | 2026-10-04 |
-| 597 | Mehdi Hakami Shalamzari | — | AdS/CFT, CFT, Celestial Holography, Entanglement & Geometry | 4 | 2026-10-15 |
-| 598 | Michael Imseis | — | Asymptotic Symmetries, Celestial Holography | 4 | 2026-11-23 |
-| 599 | Michele Cicoli | — | Quantum Gravity, String Theory | 4 | 2026-08-01 |
-| 600 | Mojtaba Shahbazi | — | AdS/CFT, Entanglement & Geometry | 4 | 2026-09-18 |
-| 601 | Moshe Rozali | — | AdS/CFT, CFT, Entanglement & Geometry | 4 | 2026-11-27 |
-| 602 | Muldrow Etheredge | — | Quantum Gravity, String Theory | 4 | 2026-09-05 |
-| 603 | Nan Bai | — | AdS/CFT | 4 | 2026-12-19 |
-| 604 | Natan Andrei | — | CFT | 4 | 2026-08-15 |
-| 605 | Naveen Balaji Umasankar | — | CFT | 4 | 2026-12-10 |
-| 606 | Niall T. Macpherson | — | AdS/CFT, CFT, String Theory | 4 | 2026-10-22 |
-| 607 | Nicolò Petri | — | AdS/CFT, CFT, String Theory | 4 | 2026-06-06 |
-| 608 | Niloofar Vardian | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 4 | 2026-10-10 |
-| 609 | Nohhyun Myung | — | AdS/CFT, Entanglement & Geometry | 4 | 2026-12-19 |
-| 610 | Oleksandr Diatlyk | — | AdS/CFT, CFT | 4 | 2026-11-08 |
-| 611 | Olga Papadoulaki | — | AdS/CFT, CFT, Entanglement & Geometry | 4 | 2026-12-03 |
-| 612 | Omar Mustafa | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 4 | 2026-11-14 |
-| 613 | Omer Guleryuz | — | AdS/CFT, Geometric Gravity, String Theory | 4 | 2026-12-12 |
-| 614 | Onkar Parrikar | — | AdS/CFT, CFT, Quantum Gravity | 4 | 2026-08-27 |
-| 615 | Pablo Navarro Moreno | — | Entanglement & Geometry | 4 | 2026-10-31 |
-| 616 | Pablo Rodríguez | — | AdS/CFT, Asymptotic Symmetries, Entanglement & Geometry | 4 | 2026-12-13 |
-| 617 | Paolo Benincasa | — | AdS/CFT, Quantum Gravity | 4 | 2026-10-30 |
-| 618 | Paolo Pani | — | Geometric Gravity, Quantum Gravity, String Theory | 4 | 2026-12-11 |
-| 619 | Parijat Dey | — | AdS/CFT, CFT, Entanglement & Geometry | 4 | 2026-12-12 |
-| 620 | Paul Ghiringhelli | — | AdS/CFT, CFT, Entanglement & Geometry | 4 | 2026-12-03 |
-| 621 | Paul Roux | — | CFT | 4 | 2026-12-10 |
-| 622 | Peng Zhao | — | AdS/CFT, Geometric Gravity | 4 | 2026-09-17 |
-| 623 | Petarpa Boonserm | — | AdS/CFT, Geometric Gravity | 4 | 2026-12-01 |
-| 624 | Pietro Silvi | — | Entanglement & Geometry, String Theory | 4 | 2026-12-19 |
+| 28 | Junggi Yoon | — | AdS/CFT, CFT, Entanglement & Geometry | 11 | 2026-12-20 |
+| 29 | Kimet Jusufi | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 11 | 2026-12-04 |
+| 30 | Masataka Watanabe | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 11 | 2026-12-17 |
+| 31 | Yifan Wang | — | AdS/CFT, CFT, String Theory | 11 | 2026-12-18 |
+| 32 | Zhijin Li | — | CFT | 11 | 2026-11-21 |
+| 33 | Ahmad Sheykhi | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 10 | 2026-11-21 |
+| 34 | Anirudh Pradhan | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 10 | 2026-12-17 |
+| 35 | Chengxun Yuan | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 10 | 2026-11-01 |
+| 36 | Hewei Frederic Jia | — | AdS/CFT, CFT, Entanglement & Geometry | 10 | 2026-11-28 |
+| 37 | Ilija Burić | — | AdS/CFT, CFT, String Theory | 10 | 2026-12-11 |
+| 38 | Kenya Tasuki | — | AdS/CFT, CFT, Entanglement & Geometry | 10 | 2026-12-17 |
+| 39 | Pietro Benetti Genolini | — | AdS/CFT, CFT, String Theory | 10 | 2026-12-19 |
+| 40 | Prabwal Phukon | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 10 | 2026-11-11 |
+| 41 | Robert B. Mann | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity | 10 | 2026-12-20 |
+| 42 | Sangheon Yun | — | AdS/CFT, CFT, Geometric Gravity, String Theory | 10 | 2026-09-22 |
+| 43 | Xian-Hui Ge | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 10 | 2026-11-04 |
+| 44 | Akihiro Miyata | — | AdS/CFT, CFT, Entanglement & Geometry | 9 | 2026-12-10 |
+| 45 | Alex Kehagias | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 9 | 2026-09-26 |
+| 46 | Andrei Parnachev | — | AdS/CFT, CFT, String Theory | 9 | 2026-11-19 |
+| 47 | Baojun Wu | — | CFT, Quantum Gravity | 9 | 2026-12-10 |
+| 48 | Bin Chen | — | AdS/CFT, CFT, Celestial Holography, Entanglement & Geometry +1 | 9 | 2026-12-10 |
+| 49 | Cheng Peng | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity +1 | 9 | 2026-12-16 |
+| 50 | Chikun Ding | — | AdS/CFT, Entanglement & Geometry | 9 | 2026-10-22 |
+| 51 | David A. Lowe | — | AdS/CFT, Asymptotic Symmetries, CFT, Celestial Holography +1 | 9 | 2026-12-06 |
+| 52 | Di Wu | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 9 | 2026-12-10 |
+| 53 | Haitang Yang | — | AdS/CFT, CFT, Entanglement & Geometry | 9 | 2026-10-16 |
+| 54 | Houwen Wu | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 9 | 2026-11-21 |
+| 55 | James Sparks | — | AdS/CFT, CFT, String Theory | 9 | 2026-12-19 |
+| 56 | Jesse van Muiden | — | AdS/CFT, CFT, String Theory | 9 | 2026-11-27 |
+| 57 | Jonah Kudler-Flam | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 9 | 2026-12-04 |
+| 58 | K. K. Nandi | — | Entanglement & Geometry, Quantum Gravity, String Theory | 9 | 2026-07-02 |
+| 59 | Ken K. W. Ma | — | String Theory | 9 | 2026-08-09 |
+| 60 | Kotaro Shinmyo | — | AdS/CFT, CFT, Celestial Holography, Quantum Gravity | 9 | 2026-11-05 |
+| 61 | Kristan Jensen | — | AdS/CFT, Asymptotic Symmetries, CFT, Entanglement & Geometry +1 | 9 | 2026-12-04 |
+| 62 | Lorenz Eberhardt | — | AdS/CFT, CFT, String Theory | 9 | 2026-12-14 |
+| 63 | Nicolas Kovensky | — | AdS/CFT, CFT, String Theory | 9 | 2026-12-12 |
+| 64 | Norihiro Iizuka | — | AdS/CFT, Entanglement & Geometry | 9 | 2026-10-02 |
+| 65 | Renata Ferrero | — | Quantum Gravity | 9 | 2026-12-20 |
+| 66 | René Meyer | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 9 | 2026-12-05 |
+| 67 | Shuxuan Ying | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 9 | 2026-11-21 |
+| 68 | Song He | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 9 | 2026-10-25 |
+| 69 | Soo-Jong Rey | — | Entanglement & Geometry, String Theory | 9 | 2026-07-10 |
+| 70 | Sourav Maji | — | AdS/CFT, CFT, Celestial Holography, String Theory | 9 | 2026-10-10 |
+| 71 | Sridip Pal | — | AdS/CFT, CFT, Entanglement & Geometry | 9 | 2026-11-12 |
+| 72 | Sungjoon Kim | — | CFT, String Theory | 9 | 2026-09-24 |
+| 73 | Thomas Van Riet | — | AdS/CFT, String Theory | 9 | 2026-12-19 |
+| 74 | Timm Wrase | — | AdS/CFT, String Theory | 9 | 2026-12-19 |
+| 75 | Xingyang Yu | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 9 | 2026-12-16 |
+| 76 | Yu-Xiao Liu | — | AdS/CFT, CFT, Geometric Gravity | 9 | 2026-10-22 |
+| 77 | Yuebing Zhou | — | AdS/CFT, Entanglement & Geometry | 9 | 2026-10-22 |
+| 78 | Zihan Wang | — | AdS/CFT, String Theory | 9 | 2026-12-12 |
+| 79 | A. Bhattacharya | — | Entanglement & Geometry, String Theory | 8 | 2026-07-15 |
+| 80 | Ahmadjon Abdujabbarov | — | Entanglement & Geometry, Quantum Gravity | 8 | 2026-08-15 |
+| 81 | Alessia Platania | — | CFT, Entanglement & Geometry, Quantum Gravity, String Theory | 8 | 2026-12-18 |
+| 82 | Alex Tarana | — | AdS/CFT, Quantum Gravity | 8 | 2026-11-26 |
+| 83 | Andrea Conti | — | AdS/CFT, CFT, String Theory | 8 | 2026-12-10 |
+| 84 | Carlos Nunez | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 8 | 2026-12-10 |
+| 85 | Chethan Krishnan | — | AdS/CFT, CFT, Quantum Gravity | 8 | 2026-12-10 |
+| 86 | Daichi Takeda | — | AdS/CFT, CFT, Quantum Gravity | 8 | 2026-09-19 |
+| 87 | David Brizuela | — | Geometric Gravity, Quantum Gravity | 8 | 2026-09-27 |
+| 88 | De-liang Zhong | — | AdS/CFT, CFT, String Theory | 8 | 2026-11-27 |
+| 89 | Diego Hidalgo | — | AdS/CFT, Asymptotic Symmetries, CFT, Celestial Holography +1 | 8 | 2026-12-13 |
+| 90 | Felipe Diaz | — | AdS/CFT, Asymptotic Symmetries, CFT, Celestial Holography | 8 | 2026-12-20 |
+| 91 | Filippo Revello | — | AdS/CFT, CFT | 8 | 2026-12-20 |
+| 92 | Florian Gaar | — | AdS/CFT, String Theory | 8 | 2026-12-19 |
+| 93 | Francesco Sannino | — | CFT, Geometric Gravity, Quantum Gravity | 8 | 2026-11-13 |
+| 94 | Fridrik Freyr Gautason | — | AdS/CFT, CFT, Geometric Gravity, String Theory | 8 | 2026-12-20 |
+| 95 | Gefei Cai | — | CFT, Quantum Gravity | 8 | 2026-12-10 |
+| 96 | Hiroki Wada | — | String Theory | 8 | 2026-11-11 |
+| 97 | Jacopo Papalini | — | AdS/CFT, Quantum Gravity | 8 | 2026-11-26 |
+| 98 | K. Ghaderi | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 8 | 2026-08-09 |
+| 99 | Kyung-Sun Lee | — | AdS/CFT, CFT, Entanglement & Geometry | 8 | 2026-12-20 |
+| 100 | Lorenzo Russo | — | AdS/CFT, Quantum Gravity | 8 | 2026-11-26 |
+| 101 | M. Zeyauddin | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 8 | 2026-08-09 |
+| 102 | Mauricio Cataldo | — | Entanglement & Geometry | 8 | 2026-11-18 |
+| 103 | Mohammad Ali-Akbari | — | AdS/CFT, CFT, Entanglement & Geometry | 8 | 2026-08-19 |
+| 104 | Mohammad R. Garousi | — | AdS/CFT, String Theory | 8 | 2026-12-19 |
+| 105 | Parinya Karndumri | — | AdS/CFT, CFT, String Theory | 8 | 2026-11-26 |
+| 106 | Pasquale Calabrese | — | CFT, Entanglement & Geometry | 8 | 2026-12-10 |
+| 107 | Sanjar Shaymatov | — | AdS/CFT, Quantum Gravity | 8 | 2026-11-01 |
+| 108 | Shan-Ping Wu | — | AdS/CFT, CFT, Geometric Gravity | 8 | 2026-10-22 |
+| 109 | Shao-Wen Wei | — | AdS/CFT, CFT, Geometric Gravity | 8 | 2026-10-22 |
+| 110 | Sheng Long | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 8 | 2026-11-14 |
+| 111 | Siqing Yu | — | AdS/CFT, CFT, Quantum Gravity, String Theory | 8 | 2026-11-05 |
+| 112 | Sounak Pal | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 8 | 2026-12-17 |
+| 113 | Vatsal Garg | — | AdS/CFT, Entanglement & Geometry | 8 | 2026-12-20 |
+| 114 | W. Zhu | — | CFT | 8 | 2026-11-08 |
+| 115 | Xiangdong Zhang | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity, Quantum Gravity | 8 | 2026-12-17 |
+| 116 | Xin Sun | — | CFT, Quantum Gravity | 8 | 2026-12-10 |
+| 117 | Yin Tang | — | AdS/CFT, CFT, Entanglement & Geometry | 8 | 2026-11-08 |
+| 118 | Yongwei Guo | — | CFT | 8 | 2026-11-21 |
+| 119 | Yu Tian | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography, Entanglement & Geometry +1 | 8 | 2026-12-18 |
+| 120 | Yu-fan Zheng | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography | 8 | 2026-08-15 |
+| 121 | Zhencheng Wang | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 8 | 2026-12-04 |
+| 122 | İzzet Sakallı | — | AdS/CFT, CFT, Geometric Gravity, Quantum Gravity | 8 | 2026-11-04 |
+| 123 | Adil Belhaj | — | AdS/CFT, String Theory | 7 | 2026-11-14 |
+| 124 | Aidan Herderschee | — | AdS/CFT, CFT, String Theory | 7 | 2026-12-18 |
+| 125 | Andrea Campoleoni | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography | 7 | 2026-12-20 |
+| 126 | Andreas Schachner | — | AdS/CFT, String Theory | 7 | 2026-12-19 |
+| 127 | Arjun Bagchi | — | AdS/CFT, CFT, Celestial Holography | 7 | 2026-10-31 |
+| 128 | Arnaud Delfante | — | AdS/CFT, Asymptotic Symmetries, CFT, Celestial Holography | 7 | 2026-12-20 |
+| 129 | Astrid Eichhorn | — | Quantum Gravity, String Theory | 7 | 2026-11-14 |
+| 130 | Badis Ydri | — | AdS/CFT | 7 | 2026-12-01 |
+| 131 | Benjamin Knorr | — | Asymptotic Symmetries, Quantum Gravity | 7 | 2026-12-18 |
+| 132 | Dmitry S. Ageev | — | AdS/CFT, CFT, Celestial Holography | 7 | 2026-12-04 |
+| 133 | Eric Perlmutter | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 7 | 2026-11-27 |
+| 134 | Euihun Joung | — | AdS/CFT, Entanglement & Geometry, String Theory | 7 | 2026-12-20 |
+| 135 | Farruh Atamurotov | — | Entanglement & Geometry | 7 | 2026-09-16 |
+| 136 | Francisco Tello-Ortiz | — | Entanglement & Geometry, Geometric Gravity | 7 | 2026-10-29 |
+| 137 | G. F. Akhtaryanova | — | Entanglement & Geometry | 7 | 2026-08-23 |
+| 138 | Giuseppe Gaetano Luciano | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity, Quantum Gravity | 7 | 2026-09-26 |
+| 139 | Hassan Hassanabadi | — | AdS/CFT, Geometric Gravity | 7 | 2026-11-18 |
+| 140 | Hernando Quevedo | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 7 | 2026-10-03 |
+| 141 | Ian Moult | — | AdS/CFT, CFT, Celestial Holography | 7 | 2026-09-06 |
+| 142 | Jerome P. Gauntlett | — | AdS/CFT, String Theory | 7 | 2026-12-19 |
+| 143 | Joydeep Naskar | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 7 | 2026-12-20 |
+| 144 | Juanyi Yang | — | AdS/CFT, Asymptotic Symmetries, CFT, Celestial Holography | 7 | 2026-12-06 |
+| 145 | Junho Hong | — | AdS/CFT, Quantum Gravity, String Theory | 7 | 2026-11-13 |
+| 146 | Jyotirmoy Mukherjee | — | AdS/CFT, CFT | 7 | 2026-11-11 |
+| 147 | Kiarash Naderi | — | AdS/CFT, CFT, Quantum Gravity, String Theory | 7 | 2026-12-12 |
+| 148 | Nathan Benjamin | — | CFT | 7 | 2026-12-17 |
+| 149 | Niayesh Afshordi | — | Quantum Gravity | 7 | 2026-11-12 |
+| 150 | Nick E. Mavromatos | — | Quantum Gravity, String Theory | 7 | 2026-12-20 |
+| 151 | Ning Bao | — | AdS/CFT, CFT, Entanglement & Geometry | 7 | 2026-08-29 |
+| 152 | Ricardo Espíndola | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 7 | 2026-12-12 |
+| 153 | Robert C. Myers | — | AdS/CFT, CFT, Celestial Holography, Entanglement & Geometry | 7 | 2026-12-10 |
+| 154 | Roberto Tateo | — | AdS/CFT, CFT, String Theory | 7 | 2026-11-26 |
+| 155 | Sabyasachi Maulik | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 7 | 2026-07-16 |
+| 156 | Saul Ramos-Sanchez | — | String Theory | 7 | 2026-12-17 |
+| 157 | Sebastian De Haro | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 7 | 2026-10-23 |
+| 158 | Shai M. Chester | — | AdS/CFT, CFT, String Theory | 7 | 2026-12-17 |
+| 159 | Shaun D. Hampton | — | AdS/CFT, CFT, String Theory | 7 | 2026-11-18 |
+| 160 | Sunandan Gangopadhyay | — | Geometric Gravity, Quantum Gravity | 7 | 2026-09-03 |
+| 161 | Takamasa Kanai | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 7 | 2026-10-07 |
+| 162 | Thomas G. Mertens | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 7 | 2026-11-01 |
+| 163 | Wu-zhong Guo | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 7 | 2026-11-21 |
+| 164 | Xi Yin | — | AdS/CFT, CFT, String Theory | 7 | 2026-11-26 |
+| 165 | Xiang Li | — | AdS/CFT, CFT | 7 | 2026-11-05 |
+| 166 | Xiang-Gan Liu | — | String Theory | 7 | 2026-12-17 |
+| 167 | Xin-Xiang Ju | — | AdS/CFT, CFT, Entanglement & Geometry | 7 | 2026-11-19 |
+| 168 | Ya-Wen Sun | — | AdS/CFT, CFT, Entanglement & Geometry | 7 | 2026-08-13 |
+| 169 | Yang Lei | — | AdS/CFT, CFT, Quantum Gravity, String Theory | 7 | 2026-12-19 |
+| 170 | Yu-Die Wan | — | AdS/CFT, Geometric Gravity, String Theory | 7 | 2026-12-17 |
+| 171 | Zixia Wei | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 7 | 2026-07-03 |
+| 172 | Abdullah Guvendi | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 6 | 2026-11-18 |
+| 173 | Adolfo Guarino | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-17 |
+| 174 | Alexander F. Kemper | — | Entanglement & Geometry | 6 | 2026-12-05 |
+| 175 | Alexandre Belin | — | AdS/CFT, CFT, String Theory | 6 | 2026-10-08 |
+| 176 | Aliasghar Parvizi | — | Celestial Holography, Quantum Gravity | 6 | 2026-10-04 |
+| 177 | Amir A. Khodahami | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 6 | 2026-11-21 |
+| 178 | Andrea Cristofoli | — | Asymptotic Symmetries, Geometric Gravity | 6 | 2026-09-12 |
+| 179 | Atakan Hilmi Fırat | — | CFT, String Theory | 6 | 2026-07-02 |
+| 180 | Ayan Banerjee | — | Entanglement & Geometry | 6 | 2026-12-17 |
+| 181 | Bernardo Fraiman | — | Quantum Gravity, String Theory | 6 | 2026-07-25 |
+| 182 | Bin Zhu | — | AdS/CFT, CFT, Celestial Holography, Quantum Gravity | 6 | 2026-12-19 |
+| 183 | Bojko N. Bakalov | — | Entanglement & Geometry | 6 | 2026-12-05 |
+| 184 | Bruno Valeixo Bento | — | AdS/CFT, String Theory | 6 | 2026-10-22 |
+| 185 | Carolina Matté Gregory | — | AdS/CFT, CFT, String Theory | 6 | 2026-11-12 |
+| 186 | Celio R. Muniz | — | Asymptotic Symmetries, Entanglement & Geometry, Quantum Gravity | 6 | 2026-12-07 |
+| 187 | Chen-Te Ma | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 6 | 2026-11-12 |
+| 188 | Chiara Toldo | — | AdS/CFT, String Theory | 6 | 2026-11-22 |
+| 189 | Cyril Closset | — | CFT | 6 | 2026-12-18 |
+| 190 | Daisuke Yoshida | — | Asymptotic Symmetries, Entanglement & Geometry | 6 | 2026-06-14 |
+| 191 | Daniele Oriti | — | Quantum Gravity | 6 | 2026-10-01 |
+| 192 | David Poland | — | CFT | 6 | 2026-12-10 |
+| 193 | Dimitrios Chatzis | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 6 | 2026-10-02 |
+| 194 | Dimitrios Toulikas | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-17 |
+| 195 | Dušan Đorđ ević | — | Asymptotic Symmetries, Celestial Holography, Entanglement & Geometry | 6 | 2026-08-15 |
+| 196 | Emil Otis Rosanowski | — | Entanglement & Geometry, String Theory | 6 | 2026-12-20 |
+| 197 | Ernesto Contreras | — | AdS/CFT, Geometric Gravity | 6 | 2026-08-02 |
+| 198 | Ewain Gwynne | — | Quantum Gravity | 6 | 2026-12-14 |
+| 199 | Fabian Ruehle | — | String Theory | 6 | 2026-12-10 |
+| 200 | Feng-Yin Cheng | — | Asymptotic Symmetries, Quantum Gravity | 6 | 2026-09-12 |
+| 201 | Foad Parsaei | — | Entanglement & Geometry | 6 | 2026-10-24 |
+| 202 | Francesco Del Porro | — | Entanglement & Geometry, Quantum Gravity | 6 | 2026-11-19 |
+| 203 | Gabriele Di Ubaldo | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 6 | 2026-11-27 |
+| 204 | Giovanni Cataldi | — | Entanglement & Geometry, String Theory | 6 | 2026-12-20 |
+| 205 | Gong Cheng | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 6 | 2026-11-11 |
+| 206 | Hajime Nagoya | — | CFT | 6 | 2026-11-01 |
+| 207 | Hare Krishna | — | AdS/CFT, CFT, Celestial Holography, Entanglement & Geometry +1 | 6 | 2026-08-15 |
+| 208 | Hongbao Zhang | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography, Entanglement & Geometry +1 | 6 | 2026-12-18 |
+| 209 | Hua-Bi Zeng | — | AdS/CFT | 6 | 2026-10-02 |
+| 210 | Hyun Jeong | — | Asymptotic Symmetries, Geometric Gravity | 6 | 2026-09-12 |
+| 211 | Hyun-Sik Jeong | — | AdS/CFT, CFT, Entanglement & Geometry | 6 | 2026-11-21 |
+| 212 | Ignatios Antoniadis | — | Quantum Gravity, String Theory | 6 | 2026-08-14 |
+| 213 | Ioannis Dalianis | — | Geometric Gravity, Quantum Gravity | 6 | 2026-09-24 |
+| 214 | Ioannis Tsiares | — | CFT, String Theory | 6 | 2026-11-06 |
+| 215 | Iosif Bena | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-17 |
+| 216 | Ivan Gusev | — | AdS/CFT, CFT, String Theory | 6 | 2026-10-11 |
+| 217 | Ivano Basile | — | AdS/CFT, CFT, Quantum Gravity, String Theory | 6 | 2026-12-18 |
+| 218 | J. Frenkel | — | Quantum Gravity | 6 | 2026-10-18 |
+| 219 | Jaber I. Taher | — | Entanglement & Geometry | 6 | 2026-12-05 |
+| 220 | Jackson R. Fliss | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity +1 | 6 | 2026-11-12 |
+| 221 | Jacqueline Caminiti | — | AdS/CFT, CFT, Entanglement & Geometry | 6 | 2026-11-14 |
+| 222 | Jason Miller | — | CFT, Quantum Gravity | 6 | 2026-10-25 |
+| 223 | Javier Moreno | — | AdS/CFT, CFT, Quantum Gravity | 6 | 2026-10-20 |
+| 224 | Jia Tian | — | AdS/CFT, CFT | 6 | 2026-11-27 |
+| 225 | Jia-Zhou Liu | — | AdS/CFT, Geometric Gravity | 6 | 2026-10-22 |
+| 226 | Jiang Long | — | Asymptotic Symmetries, CFT, Celestial Holography | 6 | 2026-08-02 |
+| 227 | Jiayue Yang | — | AdS/CFT, Entanglement & Geometry | 6 | 2026-12-20 |
+| 228 | Jorge E. Santos | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-17 |
+| 229 | Julian H. Toro | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-12 |
+| 230 | Jun Nian | — | AdS/CFT, Geometric Gravity | 6 | 2026-12-18 |
+| 231 | Kaho Yoshimura | — | Asymptotic Symmetries, Geometric Gravity | 6 | 2026-06-14 |
+| 232 | Katsuki Aoki | — | Asymptotic Symmetries, Geometric Gravity | 6 | 2026-09-12 |
+| 233 | Keun-Young Kim | — | AdS/CFT, CFT, Entanglement & Geometry | 6 | 2026-11-21 |
+| 234 | Kuang-Hung Chou | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 6 | 2026-07-26 |
+| 235 | Kwan Yun | — | AdS/CFT, CFT, Entanglement & Geometry | 6 | 2026-11-21 |
+| 236 | Lena Funcke | — | Entanglement & Geometry, String Theory | 6 | 2026-12-20 |
+| 237 | Li Li | — | AdS/CFT | 6 | 2026-10-02 |
+| 238 | M. Ali-Akbari | — | AdS/CFT, Entanglement & Geometry | 6 | 2026-11-17 |
+| 239 | M. Elbistan | — | Asymptotic Symmetries | 6 | 2026-10-03 |
+| 240 | M. Yousaf | — | Entanglement & Geometry, Quantum Gravity | 6 | 2026-09-16 |
+| 241 | Madison Hammond | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 6 | 2026-10-02 |
+| 242 | Mangesh Mandlik | — | AdS/CFT, CFT, Geometric Gravity | 6 | 2026-10-07 |
+| 243 | Manuel Del Piano | — | Geometric Gravity, Quantum Gravity | 6 | 2026-11-13 |
+| 244 | Mariana Graña | — | Quantum Gravity, String Theory | 6 | 2026-09-24 |
+| 245 | Mario Trigiante | — | AdS/CFT, Geometric Gravity, String Theory | 6 | 2026-07-30 |
+| 246 | Masashi Kawahira | — | String Theory | 6 | 2026-09-03 |
+| 247 | Matteo Selle | — | AdS/CFT, CFT, Entanglement & Geometry | 6 | 2026-12-18 |
+| 248 | Michal P. Heller | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity | 6 | 2026-08-13 |
+| 249 | Michèle Levi | — | AdS/CFT, String Theory | 6 | 2026-11-01 |
+| 250 | Ming Zhang | — | AdS/CFT, Entanglement & Geometry | 6 | 2026-12-20 |
+| 251 | Miquel Aparici | — | AdS/CFT, String Theory | 6 | 2026-10-22 |
+| 252 | Mukund Rangamani | — | AdS/CFT, CFT, String Theory | 6 | 2026-11-12 |
+| 253 | Naman Agarwal | — | String Theory | 6 | 2026-12-18 |
+| 254 | Nathan McStay | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-13 |
+| 255 | Nele Callebaut | — | AdS/CFT, CFT, Entanglement & Geometry | 6 | 2026-12-18 |
+| 256 | Niccolò Cribiori | — | AdS/CFT, String Theory | 6 | 2026-12-19 |
+| 257 | Nohhyun Myung | — | AdS/CFT, Entanglement & Geometry | 6 | 2026-12-20 |
+| 258 | P. -M. Zhang | — | Asymptotic Symmetries | 6 | 2026-10-03 |
+| 259 | P. A. Horvathy | — | Asymptotic Symmetries | 6 | 2026-10-03 |
+| 260 | Panagiotis Dorlis | — | Quantum Gravity | 6 | 2026-12-20 |
+| 261 | Panos Betzios | — | AdS/CFT, CFT, Entanglement & Geometry | 6 | 2026-12-03 |
+| 262 | Pedro Bargueño | — | AdS/CFT, Geometric Gravity | 6 | 2026-08-02 |
+| 263 | Peng Cheng | — | AdS/CFT, Asymptotic Symmetries, Geometric Gravity | 6 | 2026-10-03 |
+| 264 | Pietro Silvi | — | Entanglement & Geometry, String Theory | 6 | 2026-12-20 |
+| 265 | Prokopii Anempodistov | — | AdS/CFT, Quantum Gravity, String Theory | 6 | 2026-12-17 |
+| 266 | Raghav G. Jha | — | Entanglement & Geometry | 6 | 2026-12-05 |
+| 267 | Raphaël Dulac | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-17 |
+| 268 | Ratul Mahanta | — | String Theory | 6 | 2026-12-18 |
+| 269 | Reiko Liu | — | AdS/CFT, CFT, Celestial Holography | 6 | 2026-11-24 |
+| 270 | Ricardo T. Santamaria | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 6 | 2026-10-02 |
+| 271 | Roukaya Dekhil | — | Quantum Gravity, String Theory | 6 | 2026-12-17 |
+| 272 | S. Martins-Filho | — | Quantum Gravity | 6 | 2026-10-18 |
+| 273 | Samuel L. Braunstein | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 6 | 2026-08-15 |
+| 274 | Sara Rastgoo | — | Entanglement & Geometry | 6 | 2026-10-24 |
+| 275 | Sarben Sarkar | — | Quantum Gravity | 6 | 2026-12-20 |
+| 276 | Sean Seet | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-13 |
+| 277 | Sebastian Waeber | — | AdS/CFT, CFT | 6 | 2026-11-03 |
+| 278 | Seokchang Hong | — | Geometric Gravity | 6 | 2026-10-24 |
+| 279 | Sergei D. Odintsov | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 6 | 2026-12-08 |
+| 280 | Sergio Iguri | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-12 |
+| 281 | Seyed Morteza Hosseini | — | AdS/CFT, CFT | 6 | 2026-10-08 |
+| 282 | Shan-Ming Ruan | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 6 | 2026-11-05 |
+| 283 | Shengzhi Jin | — | CFT, Quantum Gravity | 6 | 2026-12-10 |
+| 284 | Simon Pekar | — | AdS/CFT, CFT, Celestial Holography, String Theory | 6 | 2026-12-10 |
+| 285 | Soumen Pari | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 6 | 2026-11-27 |
+| 286 | Stefan A. Kurlyand | — | AdS/CFT, CFT, String Theory | 6 | 2026-11-14 |
+| 287 | Stefano Giusto | — | AdS/CFT, CFT, String Theory | 6 | 2026-09-20 |
+| 288 | Subham Roy | — | AdS/CFT, String Theory | 6 | 2026-11-21 |
+| 289 | Suzanne Bintanja | — | AdS/CFT, CFT, Celestial Holography, Quantum Gravity +1 | 6 | 2026-10-29 |
+| 290 | Themistocles Zikopoulos | — | AdS/CFT, CFT, String Theory | 6 | 2026-12-10 |
+| 291 | Theodore Erler | — | CFT, String Theory | 6 | 2026-07-02 |
+| 292 | Tokiro Numasawa | — | CFT, Quantum Gravity, String Theory | 6 | 2026-11-22 |
+| 293 | Tomás Ortín | — | Quantum Gravity, String Theory | 6 | 2026-10-12 |
+| 294 | Vaishnavi Patil | — | AdS/CFT, CFT, Celestial Holography, Entanglement & Geometry +1 | 6 | 2026-08-15 |
+| 295 | Vinícius Bernardes | — | CFT, String Theory | 6 | 2026-07-02 |
+| 296 | Vladimir Kazakov | — | AdS/CFT, Quantum Gravity, String Theory | 6 | 2026-12-17 |
+| 297 | Wen-Jie Ma | — | AdS/CFT, CFT, Celestial Holography | 6 | 2026-11-24 |
+| 298 | Xuanting Ji | — | AdS/CFT, Entanglement & Geometry | 6 | 2026-09-11 |
+| 299 | Yifan Liu | — | CFT | 6 | 2026-08-23 |
+| 300 | Yuan Miao | — | CFT | 6 | 2026-06-27 |
+| 301 | Yuan Zhong | — | AdS/CFT, Celestial Holography, String Theory | 6 | 2026-12-17 |
+| 302 | Yuta Hamada | — | Entanglement & Geometry, Quantum Gravity, String Theory | 6 | 2026-10-24 |
+| 303 | Zhehan Li | — | AdS/CFT, CFT | 6 | 2026-11-27 |
+| 304 | Zhen-Tao He | — | AdS/CFT, Celestial Holography, String Theory | 6 | 2026-12-17 |
+| 305 | Zhenbin Yang | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 6 | 2026-12-05 |
+| 306 | Zheng-Wen Long | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 6 | 2026-09-17 |
+| 307 | Zhi-Wei Wang | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 6 | 2026-08-15 |
+| 308 | Zimo Sun | — | AdS/CFT, CFT | 6 | 2026-11-08 |
+| 309 | Abat Muratov | — | AdS/CFT, Entanglement & Geometry | 5 | 2026-10-25 |
+| 310 | Abhishake Sadhukhan | — | AdS/CFT, Entanglement & Geometry, String Theory | 5 | 2026-10-10 |
+| 311 | Aditya Sharma | — | AdS/CFT, CFT, Celestial Holography | 5 | 2026-11-28 |
+| 312 | Adrian Kent | — | Quantum Gravity | 5 | 2026-11-21 |
+| 313 | Ahmed Rakin Kamal | — | AdS/CFT, String Theory | 5 | 2026-12-17 |
+| 314 | Alejandro Ruipérez | — | AdS/CFT, CFT, Geometric Gravity, String Theory | 5 | 2026-08-28 |
+| 315 | Alessandro Fumagalli | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-12-03 |
+| 316 | Alessandro Vichi | — | AdS/CFT, CFT | 5 | 2026-11-05 |
+| 317 | Alexandre Arbey | — | Quantum Gravity | 5 | 2026-10-08 |
+| 318 | Amitava Choudhuri | — | Geometric Gravity, String Theory | 5 | 2026-10-30 |
+| 319 | Anastasios C. Petkou | — | AdS/CFT, CFT, String Theory | 5 | 2026-10-09 |
+| 320 | Andreas Blommaert | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 5 | 2026-09-27 |
+| 321 | Andrew Strominger | — | AdS/CFT, Asymptotic Symmetries, String Theory | 5 | 2026-12-03 |
+| 322 | Anıl Zenginoğlu | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography, String Theory | 5 | 2026-12-17 |
+| 323 | Arnav Advant | — | CFT | 5 | 2026-11-06 |
+| 324 | Arpan Bhattacharyya | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography, Entanglement & Geometry | 5 | 2026-08-22 |
+| 325 | Arun Kumar | — | Geometric Gravity, Quantum Gravity | 5 | 2026-07-02 |
+| 326 | Asato Tsuchiya | — | CFT, String Theory | 5 | 2026-11-11 |
+| 327 | Asikur Rahaman | — | CFT | 5 | 2026-11-06 |
+| 328 | Aude Corbeel | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-10-23 |
+| 329 | Ben Freivogel | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-12-03 |
+| 330 | Bianca Dittrich | — | AdS/CFT, Geometric Gravity, Quantum Gravity, String Theory | 5 | 2026-10-14 |
+| 331 | Bo Wang | — | AdS/CFT, CFT, String Theory | 5 | 2026-09-18 |
+| 332 | Bruno Sivilotti | — | AdS/CFT, CFT, Celestial Holography, Entanglement & Geometry | 5 | 2026-12-10 |
+| 333 | Ce Shen | — | Entanglement & Geometry | 5 | 2026-09-25 |
+| 334 | Chen Zhou | — | AdS/CFT, Quantum Gravity | 5 | 2026-11-01 |
+| 335 | Cristóbal Corral | — | AdS/CFT, CFT, String Theory | 5 | 2026-11-06 |
+| 336 | Cumrun Vafa | — | Quantum Gravity, String Theory | 5 | 2026-12-05 |
+| 337 | Davide Batic | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-11-12 |
+| 338 | Dawid Maskalaniec | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 5 | 2026-12-04 |
+| 339 | Denys Dutykh | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-11-12 |
+| 340 | Dionysios Anninos | — | Quantum Gravity | 5 | 2026-10-30 |
+| 341 | Dirk Schuricht | — | CFT, Entanglement & Geometry | 5 | 2026-12-04 |
+| 342 | Domenico Seminara | — | AdS/CFT, Quantum Gravity | 5 | 2026-11-26 |
+| 343 | Douglas Stanford | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-12-05 |
+| 344 | Edoardo Colombo | — | AdS/CFT, String Theory | 5 | 2026-12-17 |
+| 345 | Enrico Turetta | — | AdS/CFT, CFT, String Theory | 5 | 2026-12-17 |
+| 346 | Evan McDonough | — | Quantum Gravity, String Theory | 5 | 2026-08-01 |
+| 347 | F. Javier Marañón-González | — | CFT, Celestial Holography, Geometric Gravity | 5 | 2026-07-16 |
+| 348 | Federico Castellani | — | AdS/CFT, String Theory | 5 | 2026-08-28 |
+| 349 | Federico Compagnin | — | String Theory | 5 | 2026-12-19 |
+| 350 | Freddy P. Zen | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-11-22 |
+| 351 | Fuminori Okabayashi | — | AdS/CFT, Entanglement & Geometry | 5 | 2026-09-25 |
+| 352 | Geoffrey Compère | — | Asymptotic Symmetries | 5 | 2026-10-02 |
+| 353 | Grant N. Remmen | — | AdS/CFT, Asymptotic Symmetries, Geometric Gravity, Quantum Gravity +1 | 5 | 2026-12-17 |
+| 354 | Haifeng Tang | — | AdS/CFT | 5 | 2026-07-18 |
+| 355 | Harsh Anand | — | CFT | 5 | 2026-11-06 |
+| 356 | Hussain Gohar | — | Entanglement & Geometry, Geometric Gravity | 5 | 2026-10-16 |
+| 357 | J. Andrade | — | Geometric Gravity | 5 | 2026-09-10 |
+| 358 | Jacob March | — | AdS/CFT, CFT, Entanglement & Geometry | 5 | 2026-08-29 |
+| 359 | Jaeha Park | — | AdS/CFT, String Theory | 5 | 2026-11-20 |
+| 360 | Javier Olmedo | — | Quantum Gravity | 5 | 2026-12-09 |
+| 361 | Ji-seong Chae | — | AdS/CFT, CFT, String Theory | 5 | 2026-11-18 |
+| 362 | Jitendra Pal | — | AdS/CFT, Entanglement & Geometry | 5 | 2026-12-11 |
+| 363 | Johanna Erdmenger | — | AdS/CFT, CFT, String Theory | 5 | 2026-08-22 |
+| 364 | Joydeep Chakravarty | — | AdS/CFT, CFT | 5 | 2026-12-19 |
+| 365 | Justin R. David | — | AdS/CFT, CFT, Entanglement & Geometry | 5 | 2026-08-22 |
+| 366 | Kabir Bajaj | — | AdS/CFT, CFT, String Theory | 5 | 2026-11-13 |
+| 367 | Kazuharu Bamba | — | Entanglement & Geometry, Geometric Gravity | 5 | 2026-10-29 |
+| 368 | Kevin Nguyen | — | AdS/CFT, Asymptotic Symmetries, CFT, Celestial Holography | 5 | 2026-12-17 |
+| 369 | Koji Hashimoto | — | AdS/CFT, CFT | 5 | 2026-09-19 |
+| 370 | Kosei Fujiki | — | AdS/CFT, CFT, Quantum Gravity | 5 | 2026-08-06 |
+| 371 | Leonardo Sanhueza | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography | 5 | 2026-11-23 |
+| 372 | Lin-Qing Chen | — | Quantum Gravity | 5 | 2026-10-08 |
+| 373 | Lorenzo Herres | — | AdS/CFT, Asymptotic Symmetries, Geometric Gravity | 5 | 2026-12-04 |
+| 374 | Luca Ciambelli | — | Asymptotic Symmetries, Celestial Holography | 5 | 2026-11-23 |
+| 375 | Luca Griguolo | — | AdS/CFT, Quantum Gravity | 5 | 2026-11-26 |
+| 376 | Luca Tagliacozzo | — | CFT, Entanglement & Geometry | 5 | 2026-07-12 |
+| 377 | Luciano Petruzziello | — | Quantum Gravity | 5 | 2026-10-08 |
+| 378 | Luis Avilés | — | AdS/CFT, Asymptotic Symmetries, Entanglement & Geometry | 5 | 2026-12-13 |
+| 379 | M. Zeeshan Gul | — | Geometric Gravity | 5 | 2026-09-10 |
+| 380 | Malay K. Nandy | — | Asymptotic Symmetries, Geometric Gravity, Quantum Gravity | 5 | 2026-09-06 |
+| 381 | Marc Henneaux | — | Asymptotic Symmetries, Celestial Holography, String Theory | 5 | 2026-09-12 |
+| 382 | Matthew Dodelson | — | AdS/CFT, CFT, Quantum Gravity | 5 | 2026-10-25 |
+| 383 | Matthias R. Gaberdiel | — | AdS/CFT, CFT, String Theory | 5 | 2026-12-12 |
+| 384 | Michaël Sarrazin | — | String Theory | 5 | 2026-12-19 |
+| 385 | Miguel Hernandez-Segura | — | String Theory | 5 | 2026-11-20 |
+| 386 | Miguel Montero | — | AdS/CFT, CFT, String Theory | 5 | 2026-10-22 |
+| 387 | Milena Skvortsova | — | Entanglement & Geometry, Quantum Gravity | 5 | 2026-09-06 |
+| 388 | Moisés Bravo-Gaete | — | AdS/CFT, Quantum Gravity | 5 | 2026-11-20 |
+| 389 | Mozib Bin Awal | — | AdS/CFT, CFT, Geometric Gravity | 5 | 2026-11-11 |
+| 390 | Muhammad Zahid | — | AdS/CFT, Entanglement & Geometry | 5 | 2026-10-25 |
+| 391 | Nakwoo Kim | — | AdS/CFT, String Theory | 5 | 2026-11-21 |
+| 392 | Naoto Kan | — | String Theory | 5 | 2026-12-11 |
+| 393 | Nicolò Primi | — | AdS/CFT, CFT, String Theory | 5 | 2026-11-26 |
+| 394 | Nihar Ranjan Ghosh | — | Asymptotic Symmetries, Geometric Gravity, Quantum Gravity | 5 | 2026-09-06 |
+| 395 | Oriana Labrin | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography | 5 | 2026-11-28 |
+| 396 | Orr Sela | — | AdS/CFT, Entanglement & Geometry, String Theory | 5 | 2026-11-05 |
+| 397 | Oscar Fuentealba | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography | 5 | 2026-12-13 |
+| 398 | Oscar Varela | — | AdS/CFT, CFT, String Theory | 5 | 2026-11-27 |
+| 399 | Pabitra Ray | — | CFT | 5 | 2026-11-06 |
+| 400 | Partha Nandi | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 5 | 2026-09-12 |
+| 401 | Patharadanai Nuchino | — | AdS/CFT, CFT, String Theory | 5 | 2026-11-26 |
+| 402 | Pedro G. S. Fernandes | — | Quantum Gravity, String Theory | 5 | 2026-11-14 |
+| 403 | Pedro Vicente Marto | — | AdS/CFT, String Theory | 5 | 2026-11-27 |
+| 404 | Phongpichit Channuie | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 5 | 2026-09-01 |
+| 405 | Prahar Mitra | — | Asymptotic Symmetries, Celestial Holography | 5 | 2026-11-23 |
+| 406 | Pujian Mao | — | Asymptotic Symmetries, Celestial Holography | 5 | 2026-12-18 |
+| 407 | Run-Qiu Yang | — | AdS/CFT | 5 | 2026-10-29 |
+| 408 | Rustam Ibadov | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-12-16 |
+| 409 | S. K. Maurya | — | Entanglement & Geometry | 5 | 2026-11-04 |
+| 410 | Saeed Ullah Khan | — | AdS/CFT, Entanglement & Geometry | 5 | 2026-10-25 |
+| 411 | Samuel Brian | — | Quantum Gravity | 5 | 2026-10-30 |
+| 412 | Samuel Fedida | — | Quantum Gravity | 5 | 2026-11-21 |
+| 413 | Saptaswa Ghosh | — | AdS/CFT, CFT, Celestial Holography, String Theory | 5 | 2026-12-17 |
+| 414 | Sardor Murodov | — | Asymptotic Symmetries, Entanglement & Geometry, Quantum Gravity | 5 | 2026-12-19 |
+| 415 | Scott Collier | — | CFT, String Theory | 5 | 2026-12-05 |
+| 416 | Seiji Terashima | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 5 | 2026-10-22 |
+| 417 | Sergey N. Solodukhin | — | AdS/CFT, CFT, Entanglement & Geometry | 5 | 2026-12-04 |
+| 418 | Shahar Hod | — | Geometric Gravity | 5 | 2026-09-27 |
+| 419 | Shinji Hirano | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-08-26 |
+| 420 | Shiraz Minwalla | — | CFT | 5 | 2026-11-06 |
+| 421 | Shoichiro Miyashita | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-07-12 |
+| 422 | Shota Komatsu | — | AdS/CFT, CFT, String Theory | 5 | 2026-12-14 |
+| 423 | Shuang-Qing Wu | — | AdS/CFT, CFT, Geometric Gravity, String Theory | 5 | 2026-12-10 |
+| 424 | Sriram Akella | — | Entanglement & Geometry | 5 | 2026-11-12 |
+| 425 | Steffen Gielen | — | Quantum Gravity | 5 | 2026-10-05 |
+| 426 | Suchetan Das | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-12-12 |
+| 427 | Sumit R. Das | — | AdS/CFT, CFT, String Theory | 5 | 2026-08-01 |
+| 428 | Sébastien Robert | — | Asymptotic Symmetries, Celestial Holography | 5 | 2026-09-12 |
+| 429 | T. Banks | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-12-10 |
+| 430 | Tadashi Takayanagi | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 5 | 2026-08-06 |
+| 431 | Takanori Anegawa | — | AdS/CFT, Entanglement & Geometry | 5 | 2026-10-02 |
+| 432 | Tatsuya Seko | — | CFT, String Theory | 5 | 2026-11-11 |
+| 433 | Tolaniddin Nurmukhamedov | — | AdS/CFT, Entanglement & Geometry | 5 | 2026-10-25 |
+| 434 | Tomasz Pawłowski | — | Quantum Gravity | 5 | 2026-08-06 |
+| 435 | Tsvi Piran | — | Geometric Gravity | 5 | 2026-09-27 |
+| 436 | Ulf Lindström | — | AdS/CFT, CFT, String Theory | 5 | 2026-11-10 |
+| 437 | Vasco Gonçalves | — | AdS/CFT, CFT | 5 | 2026-12-12 |
+| 438 | Victor Ivo | — | AdS/CFT, String Theory | 5 | 2026-12-18 |
+| 439 | Vincent Vennin | — | Entanglement & Geometry, Quantum Gravity | 5 | 2026-10-08 |
+| 440 | Vipul Kumar | — | CFT | 5 | 2026-11-06 |
+| 441 | Vishnu Rajagopal | — | Quantum Gravity | 5 | 2026-12-19 |
+| 442 | Weiwei Wang | — | AdS/CFT, Entanglement & Geometry | 5 | 2026-10-25 |
+| 443 | Wen-Bin Liu | — | Asymptotic Symmetries | 5 | 2026-10-02 |
+| 444 | Yang Liu | — | String Theory | 5 | 2026-11-01 |
+| 445 | Yasutaka Koga | — | AdS/CFT, CFT, Quantum Gravity | 5 | 2026-10-25 |
+| 446 | Yiru Wang | — | AdS/CFT, Asymptotic Symmetries, CFT, Celestial Holography | 5 | 2026-12-06 |
+| 447 | Yu Nakayama | — | CFT | 5 | 2026-11-05 |
+| 448 | Yu-ki Suzuki | — | AdS/CFT, CFT, Celestial Holography, Quantum Gravity | 5 | 2026-11-15 |
+| 449 | Zezhou Hu | — | AdS/CFT, CFT, Celestial Holography, String Theory | 5 | 2026-11-24 |
+| 450 | Zhengwei Liu | — | AdS/CFT, Quantum Gravity | 5 | 2026-12-16 |
+| 451 | Zoltan Bajnok | — | AdS/CFT, CFT, Entanglement & Geometry | 5 | 2026-11-07 |
+| 452 | Álvaro Mozota Frauca | — | Quantum Gravity | 5 | 2026-07-03 |
+| 453 | Abay Zhakenov | — | CFT | 4 | 2026-08-15 |
+| 454 | Abhirup Bhattacharya | — | AdS/CFT, CFT, Quantum Gravity | 4 | 2026-08-27 |
+| 455 | Abhisek Sahu | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 4 | 2026-10-08 |
+| 456 | Ahmad Al-Badawi | — | AdS/CFT, Geometric Gravity | 4 | 2026-09-10 |
+| 457 | Ahmed Almheiri | — | AdS/CFT, CFT, Quantum Gravity | 4 | 2026-12-03 |
+| 458 | Akira Otsuki | — | Entanglement & Geometry | 4 | 2026-11-27 |
+| 459 | Alek Bedroya | — | Quantum Gravity | 4 | 2026-08-14 |
+| 460 | Alessandro Piazza | — | AdS/CFT, CFT | 4 | 2026-11-05 |
+| 461 | Alessandro Tomasiello | — | AdS/CFT, String Theory | 4 | 2026-12-19 |
+| 462 | Alexander Zhiboedov | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 4 | 2026-12-03 |
+| 463 | Alfonso V. Ramallo | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 4 | 2026-08-27 |
+| 464 | Alfredo Guevara | — | AdS/CFT, Asymptotic Symmetries, String Theory | 4 | 2026-10-10 |
+| 465 | Allah Ditta | — | Entanglement & Geometry | 4 | 2026-08-15 |
+| 466 | Andrea Nützi | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography | 4 | 2026-12-09 |
+| 467 | André G. Henriques | — | CFT | 4 | 2026-12-11 |
+| 468 | Angel M. Uranga | — | AdS/CFT, CFT, String Theory | 4 | 2026-07-16 |
+| 469 | Anirudhda Shinde | — | Geometric Gravity | 4 | 2026-10-07 |
+| 470 | Anuar Idrissov | — | Geometric Gravity, Quantum Gravity | 4 | 2026-10-03 |
+| 471 | Anupam Mazumdar | — | AdS/CFT, Quantum Gravity | 4 | 2026-10-08 |
+| 472 | Apor Roth | — | CFT | 4 | 2026-12-07 |
+| 473 | Aravind Aikot | — | AdS/CFT, String Theory | 4 | 2026-12-19 |
+| 474 | Arpad Hegedus | — | CFT | 4 | 2026-12-07 |
+| 475 | Arthur Hebecker | — | AdS/CFT, String Theory | 4 | 2026-11-27 |
+| 476 | Ashoke Sen | — | String Theory | 4 | 2026-10-22 |
+| 477 | Aytül Filiz | — | AdS/CFT, CFT, Quantum Gravity | 4 | 2026-06-27 |
+| 478 | B. Turimov | — | Entanglement & Geometry | 4 | 2026-10-21 |
+| 479 | Bartlomiej Czech | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity | 4 | 2026-12-12 |
+| 480 | Bekzod Rahmatov | — | Asymptotic Symmetries, Entanglement & Geometry, Quantum Gravity | 4 | 2026-09-19 |
+| 481 | Beni Yoshida | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 4 | 2026-12-10 |
+| 482 | Biao Lian | — | CFT, Entanglement & Geometry | 4 | 2026-12-04 |
+| 483 | Bob Knighton | — | AdS/CFT, CFT, String Theory | 4 | 2026-12-12 |
+| 484 | Bobby Ezhuthachan | — | AdS/CFT, CFT, Entanglement & Geometry | 4 | 2026-11-21 |
+| 485 | Bowen Chen | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 4 | 2026-12-12 |
+| 486 | Bowen Shi | — | CFT, Entanglement & Geometry | 4 | 2026-12-04 |
+| 487 | Brandon C. Rayhaun | — | CFT | 4 | 2026-09-03 |
+| 488 | Camille Eloy | — | AdS/CFT, Geometric Gravity, String Theory | 4 | 2026-12-17 |
+| 489 | Carlos E. Romero-Figueroa | — | AdS/CFT, Geometric Gravity | 4 | 2026-10-22 |
+| 490 | Changhyun Ahn | — | Asymptotic Symmetries, CFT, Celestial Holography, String Theory | 4 | 2026-10-07 |
+| 491 | Charlie Cummings | — | Entanglement & Geometry | 4 | 2026-09-19 |
+| 492 | Christian Aoufia | — | Quantum Gravity, String Theory | 4 | 2026-10-23 |
+| 493 | Christoph F. Uhlemann | — | AdS/CFT, String Theory | 4 | 2026-10-01 |
+| 494 | ChunJun Cao | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 4 | 2026-08-13 |
+| 495 | Clara Roldán-Domínguez | — | AdS/CFT, CFT, String Theory | 4 | 2026-12-17 |
+| 496 | Clément Virally | — | AdS/CFT, CFT, String Theory | 4 | 2026-11-30 |
+| 497 | Cong Zhang | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 4 | 2026-11-10 |
+| 498 | Daniel Grumiller | — | AdS/CFT, Asymptotic Symmetries, CFT, Celestial Holography | 4 | 2026-12-17 |
+| 499 | Daniel Junghans | — | String Theory | 4 | 2026-10-01 |
+| 500 | Daniel Robbins | — | AdS/CFT, String Theory | 4 | 2026-11-21 |
+| 501 | Daniele R. Pavarini | — | AdS/CFT, CFT, String Theory | 4 | 2026-12-17 |
+| 502 | David Dudal | — | AdS/CFT, Geometric Gravity | 4 | 2026-11-07 |
+| 503 | David H. Wu | — | Quantum Gravity, String Theory | 4 | 2026-12-11 |
+| 504 | David Kubiznak | — | AdS/CFT, CFT, Geometric Gravity | 4 | 2026-11-12 |
+| 505 | Deep Mazumdar | — | AdS/CFT, Asymptotic Symmetries, CFT | 4 | 2026-08-21 |
+| 506 | Dhruba Jyoti Gogoi | — | AdS/CFT | 4 | 2026-07-10 |
+| 507 | Eduardo Casali | — | AdS/CFT, String Theory | 4 | 2026-12-05 |
+| 508 | Edward Witten | — | AdS/CFT, CFT, Entanglement & Geometry | 4 | 2026-06-19 |
+| 509 | Eleftherios Papantonopoulos | — | AdS/CFT, CFT, Entanglement & Geometry | 4 | 2026-12-04 |
+| 510 | Eleonora Alfinito | — | AdS/CFT, Entanglement & Geometry | 4 | 2026-06-21 |
+| 511 | Elli Pomoni | — | CFT, String Theory | 4 | 2026-11-21 |
+| 512 | Emil Have | — | Celestial Holography | 4 | 2026-10-24 |
+| 513 | Emil J. Martinec | — | AdS/CFT, Quantum Gravity, String Theory | 4 | 2026-11-26 |
+| 514 | Erdem Sucu | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 4 | 2026-11-04 |
+| 515 | Eric Lescano | — | Celestial Holography, String Theory | 4 | 2026-12-05 |
+| 516 | Eveliina Peltola | — | CFT | 4 | 2026-08-26 |
+| 517 | Fabiana De Cesare | — | AdS/CFT, CFT | 4 | 2026-07-24 |
+| 518 | Fabiano Feleppa | — | Celestial Holography, Quantum Gravity | 4 | 2026-11-27 |
+| 519 | Fabio Mantegazza | — | AdS/CFT, CFT, String Theory | 4 | 2026-11-21 |
+| 520 | Faisal Javed | — | AdS/CFT, Entanglement & Geometry | 4 | 2026-11-21 |
+| 521 | Faizuddin Ahmed | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 4 | 2026-09-04 |
+| 522 | Fech Scen Khoo | — | Entanglement & Geometry | 4 | 2026-10-31 |
+| 523 | Federico Ambrosino | — | AdS/CFT, CFT, String Theory | 4 | 2026-10-24 |
+| 524 | Fernando M. Belchior | — | Quantum Gravity | 4 | 2026-09-03 |
+| 525 | Fiona K. Seibold | — | String Theory | 4 | 2026-12-07 |
+| 526 | Francesco Ferrarin | — | CFT, Quantum Gravity, String Theory | 4 | 2026-11-07 |
+| 527 | Gabriel Arenas-Henriquez | — | AdS/CFT, CFT, Geometric Gravity, String Theory | 4 | 2026-11-19 |
+| 528 | Gabriel Menezes | — | Asymptotic Symmetries, Celestial Holography | 4 | 2026-08-01 |
+| 529 | Gautam Mandal | — | Entanglement & Geometry, String Theory | 4 | 2026-10-27 |
+| 530 | Giorgio Pizzolo | — | Asymptotic Symmetries, Celestial Holography | 4 | 2026-12-04 |
+| 531 | Giuseppe Dibitetto | — | AdS/CFT, CFT, String Theory | 4 | 2026-06-06 |
+| 532 | Giuseppe Sudano | — | AdS/CFT, CFT, String Theory | 4 | 2026-12-17 |
+| 533 | Gokhan Alkac | — | AdS/CFT, CFT, Geometric Gravity | 4 | 2026-09-29 |
+| 534 | Goksu C. Toga | — | Entanglement & Geometry | 4 | 2026-09-26 |
+| 535 | Guanda Lin | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 4 | 2026-09-12 |
+| 536 | Guilherme Leite Pimentel | — | AdS/CFT, Quantum Gravity | 4 | 2026-10-30 |
+| 537 | Gustavo J. Turiaci | — | AdS/CFT, Geometric Gravity, Quantum Gravity, String Theory | 4 | 2026-10-16 |
+| 538 | H. T. Özer | — | AdS/CFT, CFT, Quantum Gravity | 4 | 2026-06-27 |
+| 539 | Hamed Adami | — | AdS/CFT, CFT | 4 | 2026-11-07 |
+| 540 | Hans Peter Nilles | — | String Theory | 4 | 2026-12-17 |
+| 541 | Hee-Cheol Kim | — | String Theory | 4 | 2026-07-31 |
+| 542 | Hemwati Nandan | — | Entanglement & Geometry, Quantum Gravity | 4 | 2026-12-09 |
+| 543 | Hongguang Liu | — | AdS/CFT, Quantum Gravity | 4 | 2026-12-11 |
+| 544 | Ian Le Meur | — | String Theory | 4 | 2026-12-07 |
+| 545 | Izzet Sakalli | — | AdS/CFT, CFT, Geometric Gravity | 4 | 2026-09-04 |
+| 546 | Jafar Sadeghi | — | AdS/CFT, Geometric Gravity | 4 | 2026-11-04 |
+| 547 | James E. Tener | — | CFT | 4 | 2026-12-11 |
+| 548 | Jeevan Chandra | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity +1 | 4 | 2026-10-24 |
+| 549 | Jelle Hartong | — | Asymptotic Symmetries, Celestial Holography | 4 | 2026-12-11 |
+| 550 | Jeremy van der Heijden | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity, Quantum Gravity | 4 | 2026-12-10 |
+| 551 | Ji Hoon Lee | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 4 | 2026-12-14 |
+| 552 | Jiaju Zhang | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 4 | 2026-10-21 |
+| 553 | Jingchao Zhang | — | AdS/CFT, Quantum Gravity | 4 | 2026-07-16 |
+| 554 | John McGreevy | — | CFT | 4 | 2026-11-05 |
+| 555 | Jonathan Whittle | — | AdS/CFT, String Theory | 4 | 2026-10-02 |
+| 556 | Jordan Cotler | — | CFT, Quantum Gravity | 4 | 2026-09-26 |
+| 557 | Jose Luis Blázquez-Salcedo | — | Entanglement & Geometry | 4 | 2026-10-31 |
+| 558 | Joseph Smith | — | String Theory | 4 | 2026-12-07 |
+| 559 | José Luis V. Cerdeira | — | Quantum Gravity, String Theory | 4 | 2026-10-12 |
+| 560 | Juan F. Pedraza | — | AdS/CFT, CFT, Entanglement & Geometry | 4 | 2026-08-22 |
+| 561 | Julien Barrat | — | CFT | 4 | 2026-12-11 |
+| 562 | Junchen Rong | — | CFT | 4 | 2026-11-06 |
+| 563 | Jutta Kunz | — | Entanglement & Geometry | 4 | 2026-10-31 |
+| 564 | Kai Xu | — | Quantum Gravity, String Theory | 4 | 2026-07-31 |
+| 565 | Kai-Yu Zhang | — | Asymptotic Symmetries, Celestial Holography, Geometric Gravity | 4 | 2026-12-17 |
+| 566 | Kanato Goto | — | Entanglement & Geometry, Quantum Gravity | 4 | 2026-12-18 |
+| 567 | Keiju Murata | — | AdS/CFT, CFT, Quantum Gravity | 4 | 2026-10-22 |
+| 568 | Kenta Suzuki | — | AdS/CFT, CFT, Celestial Holography, Entanglement & Geometry | 4 | 2026-12-18 |
+| 569 | Kentaroh Yoshida | — | AdS/CFT, String Theory | 4 | 2026-12-11 |
+| 570 | Ki-Seok Kim | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 4 | 2026-12-06 |
+| 571 | Klaas Parmentier | — | AdS/CFT, CFT, String Theory | 4 | 2026-11-14 |
+| 572 | Kokin Cho | — | Entanglement & Geometry | 4 | 2026-11-27 |
+| 573 | Komeil Babaei Velni | — | Entanglement & Geometry, String Theory | 4 | 2026-12-16 |
+| 574 | Leo Rodriguez | — | AdS/CFT, Entanglement & Geometry, String Theory | 4 | 2026-12-09 |
+| 575 | Leopoldo A. Pando Zayas | — | AdS/CFT, Quantum Gravity | 4 | 2026-07-16 |
+| 576 | Li-Jun Tian | — | AdS/CFT, Entanglement & Geometry | 4 | 2026-12-03 |
+| 577 | Liang Ma | — | AdS/CFT, CFT, Geometric Gravity, String Theory | 4 | 2026-12-03 |
+| 578 | Ling Lin | — | String Theory | 4 | 2026-11-21 |
+| 579 | Ling-Zheng Xia | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 4 | 2026-11-13 |
+| 580 | Lixin Xu | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 4 | 2026-11-13 |
+| 581 | Luca V. Iliesiu | — | Entanglement & Geometry, Quantum Gravity | 4 | 2026-11-27 |
+| 582 | Luis A. Anchordoqui | — | Quantum Gravity | 4 | 2026-08-14 |
+| 583 | Luis Manuel González-Romero | — | Entanglement & Geometry | 4 | 2026-10-31 |
+| 584 | Lukas Kaufmann | — | Quantum Gravity, String Theory | 4 | 2026-12-19 |
+| 585 | Lukas W. Lindwasser | — | AdS/CFT, Quantum Gravity | 4 | 2026-10-30 |
+| 586 | M. C. Araújo | — | Entanglement & Geometry | 4 | 2026-10-19 |
+| 587 | Mahdi Kord Zangeneh | — | AdS/CFT, CFT, Celestial Holography, Entanglement & Geometry | 4 | 2026-10-15 |
+| 588 | Mao-Zhong Shao | — | AdS/CFT | 4 | 2026-12-19 |
+| 589 | Marc S. Klinger | — | Asymptotic Symmetries | 4 | 2026-07-11 |
+| 590 | Marcela Cárdenas | — | AdS/CFT, Asymptotic Symmetries, Geometric Gravity | 4 | 2026-11-28 |
+| 591 | Marco Refuto | — | Celestial Holography, Quantum Gravity | 4 | 2026-12-05 |
+| 592 | Maria Derda | — | Asymptotic Symmetries, CFT | 4 | 2026-12-12 |
+| 593 | Marija Tomašević | — | Entanglement & Geometry, String Theory | 4 | 2026-06-19 |
+| 594 | Mark Van Raamsdonk | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity, Quantum Gravity +1 | 4 | 2026-11-05 |
+| 595 | Maryem Jemri | — | AdS/CFT, String Theory | 4 | 2026-11-14 |
+| 596 | Matteo Beccaria | — | AdS/CFT, Entanglement & Geometry | 4 | 2026-06-21 |
+| 597 | Mauricio Valenzuela | — | CFT, Celestial Holography | 4 | 2026-09-02 |
+| 598 | Mehdi Ahmadi-Jahmani | — | Celestial Holography | 4 | 2026-10-04 |
+| 599 | Mehdi Hakami Shalamzari | — | AdS/CFT, CFT, Celestial Holography, Entanglement & Geometry | 4 | 2026-10-15 |
+| 600 | Michael Imseis | — | Asymptotic Symmetries, Celestial Holography | 4 | 2026-11-23 |
+| 601 | Michele Cicoli | — | Quantum Gravity, String Theory | 4 | 2026-08-01 |
+| 602 | Mojtaba Shahbazi | — | AdS/CFT, Entanglement & Geometry | 4 | 2026-09-18 |
+| 603 | Moshe Rozali | — | AdS/CFT, CFT, Entanglement & Geometry | 4 | 2026-11-27 |
+| 604 | Muldrow Etheredge | — | Quantum Gravity, String Theory | 4 | 2026-09-05 |
+| 605 | Nan Bai | — | AdS/CFT | 4 | 2026-12-19 |
+| 606 | Natan Andrei | — | CFT | 4 | 2026-08-15 |
+| 607 | Naveen Balaji Umasankar | — | CFT | 4 | 2026-12-10 |
+| 608 | Niall T. Macpherson | — | AdS/CFT, CFT, String Theory | 4 | 2026-10-22 |
+| 609 | Nicolò Petri | — | AdS/CFT, CFT, String Theory | 4 | 2026-06-06 |
+| 610 | Niloofar Vardian | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 4 | 2026-10-10 |
+| 611 | Oleksandr Diatlyk | — | AdS/CFT, CFT | 4 | 2026-11-08 |
+| 612 | Olga Papadoulaki | — | AdS/CFT, CFT, Entanglement & Geometry | 4 | 2026-12-03 |
+| 613 | Omar Mustafa | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 4 | 2026-11-14 |
+| 614 | Omer Guleryuz | — | AdS/CFT, Geometric Gravity, String Theory | 4 | 2026-12-12 |
+| 615 | Onkar Parrikar | — | AdS/CFT, CFT, Quantum Gravity | 4 | 2026-08-27 |
+| 616 | Pablo Navarro Moreno | — | Entanglement & Geometry | 4 | 2026-10-31 |
+| 617 | Pablo Rodríguez | — | AdS/CFT, Asymptotic Symmetries, Entanglement & Geometry | 4 | 2026-12-13 |
+| 618 | Paolo Benincasa | — | AdS/CFT, Quantum Gravity | 4 | 2026-10-30 |
+| 619 | Paolo Pani | — | Geometric Gravity, Quantum Gravity, String Theory | 4 | 2026-12-11 |
+| 620 | Parijat Dey | — | AdS/CFT, CFT, Entanglement & Geometry | 4 | 2026-12-12 |
+| 621 | Paul Ghiringhelli | — | AdS/CFT, CFT, Entanglement & Geometry | 4 | 2026-12-03 |
+| 622 | Paul Roux | — | CFT | 4 | 2026-12-10 |
+| 623 | Peng Zhao | — | AdS/CFT, Geometric Gravity | 4 | 2026-09-17 |
+| 624 | Petarpa Boonserm | — | AdS/CFT, Geometric Gravity | 4 | 2026-12-01 |
 | 625 | Pinak Banerjee | — | AdS/CFT, String Theory | 4 | 2026-09-17 |
 | 626 | Pradip Kattel | — | CFT | 4 | 2026-08-15 |
 | 627 | Pratik Rath | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 4 | 2026-12-19 |
@@ -797,2135 +797,2135 @@ _Updated 2026-12-19 &middot; 3546 researchers tracked_
 | 791 | Antonia M. Frassino | — | AdS/CFT | 3 | 2026-12-17 |
 | 792 | Antonia Montecinos | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-08-02 |
 | 793 | Antonio Amariti | — | AdS/CFT, String Theory | 3 | 2026-10-02 |
-| 794 | Antonio Riotto | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-09-26 |
-| 795 | António Torres Manso | — | Quantum Gravity | 3 | 2026-09-27 |
-| 796 | Apashanka Das | — | Geometric Gravity | 3 | 2026-06-13 |
-| 797 | Aram Bahroz Brzo | — | Quantum Gravity | 3 | 2026-08-20 |
-| 798 | Aranya Bhattacharya | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-13 |
-| 799 | Arcangelo Pernace | — | Quantum Gravity | 3 | 2026-06-18 |
-| 800 | Arkajyoti Manna | — | AdS/CFT, String Theory | 3 | 2026-06-19 |
-| 801 | Armin Hatefi | — | String Theory | 3 | 2026-11-22 |
-| 802 | Arpit Das | — | AdS/CFT | 3 | 2026-12-13 |
-| 803 | Arpita Mitra | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-12-06 |
-| 804 | Arshid Shabir | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-15 |
-| 805 | Arthur Lipstein | — | AdS/CFT, CFT, Celestial Holography, String Theory | 3 | 2026-09-07 |
-| 806 | Artyom P. Nevecheria | — | Quantum Gravity | 3 | 2026-07-18 |
-| 807 | Asalkhon Alimova | — | Entanglement & Geometry | 3 | 2026-08-14 |
-| 808 | Ashish Chandra | — | AdS/CFT | 3 | 2026-08-29 |
-| 809 | Ashish Shukla | — | Celestial Holography | 3 | 2026-09-19 |
-| 810 | Asier Alonso-Bardaji | — | Quantum Gravity | 3 | 2026-09-27 |
-| 811 | Asifa Ashraf | — | Entanglement & Geometry | 3 | 2026-08-15 |
-| 812 | Athanasios Zoumis | — | String Theory | 3 | 2026-09-06 |
-| 813 | Atharva Naik | — | Entanglement & Geometry, Quantum Gravity | 3 | 2026-10-24 |
-| 814 | Atsushi Ueda | — | CFT | 3 | 2026-11-22 |
-| 815 | Aurélie Strömholm Sangaré | — | AdS/CFT, String Theory | 3 | 2026-06-11 |
-| 816 | Avijit Sen Majumder | — | Quantum Gravity | 3 | 2026-06-18 |
-| 817 | Ayan Chatterjee | — | Geometric Gravity | 3 | 2026-08-29 |
-| 818 | Ayan Kumar Naskar | — | Quantum Gravity | 3 | 2026-06-18 |
-| 819 | Ayla Rossboth | — | CFT, Entanglement & Geometry | 3 | 2026-12-18 |
-| 820 | B. Koch | — | Geometric Gravity | 3 | 2026-05-24 |
-| 821 | Baptiste Cerclé | — | CFT | 3 | 2026-08-06 |
-| 822 | Basie Seibert | — | Quantum Gravity | 3 | 2026-06-07 |
-| 823 | Bastien Girault | — | AdS/CFT, CFT | 3 | 2026-11-28 |
-| 824 | Beatrix Mühlmann | — | CFT, String Theory | 3 | 2026-10-04 |
-| 825 | Behrouz Mirza | — | AdS/CFT | 3 | 2026-11-27 |
-| 826 | Benjamin Sauer | — | String Theory | 3 | 2026-10-25 |
-| 827 | Benjamin Suzzoni | — | CFT | 3 | 2026-11-19 |
-| 828 | Benoit Estienne | — | CFT, Entanglement & Geometry | 3 | 2026-12-18 |
-| 829 | Bertrand Berche | — | AdS/CFT, Geometric Gravity | 3 | 2026-07-18 |
-| 830 | Bertrand Giraud | — | Entanglement & Geometry | 3 | 2026-11-07 |
-| 831 | Bhasker Shukla | — | AdS/CFT | 3 | 2026-08-22 |
-| 832 | Bidyut Hazarika | — | Geometric Gravity | 3 | 2026-05-28 |
-| 833 | Bing-Nan Liu | — | Quantum Gravity | 3 | 2026-06-14 |
-| 834 | Bingbing Chen | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-23 |
-| 835 | Bingtian Ye | — | Entanglement & Geometry | 3 | 2026-09-06 |
-| 836 | Binye Dong | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-10-04 |
-| 837 | Bo Sundborg | — | AdS/CFT, String Theory | 3 | 2026-11-10 |
-| 838 | Bo-Rui Li | — | CFT | 3 | 2026-08-09 |
-| 839 | Bobomurat Ahmedov | — | Asymptotic Symmetries, Entanglement & Geometry | 3 | 2026-09-19 |
-| 840 | Bogdan Stefański | — | CFT | 3 | 2026-09-25 |
-| 841 | Boris A. Khanikati | — | AdS/CFT, CFT | 3 | 2026-10-10 |
-| 842 | Boris De Vos | — | CFT | 3 | 2026-11-22 |
-| 843 | Boris Kjær | — | Entanglement & Geometry | 3 | 2026-11-12 |
-| 844 | Boris Kruglikov | — | Celestial Holography | 3 | 2026-07-02 |
-| 845 | Boris Post | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity | 3 | 2026-10-24 |
-| 846 | Boyang Yu | — | AdS/CFT, CFT, Celestial Holography | 3 | 2026-12-06 |
-| 847 | Brandon Robinson | — | CFT | 3 | 2026-11-19 |
-| 848 | Brenno Carlini Vallilo | — | AdS/CFT, String Theory | 3 | 2026-07-31 |
-| 849 | Brian R. Williams | — | CFT | 3 | 2026-08-08 |
-| 850 | Brian R. Zielazienski | — | AdS/CFT, String Theory | 3 | 2026-11-01 |
-| 851 | Brin Harper | — | Quantum Gravity | 3 | 2026-06-12 |
-| 852 | Bruce A. Bassett | — | AdS/CFT | 3 | 2026-10-23 |
-| 853 | Bruno Bertini | — | Entanglement & Geometry | 3 | 2026-06-21 |
-| 854 | Bruno Le Floch | — | CFT | 3 | 2026-07-03 |
-| 855 | Bruno Toniato | — | AdS/CFT, Geometric Gravity | 3 | 2026-11-07 |
-| 856 | C. L. Ahmed Rizwan | — | AdS/CFT, Geometric Gravity | 3 | 2026-11-01 |
-| 857 | C. R. Muniz | — | Entanglement & Geometry | 3 | 2026-12-10 |
-| 858 | Cameron Gibson | — | AdS/CFT, String Theory | 3 | 2026-11-28 |
-| 859 | Carl Jordan Eriksen | — | Asymptotic Symmetries | 3 | 2026-10-22 |
-| 860 | Carlo Branchina | — | Quantum Gravity | 3 | 2026-06-18 |
-| 861 | Carlos A. Sánchez-Villalobos | — | CFT | 3 | 2026-11-05 |
-| 862 | Carlos Fulgado-Claudio | — | Quantum Gravity | 3 | 2026-11-07 |
-| 863 | Carmelo P. Martin | — | Celestial Holography | 3 | 2026-10-16 |
-| 864 | Challenger Mishra | — | String Theory | 3 | 2026-06-28 |
-| 865 | Changqing Liu | — | AdS/CFT | 3 | 2026-10-22 |
-| 866 | Changrim Ahn | — | CFT | 3 | 2026-08-27 |
-| 867 | Charles Arnal | — | String Theory | 3 | 2026-06-28 |
-| 868 | Charlotte Kristjansen | — | AdS/CFT | 3 | 2026-08-14 |
-| 869 | Chengye Yu | — | AdS/CFT, Geometric Gravity | 3 | 2026-07-25 |
-| 870 | Chengyu Bi | — | Quantum Gravity | 3 | 2026-07-26 |
-| 871 | Chenqi Meng | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-10-09 |
-| 872 | Chiara Coviello | — | AdS/CFT | 3 | 2026-09-20 |
-| 873 | Chihiro Matsui | — | Quantum Gravity | 3 | 2026-12-17 |
-| 874 | Chris Akers | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-12-19 |
-| 875 | Christian H. Johansen | — | AdS/CFT, Quantum Gravity | 3 | 2026-11-06 |
-| 876 | Christian Hoelbling | — | Entanglement & Geometry | 3 | 2026-09-20 |
-| 877 | Christian Saemann | — | String Theory | 3 | 2026-10-11 |
-| 878 | Christoph Karrasch | — | CFT | 3 | 2026-09-12 |
-| 879 | Christopher Couzens | — | AdS/CFT, CFT, String Theory | 3 | 2026-12-13 |
-| 880 | Christopher Rosen | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-26 |
-| 881 | Claudio Corianò | — | CFT | 3 | 2026-08-09 |
-| 882 | Clement Delcamp | — | Entanglement & Geometry | 3 | 2026-11-12 |
-| 883 | Colin Rylands | — | CFT, Entanglement & Geometry | 3 | 2026-07-24 |
-| 884 | Congkao Wen | — | AdS/CFT, CFT, String Theory | 3 | 2026-07-26 |
-| 885 | Connor Behan | — | AdS/CFT, String Theory | 3 | 2026-12-03 |
-| 886 | Coraline Bacq | — | AdS/CFT, CFT | 3 | 2026-06-11 |
-| 887 | Corentin Vitel | — | AdS/CFT, Asymptotic Symmetries | 3 | 2026-08-02 |
-| 888 | Cristian Quinzacara | — | Entanglement & Geometry | 3 | 2026-08-20 |
-| 889 | Cristina Sardón | — | Geometric Gravity | 3 | 2026-08-09 |
-| 890 | Cristobal Laporte | — | Geometric Gravity | 3 | 2026-11-21 |
-| 891 | D. Dou | — | Entanglement & Geometry | 3 | 2026-09-12 |
-| 892 | D. G. C. McKeon | — | Quantum Gravity | 3 | 2026-10-18 |
-| 893 | D. Santana | — | Geometric Gravity | 3 | 2026-08-16 |
-| 894 | D. V. Diakonov | — | Entanglement & Geometry | 3 | 2026-10-11 |
-| 895 | Da-Shin Lee | — | Entanglement & Geometry | 3 | 2026-05-24 |
-| 896 | Dalimil Mazac | — | CFT | 3 | 2026-11-07 |
-| 897 | Dam Thanh Son | — | AdS/CFT, CFT, Celestial Holography, Quantum Gravity | 3 | 2026-10-27 |
-| 898 | Damir Sadekov | — | AdS/CFT | 3 | 2026-06-18 |
-| 899 | Damián A. Galante | — | CFT | 3 | 2026-12-10 |
-| 900 | Daniel Espín | — | Quantum Gravity | 3 | 2026-09-27 |
-| 901 | Daniel F. Litim | — | Quantum Gravity | 3 | 2026-06-20 |
-| 902 | Daniel L. Jafferis | — | AdS/CFT, CFT | 3 | 2026-07-03 |
-| 903 | Daniele Artico | — | CFT | 3 | 2026-10-02 |
-| 904 | Daniele Granata | — | Quantum Gravity | 3 | 2026-10-01 |
-| 905 | Daniele Licciardello | — | Entanglement & Geometry | 3 | 2026-06-27 |
-| 906 | Dario van den Berg | — | String Theory | 3 | 2026-08-08 |
-| 907 | David A. Craig | — | Quantum Gravity | 3 | 2026-06-07 |
-| 908 | David A. Huse | — | Entanglement & Geometry, Quantum Gravity | 3 | 2026-10-24 |
-| 909 | David Bermudez | — | Geometric Gravity, Quantum Gravity | 3 | 2026-07-04 |
-| 910 | David K. Kolchmeyer | — | AdS/CFT, Quantum Gravity | 3 | 2026-07-18 |
-| 911 | David Mateos | — | AdS/CFT | 3 | 2026-07-02 |
-| 912 | Davide Pedrotti | — | Quantum Gravity | 3 | 2026-06-07 |
-| 913 | Davide Polvara | — | AdS/CFT, String Theory | 3 | 2026-07-18 |
-| 914 | Dean Carmi | — | AdS/CFT, CFT | 3 | 2026-06-19 |
-| 915 | Debangshu Mukherjee | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-12-06 |
-| 916 | Deden M. Akbar | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 3 | 2026-11-22 |
-| 917 | Dejiang Yin | — | AdS/CFT, String Theory | 3 | 2026-12-17 |
-| 918 | Delong Kong | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-12-18 |
-| 919 | Deyou Chen | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-23 |
-| 920 | Dhruva K. S | — | AdS/CFT, CFT, String Theory | 3 | 2026-12-05 |
-| 921 | Dicong Liang | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-06-07 |
-| 922 | Dieter Lüst | — | Quantum Gravity, String Theory | 3 | 2026-09-05 |
-| 923 | Digen Das | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 3 | 2026-07-23 |
-| 924 | Dikshant Rathore | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 3 | 2026-10-29 |
-| 925 | Dilshod Karshiev | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-07-16 |
-| 926 | Dimitri V. Nanopoulos | — | String Theory | 3 | 2026-07-03 |
-| 927 | Dine Ousmane Samary | — | Quantum Gravity | 3 | 2026-09-26 |
-| 928 | Diogo S. Gorgulho | — | String Theory | 3 | 2026-06-21 |
-| 929 | Dogan Akpinar | — | Geometric Gravity | 3 | 2026-06-14 |
-| 930 | Dominic John Ryder | — | Quantum Gravity | 3 | 2026-09-12 |
-| 931 | Dong Wang | — | Entanglement & Geometry | 3 | 2026-10-11 |
-| 932 | Dongchang Liu | — | CFT | 3 | 2026-06-18 |
-| 933 | Donghoon Kim | — | Entanglement & Geometry | 3 | 2026-11-22 |
-| 934 | Dyuman Bhattacharya | — | AdS/CFT | 3 | 2026-09-27 |
-| 935 | E. L. Karapetyan | — | AdS/CFT | 3 | 2026-06-11 |
-| 936 | E. V. Arbuzova | — | AdS/CFT | 3 | 2026-08-29 |
-| 937 | Edgar Shaghoulian | — | AdS/CFT, CFT | 3 | 2026-12-13 |
-| 938 | Eduardo J. S. Villaseñor | — | Celestial Holography | 3 | 2026-06-28 |
-| 939 | Edwan Préau | — | AdS/CFT, String Theory | 3 | 2026-12-17 |
-| 940 | Ehsan Hatefi | — | String Theory | 3 | 2026-11-22 |
-| 941 | Eirini C. Telali | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 3 | 2026-09-26 |
-| 942 | Eivind Schneider | — | Celestial Holography | 3 | 2026-07-02 |
-| 943 | Elena Cáceres | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity | 3 | 2026-08-09 |
-| 944 | Elena Simón Félix | — | Celestial Holography, String Theory | 3 | 2026-07-09 |
-| 945 | Elizaveta Kovalenko | — | Quantum Gravity | 3 | 2026-10-04 |
-| 946 | Emiliano Maria Glaviano | — | Quantum Gravity | 3 | 2026-06-14 |
-| 947 | Emiliano Rizza | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-13 |
-| 948 | Emilio Onorati | — | Quantum Gravity | 3 | 2026-10-04 |
-| 949 | Engui Fan | — | Entanglement & Geometry | 3 | 2026-06-28 |
-| 950 | Enrico M. Brehm | — | AdS/CFT, String Theory | 3 | 2026-07-18 |
-| 951 | Enrico Zunino | — | Asymptotic Symmetries, CFT | 3 | 2026-10-04 |
-| 952 | Eran Sela | — | CFT, Entanglement & Geometry | 3 | 2026-07-24 |
-| 953 | Erez Y. Urbach | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-09-27 |
-| 954 | Eric A. Bergshoeff | — | Celestial Holography, String Theory | 3 | 2026-07-09 |
-| 955 | Eric Vernier | — | CFT | 3 | 2026-06-27 |
-| 956 | Ernesto Frodden | — | Geometric Gravity | 3 | 2026-11-01 |
-| 957 | Ernesto Medina | — | AdS/CFT, Geometric Gravity | 3 | 2026-07-18 |
-| 958 | Esperanza Lopez | — | CFT, Entanglement & Geometry | 3 | 2026-07-12 |
-| 959 | Etsuko Itou | — | Entanglement & Geometry | 3 | 2026-11-13 |
-| 960 | Eugenio Megias | — | AdS/CFT, CFT, String Theory | 3 | 2026-08-20 |
-| 961 | Evangelos Afxonidis | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-26 |
-| 962 | Evangelos Melas | — | CFT, Geometric Gravity, Quantum Gravity | 3 | 2026-11-15 |
-| 963 | Evgeny Skvortsov | — | AdS/CFT, CFT | 3 | 2026-06-27 |
-| 964 | Eytan Grosfeld | — | CFT, Entanglement & Geometry | 3 | 2026-07-24 |
-| 965 | Eyuri Wakakuwa | — | Quantum Gravity | 3 | 2026-07-03 |
-| 966 | F. Dahia | — | Quantum Gravity | 3 | 2026-11-07 |
-| 967 | F. G. S. Menezes | — | Quantum Gravity | 3 | 2026-11-13 |
-| 968 | F. T. Brandt | — | Quantum Gravity | 3 | 2026-10-18 |
-| 969 | Fabian Hahner | — | String Theory | 3 | 2026-11-15 |
-| 970 | Fabian Willaschek | — | Quantum Gravity | 3 | 2026-09-27 |
-| 971 | Fabio Ori | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity | 3 | 2026-07-18 |
-| 972 | Fabián Molina | — | Entanglement & Geometry | 3 | 2026-08-15 |
-| 973 | Fabrizio del Monte | — | CFT | 3 | 2026-12-18 |
-| 974 | Fan Zhu | — | CFT, String Theory | 3 | 2026-10-25 |
-| 975 | Farah Verbeure | — | AdS/CFT | 3 | 2026-07-02 |
-| 976 | Farid Charmchi | — | AdS/CFT, String Theory | 3 | 2026-07-17 |
-| 977 | Fatemeh Khosravani | — | AdS/CFT, Geometric Gravity | 3 | 2026-07-11 |
-| 978 | Fatemeh Sadeghi | — | Geometric Gravity | 3 | 2026-07-30 |
-| 979 | Federico Faedo | — | AdS/CFT, Geometric Gravity | 3 | 2026-12-18 |
-| 980 | Federico Galli | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity | 3 | 2026-07-18 |
-| 981 | Federico Greco | — | Quantum Gravity | 3 | 2026-08-15 |
-| 982 | Fei Huang | — | CFT, Celestial Holography | 3 | 2026-06-25 |
-| 983 | Feiyi Liu | — | AdS/CFT, CFT | 3 | 2026-09-24 |
-| 984 | Felix M. Lev | — | AdS/CFT | 3 | 2026-10-02 |
-| 985 | Feng Hao | — | AdS/CFT, CFT | 3 | 2026-06-11 |
-| 986 | Fernando Goméz | — | Entanglement & Geometry | 3 | 2026-08-20 |
-| 987 | Fien Apers | — | AdS/CFT, String Theory | 3 | 2026-12-19 |
-| 988 | Filipe Serrano | — | AdS/CFT, CFT | 3 | 2026-10-02 |
-| 989 | Filippo Contino | — | Quantum Gravity | 3 | 2026-06-18 |
-| 990 | Flaminia Giacomini | — | Quantum Gravity | 3 | 2026-06-11 |
-| 991 | Flavio Mercati | — | Quantum Gravity | 3 | 2026-06-19 |
-| 992 | Fotis Farakos | — | AdS/CFT, String Theory | 3 | 2026-11-12 |
-| 993 | Francesca Mariani | — | Quantum Gravity | 3 | 2026-08-08 |
-| 994 | Francesca Vidotto | — | Quantum Gravity | 3 | 2026-10-08 |
-| 995 | Francesco Bigazzi | — | AdS/CFT | 3 | 2026-08-28 |
-| 996 | Francisco Correa | — | AdS/CFT, Geometric Gravity | 3 | 2026-11-28 |
-| 997 | Francisco Fernández-Álvarez | — | AdS/CFT, Celestial Holography | 3 | 2026-09-03 |
-| 998 | Francisco Manzano | — | Geometric Gravity | 3 | 2026-11-01 |
-| 999 | François Charton | — | String Theory | 3 | 2026-06-28 |
-| 1000 | G. Alencar | — | Entanglement & Geometry | 3 | 2026-12-10 |
-| 1001 | G. Bonelli | — | CFT | 3 | 2026-10-25 |
-| 1002 | G. Bruno De Luca | — | AdS/CFT, String Theory | 3 | 2026-12-19 |
-| 1003 | G. V. Mirzoyan | — | AdS/CFT | 3 | 2026-06-11 |
-| 1004 | Gabriel Assant | — | Quantum Gravity | 3 | 2026-06-20 |
-| 1005 | Gabriel Lopes Cardoso | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 3 | 2026-07-17 |
-| 1006 | Gary Shiu | — | String Theory | 3 | 2026-06-28 |
-| 1007 | Gaurang Ramakant Kane | — | AdS/CFT | 3 | 2026-08-16 |
-| 1008 | Gaurav Narain | — | Entanglement & Geometry | 3 | 2026-09-06 |
-| 1009 | Gaya Yun | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-11-21 |
-| 1010 | George Lavrelashvili | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-17 |
-| 1011 | George Tringas | — | AdS/CFT, String Theory | 3 | 2026-09-05 |
-| 1012 | Giacomo Cacciapaglia | — | Geometric Gravity | 3 | 2026-06-26 |
-| 1013 | Gianfranco De Simone | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-08-20 |
-| 1014 | Gianni Gagliardo | — | String Theory | 3 | 2026-10-11 |
-| 1015 | Giorgos Anastasiou | — | AdS/CFT, CFT | 3 | 2026-11-14 |
-| 1016 | Giorgos Batzios | — | AdS/CFT, String Theory | 3 | 2026-11-22 |
-| 1017 | Giovanni Amelino-Camelia | — | Quantum Gravity | 3 | 2026-07-19 |
-| 1018 | Gleb S. Zverev | — | Entanglement & Geometry | 3 | 2026-10-11 |
-| 1019 | Guglielmo Grimaldi | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 3 | 2026-12-03 |
-| 1020 | Guillermo A. Mena Marugán | — | Quantum Gravity | 3 | 2026-08-14 |
-| 1021 | Guillermo F. Quispe Peña | — | String Theory | 3 | 2026-12-06 |
-| 1022 | Guo-Qiang Jin | — | Quantum Gravity | 3 | 2026-08-13 |
-| 1023 | Guo-Ying Li | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-17 |
-| 1024 | Guoping Li | — | AdS/CFT | 3 | 2026-07-19 |
-| 1025 | Gustav Ström | — | String Theory | 3 | 2026-09-06 |
-| 1026 | Gustav Uhre Jakobsen | — | Asymptotic Symmetries | 3 | 2026-10-22 |
-| 1027 | Gérard Clément | — | Entanglement & Geometry | 3 | 2026-07-24 |
-| 1028 | H. A. Borges | — | Quantum Gravity | 3 | 2026-11-13 |
-| 1029 | Hadas Tzarfati | — | AdS/CFT | 3 | 2026-06-12 |
-| 1030 | Hafiza Bushra Mujahid | — | AdS/CFT | 3 | 2026-11-21 |
-| 1031 | Haiguang Xu | — | Quantum Gravity | 3 | 2026-07-19 |
-| 1032 | Haiming Yuan | — | AdS/CFT, CFT | 3 | 2026-07-26 |
-| 1033 | Hanieh Moradipasha | — | AdS/CFT, CFT | 3 | 2026-09-12 |
-| 1034 | Hanjun Zou | — | AdS/CFT | 3 | 2026-11-21 |
-| 1035 | Hao Chen | — | CFT, Quantum Gravity | 3 | 2026-12-03 |
-| 1036 | Hao Feng | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-08-20 |
-| 1037 | Hao Ouyang | — | AdS/CFT, CFT | 3 | 2026-06-11 |
-| 1038 | Hao-Ran Zhou | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-13 |
-| 1039 | Haocheng Zhong | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-11-26 |
-| 1040 | Harita Palani Balaji | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity | 3 | 2026-08-09 |
-| 1041 | Harold C. Steinacker | — | Quantum Gravity | 3 | 2026-09-11 |
-| 1042 | Harriet Apel | — | Quantum Gravity | 3 | 2026-10-04 |
-| 1043 | Haruki Shimizu | — | CFT | 3 | 2026-06-18 |
-| 1044 | Hemant Rathi | — | Celestial Holography | 3 | 2026-09-19 |
-| 1045 | Heng-Yu Chen | — | AdS/CFT, CFT, Quantum Gravity | 3 | 2026-10-25 |
-| 1046 | Henning Samtleben | — | AdS/CFT, Geometric Gravity, String Theory | 3 | 2026-11-23 |
-| 1047 | Henrique Boschi-Filho | — | AdS/CFT | 3 | 2026-11-12 |
-| 1048 | Hernán A. González | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-11-28 |
-| 1049 | Hideo Furugori | — | Asymptotic Symmetries | 3 | 2026-06-14 |
-| 1050 | Himanshu Parihar | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-12-11 |
-| 1051 | Hiromi Ebisu | — | Entanglement & Geometry | 3 | 2026-08-13 |
-| 1052 | Hisham Sati | — | String Theory | 3 | 2026-12-04 |
-| 1053 | Hong-Da Lyu | — | AdS/CFT | 3 | 2026-09-24 |
-| 1054 | Hongwei Tan | — | Quantum Gravity | 3 | 2026-06-13 |
-| 1055 | Hudson Almeida | — | AdS/CFT, Geometric Gravity | 3 | 2026-11-07 |
-| 1056 | Hui Wang | — | Quantum Gravity | 3 | 2026-08-13 |
-| 1057 | Hui-Huang Chen | — | CFT | 3 | 2026-08-18 |
-| 1058 | I. Ibragimov | — | Entanglement & Geometry | 3 | 2026-10-21 |
-| 1059 | I. P. Lobo | — | Quantum Gravity | 3 | 2026-11-07 |
-| 1060 | I. P. R. Baranov | — | Quantum Gravity | 3 | 2026-11-13 |
-| 1061 | Igor Khavkine | — | String Theory | 3 | 2026-07-02 |
-| 1062 | Igor R. Klebanov | — | CFT, String Theory | 3 | 2026-10-26 |
-| 1063 | Ilarion V. Melnikov | — | String Theory | 3 | 2026-09-12 |
-| 1064 | Ilmar Gahramanov | — | String Theory | 3 | 2026-12-19 |
-| 1065 | Ilya L. Shapiro | — | Quantum Gravity | 3 | 2026-08-13 |
-| 1066 | Ilya Nachevsky | — | Entanglement & Geometry | 3 | 2026-10-24 |
-| 1067 | Ioannis Soranidis | — | AdS/CFT, Quantum Gravity | 3 | 2026-06-14 |
-| 1068 | Ioseph L. Buchbinder | — | Quantum Gravity | 3 | 2026-08-13 |
-| 1069 | Irene Valenzuela | — | AdS/CFT, CFT, String Theory | 3 | 2026-08-31 |
-| 1070 | J. A. Gracey | — | CFT | 3 | 2026-07-16 |
-| 1071 | J. Balog | — | Asymptotic Symmetries | 3 | 2026-10-03 |
-| 1072 | J. E. J. Matias | — | Quantum Gravity | 3 | 2026-11-07 |
-| 1073 | J. Fernando Barbero G | — | Celestial Holography | 3 | 2026-06-28 |
-| 1074 | J. Furtado | — | Entanglement & Geometry | 3 | 2026-08-01 |
-| 1075 | J. M. Isidro | — | Geometric Gravity | 3 | 2026-05-24 |
-| 1076 | J. M. Queiruga | — | String Theory | 3 | 2026-11-22 |
-| 1077 | J. O. Cedeño | — | Geometric Gravity | 3 | 2026-08-16 |
-| 1078 | J. Rayimbaev | — | Entanglement & Geometry | 3 | 2026-10-21 |
-| 1079 | Jacky H. T. Yip | — | String Theory | 3 | 2026-06-28 |
-| 1080 | Jacob A. Litterer | — | String Theory | 3 | 2026-06-21 |
-| 1081 | Jacopo Borga | — | Quantum Gravity | 3 | 2026-12-14 |
-| 1082 | Jahed Abedi | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-11-01 |
-| 1083 | Jaime Calderon-Figueroa | — | Entanglement & Geometry | 3 | 2026-07-04 |
-| 1084 | Jakob Klein | — | Quantum Gravity | 3 | 2026-06-28 |
-| 1085 | James Inglis | — | CFT | 3 | 2026-06-21 |
-| 1086 | Jan Rosseel | — | Celestial Holography, String Theory | 3 | 2026-07-09 |
-| 1087 | Jan Troost | — | AdS/CFT, String Theory | 3 | 2026-06-26 |
-| 1088 | Jan-Niklas Herre | — | CFT | 3 | 2026-09-12 |
-| 1089 | Jana N. Guenther | — | Entanglement & Geometry | 3 | 2026-09-20 |
-| 1090 | Jaroslav Scheinpflug | — | AdS/CFT, String Theory | 3 | 2026-11-26 |
-| 1091 | Jaume Gine | — | Quantum Gravity | 3 | 2026-07-31 |
-| 1092 | Javokhir Sharipov | — | AdS/CFT | 3 | 2026-11-01 |
-| 1093 | Jay Armas | — | AdS/CFT, String Theory | 3 | 2026-11-22 |
-| 1094 | Jay Hubisz | — | AdS/CFT, CFT | 3 | 2026-09-12 |
-| 1095 | Jean Baez Cuevas | — | Entanglement & Geometry | 3 | 2026-09-12 |
-| 1096 | Jean Cazalis | — | AdS/CFT, String Theory | 3 | 2026-07-18 |
-| 1097 | Jean-Luc Lehners | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-17 |
-| 1098 | Jeff Murugan | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 3 | 2026-08-19 |
-| 1099 | Ji-Seong Chae | — | CFT | 3 | 2026-10-01 |
-| 1100 | Jia Du | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-12-18 |
-| 1101 | Jia-Hui Huang | — | Quantum Gravity | 3 | 2026-11-20 |
-| 1102 | Jia-Rui Sun | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-17 |
-| 1103 | Jian-Pin Wu | — | AdS/CFT, Geometric Gravity | 3 | 2026-08-16 |
-| 1104 | Jianming Zheng | — | CFT, String Theory | 3 | 2026-10-04 |
-| 1105 | Jianqi Sheng | — | Entanglement & Geometry | 3 | 2026-08-08 |
-| 1106 | Jie-qiang Wu | — | AdS/CFT, Asymptotic Symmetries | 3 | 2026-12-18 |
-| 1107 | Jieming Lin | — | AdS/CFT, String Theory | 3 | 2026-09-11 |
-| 1108 | Jiliang Jing | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-08-21 |
-| 1109 | Jin Mo Bok | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-12-06 |
-| 1110 | Jin-Peng Zhuge | — | Asymptotic Symmetries | 3 | 2026-10-03 |
-| 1111 | Jinbo Yang | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-06-07 |
-| 1112 | Jing-Fei Zhang | — | AdS/CFT | 3 | 2026-09-05 |
-| 1113 | Jingshu Dai | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-10-04 |
-| 1114 | Jiswin Varghese | — | Quantum Gravity | 3 | 2026-08-14 |
-| 1115 | Jitumani Kalita | — | Quantum Gravity | 3 | 2026-09-27 |
-| 1116 | Jiří Svozilík | — | Geometric Gravity | 3 | 2026-08-16 |
-| 1117 | Joaquin Liniado | — | AdS/CFT | 3 | 2026-10-01 |
-| 1118 | Joel Karlsson | — | AdS/CFT, String Theory | 3 | 2026-06-28 |
-| 1119 | Johanna Knapp | — | String Theory | 3 | 2026-11-21 |
-| 1120 | John Ellis | — | String Theory | 3 | 2026-07-03 |
-| 1121 | Jonah Berean-Dutcher | — | Asymptotic Symmetries | 3 | 2026-12-04 |
-| 1122 | Jonas Himmel | — | AdS/CFT, CFT | 3 | 2026-06-11 |
-| 1123 | Jong Yeon Lee | — | CFT, Entanglement & Geometry | 3 | 2026-08-09 |
-| 1124 | Jorge V. Rocha | — | AdS/CFT | 3 | 2026-12-17 |
-| 1125 | Jose J. Blanco-Pillado | — | String Theory | 3 | 2026-11-22 |
-| 1126 | Joseph A. Minahan | — | String Theory | 3 | 2026-09-06 |
-| 1127 | Josu C. Aurrekoetxea | — | String Theory | 3 | 2026-11-22 |
-| 1128 | José M. M. Senovilla | — | AdS/CFT, Celestial Holography | 3 | 2026-09-03 |
-| 1129 | José Navarro-Salas | — | CFT, Celestial Holography, Quantum Gravity | 3 | 2026-11-24 |
-| 1130 | José T. Gálvez Ghersi | — | String Theory | 3 | 2026-12-06 |
-| 1131 | João G. Rosa | — | String Theory | 3 | 2026-06-21 |
-| 1132 | Juan Diego Haro | — | AdS/CFT, Geometric Gravity | 3 | 2026-07-18 |
-| 1133 | Juan Margalef-Bentabol | — | Celestial Holography | 3 | 2026-06-28 |
-| 1134 | Juan Miguel Nieto García | — | AdS/CFT, String Theory | 3 | 2026-11-28 |
-| 1135 | Jules Lamers | — | CFT | 3 | 2026-06-21 |
-| 1136 | Junya Yamagishi | — | Entanglement & Geometry | 3 | 2026-08-22 |
-| 1137 | Jusak S. Kosasih | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 3 | 2026-11-22 |
-| 1138 | Justinas Rumbutis | — | Quantum Gravity | 3 | 2026-10-25 |
-| 1139 | Jyotirmoy Bhattacharya | — | AdS/CFT, CFT | 3 | 2026-11-28 |
-| 1140 | Jéssica Gonçalves | — | AdS/CFT | 3 | 2026-12-17 |
-| 1141 | Kai Shi | — | AdS/CFT | 3 | 2026-09-20 |
-| 1142 | Kaihao Jing | — | Quantum Gravity | 3 | 2026-10-11 |
-| 1143 | Kartheek Hegde | — | AdS/CFT | 3 | 2026-10-22 |
-| 1144 | Kasia Budzik | — | AdS/CFT, String Theory | 3 | 2026-11-16 |
-| 1145 | Kathrin Stoldt | — | Asymptotic Symmetries | 3 | 2026-10-22 |
-| 1146 | Katja Klobas | — | Entanglement & Geometry | 3 | 2026-06-21 |
-| 1147 | Ke Chen | — | AdS/CFT, Geometric Gravity | 3 | 2026-10-11 |
-| 1148 | Ke Ren | — | CFT | 3 | 2026-11-21 |
-| 1149 | Keiichiro Furuya | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-07-20 |
-| 1150 | Keiichiro Hattori | — | String Theory | 3 | 2026-06-26 |
-| 1151 | Keisuke Izumi | — | Entanglement & Geometry | 3 | 2026-05-24 |
-| 1152 | Keisuke Nakashi | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-10-07 |
-| 1153 | Keith A. Olive | — | String Theory | 3 | 2026-07-03 |
-| 1154 | Ken-ji Hamada | — | Quantum Gravity | 3 | 2026-08-21 |
-| 1155 | Kengo Maeda | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-11-05 |
-| 1156 | Kentaro Hori | — | String Theory | 3 | 2026-11-21 |
-| 1157 | Kevin Costello | — | AdS/CFT | 3 | 2026-10-01 |
-| 1158 | Kilian Hersent | — | Quantum Gravity | 3 | 2026-06-19 |
-| 1159 | Kiminad A. Mamo | — | AdS/CFT, String Theory | 3 | 2026-10-09 |
-| 1160 | Kimyeong Lee | — | AdS/CFT, Geometric Gravity | 3 | 2026-12-18 |
-| 1161 | Kiran Adhikari | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-01 |
-| 1162 | Kiyoon Eum | — | CFT, Geometric Gravity | 3 | 2026-08-23 |
-| 1163 | Kohei Kawabata | — | CFT | 3 | 2026-06-18 |
-| 1164 | Krishna Chand Maurya | — | AdS/CFT, CFT | 3 | 2026-06-11 |
-| 1165 | Kristina Giesel | — | Quantum Gravity | 3 | 2026-10-01 |
-| 1166 | Krzysztof Cichy | — | CFT, Entanglement & Geometry | 3 | 2026-11-26 |
-| 1167 | Kuan-Nan Lin | — | Celestial Holography, Quantum Gravity | 3 | 2026-08-15 |
-| 1168 | Kuo-Wei Huang | — | AdS/CFT, CFT | 3 | 2026-11-05 |
-| 1169 | Kuroush Allameh | — | AdS/CFT, CFT | 3 | 2026-12-13 |
-| 1170 | Lara Bohnenblust | — | Asymptotic Symmetries | 3 | 2026-10-22 |
-| 1171 | Larus Thorlacius | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 3 | 2026-06-12 |
-| 1172 | Laurentiu Rodina | — | Quantum Gravity | 3 | 2026-10-25 |
-| 1173 | Lea Mele | — | Celestial Holography | 3 | 2026-07-26 |
-| 1174 | Lecheng Ren | — | AdS/CFT, CFT, String Theory | 3 | 2026-07-26 |
-| 1175 | Leila Shahkarami | — | AdS/CFT, String Theory | 3 | 2026-07-17 |
-| 1176 | Leonard Schwarze | — | AdS/CFT, CFT | 3 | 2026-07-30 |
-| 1177 | Leonardo Chataignier | — | Geometric Gravity | 3 | 2026-09-25 |
-| 1178 | Lev Senchukov | — | Quantum Gravity, String Theory | 3 | 2026-07-03 |
-| 1179 | Li-Yun Zhang | — | AdS/CFT, String Theory | 3 | 2026-12-17 |
-| 1180 | Liam McAllister | — | String Theory | 3 | 2026-12-06 |
-| 1181 | Liang Li | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-30 |
-| 1182 | Liangyu Chen | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-12-01 |
-| 1183 | Lijing Shao | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-06-07 |
-| 1184 | Ling-Long Gao | — | AdS/CFT | 3 | 2026-09-24 |
-| 1185 | Lini Devassy | — | AdS/CFT, Geometric Gravity | 3 | 2026-09-05 |
-| 1186 | Liping Li | — | AdS/CFT | 3 | 2026-10-22 |
-| 1187 | Liu Ye | — | Entanglement & Geometry | 3 | 2026-10-11 |
-| 1188 | Ljubica D. Davidović | — | String Theory | 3 | 2026-06-12 |
-| 1189 | Lorenzo Di Pietro | — | AdS/CFT, String Theory | 3 | 2026-12-14 |
-| 1190 | Lorenzo M. Procopio | — | Geometric Gravity, Quantum Gravity | 3 | 2026-07-04 |
-| 1191 | Lorenzo Magnea | — | Asymptotic Symmetries, CFT | 3 | 2026-10-04 |
-| 1192 | Lorenzo Orlando | — | AdS/CFT, Geometric Gravity | 3 | 2026-06-25 |
-| 1193 | Lorenzo Ruggeri | — | CFT | 3 | 2026-12-18 |
-| 1194 | Loïc Marsot | — | CFT, Celestial Holography | 3 | 2026-06-25 |
-| 1195 | Lu Wei | — | Entanglement & Geometry | 3 | 2026-06-19 |
-| 1196 | Luca Martucci | — | Entanglement & Geometry | 3 | 2026-06-27 |
-| 1197 | Luca Romano | — | Celestial Holography, String Theory | 3 | 2026-07-09 |
-| 1198 | Lucía Castells-Tiestos | — | AdS/CFT | 3 | 2026-12-17 |
-| 1199 | Ludovic Varrin | — | Entanglement & Geometry, Geometric Gravity, Quantum Gravity | 3 | 2026-10-30 |
-| 1200 | Luiz Carlos Garcia de Andrade | — | Quantum Gravity | 3 | 2026-08-13 |
-| 1201 | Lukas Varnhorst | — | Entanglement & Geometry | 3 | 2026-09-20 |
-| 1202 | Léa Malacher | — | Quantum Gravity | 3 | 2026-06-07 |
-| 1203 | M. A. Jaraba | — | AdS/CFT | 3 | 2026-08-20 |
-| 1204 | M. A. Rajabpour | — | CFT | 3 | 2026-09-26 |
-| 1205 | M. C. Baldiotti | — | AdS/CFT | 3 | 2026-08-20 |
-| 1206 | M. M. Daryaei Goki | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-10-16 |
-| 1207 | M. Mangut | — | Geometric Gravity | 3 | 2026-09-05 |
-| 1208 | Machiko Hatsuda | — | String Theory | 3 | 2026-08-02 |
-| 1209 | Madhumita Saha | — | Entanglement & Geometry, Quantum Gravity | 3 | 2026-10-24 |
-| 1210 | Madhusudhan Raman | — | AdS/CFT, String Theory | 3 | 2026-06-19 |
-| 1211 | Mahdis Ghodrati | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity +1 | 3 | 2026-08-10 |
-| 1212 | Manan Bhatia | — | Quantum Gravity | 3 | 2026-06-12 |
-| 1213 | Manas Kulkarni | — | Entanglement & Geometry, Quantum Gravity | 3 | 2026-10-24 |
-| 1214 | Manghang Limbu | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-01 |
-| 1215 | Manki Kim | — | String Theory | 3 | 2026-12-19 |
-| 1216 | Manthos Karydas | — | Quantum Gravity | 3 | 2026-11-01 |
-| 1217 | Manuel Reichert | — | Quantum Gravity | 3 | 2026-06-20 |
-| 1218 | Manuel de León | — | Geometric Gravity | 3 | 2026-08-09 |
-| 1219 | Marc Schneider | — | Quantum Gravity | 3 | 2026-09-27 |
-| 1220 | Marcell Howard | — | Quantum Gravity | 3 | 2026-11-27 |
-| 1221 | Marcelo Oyarzo | — | AdS/CFT, String Theory | 3 | 2026-07-30 |
-| 1222 | Marco Calzà | — | Quantum Gravity | 3 | 2026-06-07 |
-| 1223 | Marco Calzá | — | Entanglement & Geometry, Quantum Gravity | 3 | 2026-06-07 |
-| 1224 | Marek Liška | — | Geometric Gravity | 3 | 2026-11-12 |
-| 1225 | Marhabo Beymamatova | — | AdS/CFT | 3 | 2026-07-18 |
-| 1226 | Maria Nocchi | — | AdS/CFT, String Theory | 3 | 2026-06-11 |
-| 1227 | Maria Rosselló-Sastre | — | Asymptotic Symmetries | 3 | 2026-12-19 |
-| 1228 | Maria Santana | — | Asymptotic Symmetries | 3 | 2026-09-12 |
-| 1229 | Mariano Cadoni | — | AdS/CFT, Geometric Gravity | 3 | 2026-06-25 |
-| 1230 | Mariano Quiros | — | AdS/CFT, CFT, String Theory | 3 | 2026-08-20 |
-| 1231 | Mario Flory | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-13 |
-| 1232 | Marios Christodoulou | — | Quantum Gravity | 3 | 2026-08-20 |
-| 1233 | Marius de Leeuw | — | AdS/CFT, String Theory | 3 | 2026-11-28 |
-| 1234 | Mark Sukaiti | — | Entanglement & Geometry | 3 | 2026-11-12 |
-| 1235 | Martin B. Plenio | — | Quantum Gravity | 3 | 2026-07-03 |
-| 1236 | Martin Beneke | — | Asymptotic Symmetries | 3 | 2026-09-12 |
-| 1237 | Martin Zeiß | — | Quantum Gravity | 3 | 2026-09-03 |
-| 1238 | Masamichi Miyaji | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 3 | 2026-11-05 |
-| 1239 | Masato Nozawa | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-10-27 |
-| 1240 | Masaya Yata | — | String Theory | 3 | 2026-08-02 |
-| 1241 | Masoud Ataei | — | CFT | 3 | 2026-07-30 |
-| 1242 | Masoumeh Tavakoli | — | AdS/CFT | 3 | 2026-11-27 |
-| 1243 | Matheus D. de Oliveira | — | Entanglement & Geometry | 3 | 2026-09-11 |
-| 1244 | Matteo Tuveri | — | Quantum Gravity | 3 | 2026-06-14 |
-| 1245 | Matthias Heinrich | — | AdS/CFT, CFT | 3 | 2026-06-11 |
-| 1246 | Mattia Serrani | — | CFT, Celestial Holography | 3 | 2026-08-02 |
-| 1247 | Matías Briceño | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-11-28 |
-| 1248 | Mauricio Romo | — | String Theory | 3 | 2026-11-21 |
-| 1249 | Max Ehrhardt | — | AdS/CFT, CFT | 3 | 2026-06-11 |
-| 1250 | Max Jackson | — | AdS/CFT, CFT, String Theory | 3 | 2026-07-26 |
-| 1251 | Maxim Grigoriev | — | AdS/CFT, CFT, Celestial Holography, String Theory | 3 | 2026-11-17 |
-| 1252 | Maxwell R. Siebersma | — | Quantum Gravity | 3 | 2026-06-07 |
-| 1253 | Md Sabir Ali | — | AdS/CFT, Geometric Gravity | 3 | 2026-11-01 |
-| 1254 | Mehdi Assanioussi | — | Quantum Gravity | 3 | 2026-09-03 |
-| 1255 | Mehdi Sadeghi | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-11-26 |
-| 1256 | Mehmet Ozkan | — | AdS/CFT, CFT, String Theory | 3 | 2026-11-14 |
-| 1257 | Mehri Rahimi | — | AdS/CFT | 3 | 2026-11-27 |
-| 1258 | Mei-Hui Xiao | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-17 |
-| 1259 | Meilin Liu | — | Quantum Gravity | 3 | 2026-07-19 |
-| 1260 | Meng Xu | — | AdS/CFT | 3 | 2026-11-21 |
-| 1261 | Meng-Long Song | — | Entanglement & Geometry | 3 | 2026-10-11 |
-| 1262 | Mengxuan Wu | — | AdS/CFT | 3 | 2026-07-19 |
-| 1263 | Michael Gutperle | — | AdS/CFT, CFT, String Theory | 3 | 2026-10-01 |
-| 1264 | Michael Lublinsky | — | AdS/CFT | 3 | 2026-06-12 |
-| 1265 | Michael M. Wolf | — | Quantum Gravity | 3 | 2026-10-04 |
-| 1266 | Michael R. R. Good | — | Celestial Holography, Quantum Gravity | 3 | 2026-08-15 |
-| 1267 | Michel Rausch de Traubenberg | — | String Theory | 3 | 2026-07-04 |
-| 1268 | Michel Stillger | — | Asymptotic Symmetries | 3 | 2026-09-12 |
-| 1269 | Michele Fossati | — | CFT, Entanglement & Geometry | 3 | 2026-07-24 |
-| 1270 | Michele Galli | — | AdS/CFT, String Theory | 3 | 2026-12-17 |
-| 1271 | Michele Giorgi | — | AdS/CFT, CFT, String Theory | 3 | 2026-09-20 |
-| 1272 | Michitaka Kohara | — | AdS/CFT, CFT, Quantum Gravity | 3 | 2026-08-06 |
-| 1273 | Miguel Correia | — | AdS/CFT, CFT | 3 | 2026-10-02 |
-| 1274 | Miguel F. Paulos | — | AdS/CFT, CFT | 3 | 2026-11-28 |
-| 1275 | Mikel López-Escondrillas | — | Geometric Gravity | 3 | 2026-09-25 |
-| 1276 | Mikhail Alfimov | — | CFT | 3 | 2026-10-22 |
-| 1277 | Mikhail Bershtein | — | CFT | 3 | 2026-07-23 |
-| 1278 | Mikhail Markov | — | AdS/CFT, CFT, Celestial Holography, String Theory | 3 | 2026-11-17 |
-| 1279 | Milena D. Davidović | — | String Theory | 3 | 2026-06-12 |
-| 1280 | Miloš D. Davidović | — | String Theory | 3 | 2026-06-12 |
-| 1281 | Min-xin Huang | — | String Theory | 3 | 2026-10-03 |
-| 1282 | Minghui Yu | — | Entanglement & Geometry, Quantum Gravity | 3 | 2026-10-09 |
-| 1283 | Mingshuai Xu | — | AdS/CFT | 3 | 2026-10-11 |
-| 1284 | Mingxuan Liu | — | AdS/CFT, CFT, Quantum Gravity | 3 | 2026-11-05 |
-| 1285 | Minkyoo Kim | — | AdS/CFT, CFT | 3 | 2026-08-26 |
-| 1286 | Mir Faizal | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-15 |
-| 1287 | Mirko Pitzalis | — | AdS/CFT, Geometric Gravity | 3 | 2026-06-25 |
-| 1288 | Miroslava Mosso Rojas | — | AdS/CFT, CFT, String Theory | 3 | 2026-10-16 |
-| 1289 | Misao Sasaki | — | Quantum Gravity | 3 | 2026-06-11 |
-| 1290 | Mo Dick Wong | — | Quantum Gravity | 3 | 2026-10-01 |
-| 1291 | Mohammad Reza Khansari | — | AdS/CFT, CFT | 3 | 2026-06-20 |
-| 1292 | Mojtaba Najafizade | — | CFT, Celestial Holography | 3 | 2026-06-20 |
-| 1293 | Monireh Emami | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-09-18 |
-| 1294 | Morris Ang | — | Quantum Gravity | 3 | 2026-11-01 |
-| 1295 | Muhammad Fitrah Alfian Rangga Sakti | — | AdS/CFT, CFT | 3 | 2026-08-06 |
-| 1296 | Muhammad Israr Aslam | — | Entanglement & Geometry | 3 | 2026-10-23 |
-| 1297 | Muhammad Yasir | — | AdS/CFT | 3 | 2026-11-21 |
-| 1298 | Muneto Nitta | — | CFT, String Theory | 3 | 2026-10-03 |
-| 1299 | Murat Kologlu | — | Quantum Gravity | 3 | 2026-11-01 |
-| 1300 | Muthusamy Rajaguru | — | AdS/CFT, String Theory | 3 | 2026-12-19 |
-| 1301 | N. C. Tsamis | — | Quantum Gravity | 3 | 2026-11-04 |
-| 1302 | Na Wang | — | Quantum Gravity | 3 | 2026-08-13 |
-| 1303 | Najibullokhon Shukurullokhon | — | Quantum Gravity | 3 | 2026-06-19 |
-| 1304 | Naman Kumar | — | Celestial Holography, Entanglement & Geometry, Quantum Gravity | 3 | 2026-05-17 |
-| 1305 | Naoki Tsukamoto | — | Entanglement & Geometry | 3 | 2026-08-27 |
-| 1306 | Nat Levine | — | CFT | 3 | 2026-11-09 |
-| 1307 | Natalie M. Paquette | — | String Theory | 3 | 2026-11-15 |
-| 1308 | Nate MacFadden | — | String Theory | 3 | 2026-12-06 |
-| 1309 | Nathan Castet | — | Asymptotic Symmetries | 3 | 2026-12-04 |
-| 1310 | Nathanaël Berestycki | — | Quantum Gravity | 3 | 2026-06-28 |
-| 1311 | Nathaniel Craig | — | Quantum Gravity | 3 | 2026-06-18 |
-| 1312 | Nava Gaddam | — | Asymptotic Symmetries, Celestial Holography, Quantum Gravity | 3 | 2026-12-03 |
-| 1313 | Nayun Jia | — | AdS/CFT | 3 | 2026-09-05 |
-| 1314 | Neha | — | Entanglement & Geometry | 3 | 2026-09-06 |
-| 1315 | Neil Lambert | — | String Theory | 3 | 2026-08-22 |
-| 1316 | Nicolás Salazar | — | AdS/CFT, Geometric Gravity | 3 | 2026-11-28 |
-| 1317 | Nikita Golub | — | String Theory | 3 | 2026-12-04 |
-| 1318 | Nikita M. Shirokov | — | Entanglement & Geometry | 3 | 2026-10-24 |
-| 1319 | Nikita Sopenko | — | Entanglement & Geometry | 3 | 2026-11-06 |
-| 1320 | Niklas Beisert | — | AdS/CFT, CFT, String Theory | 3 | 2026-11-30 |
-| 1321 | Niko Jokela | — | Entanglement & Geometry | 3 | 2026-07-10 |
-| 1322 | Nikolaos Angelinos | — | Entanglement & Geometry | 3 | 2026-07-16 |
-| 1323 | Nikolay S. Akintsov | — | Quantum Gravity | 3 | 2026-07-18 |
-| 1324 | Nima Lashkari | — | CFT, Entanglement & Geometry | 3 | 2026-12-04 |
-| 1325 | Nina Holden | — | Quantum Gravity | 3 | 2026-10-10 |
-| 1326 | Nirmalya Kajuri | — | AdS/CFT, Celestial Holography, Quantum Gravity | 3 | 2026-06-11 |
-| 1327 | Nissan Itzhaki | — | String Theory | 3 | 2026-11-19 |
-| 1328 | Nitesh K. Dubey | — | AdS/CFT | 3 | 2026-06-12 |
-| 1329 | Ofek Bengyat | — | Quantum Gravity | 3 | 2026-08-20 |
-| 1330 | Ohad Mamroud | — | CFT, Entanglement & Geometry, Quantum Gravity, String Theory | 3 | 2026-12-05 |
-| 1331 | Oleg Andreev | — | String Theory | 3 | 2026-11-27 |
-| 1332 | Olivera Miskovic | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-08-02 |
-| 1333 | Olmos Tursunboyev | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-07-16 |
-| 1334 | P. B. Krishna | — | AdS/CFT, Geometric Gravity | 3 | 2026-09-05 |
-| 1335 | Pablo Basteiro | — | AdS/CFT, CFT | 3 | 2026-06-11 |
-| 1336 | Pablo Tejerina-Pérez | — | AdS/CFT | 3 | 2026-07-02 |
-| 1337 | Paola Meza | — | Entanglement & Geometry | 3 | 2026-08-20 |
-| 1338 | Parham Radpay | — | Quantum Gravity | 3 | 2026-09-26 |
-| 1339 | Partha Paul | — | AdS/CFT, CFT, Celestial Holography | 3 | 2026-08-30 |
-| 1340 | Parthasarathi Majumdar | — | Entanglement & Geometry, Geometric Gravity, Quantum Gravity | 3 | 2026-07-31 |
-| 1341 | Patricio Salgado | — | Entanglement & Geometry | 3 | 2026-08-20 |
-| 1342 | Patrick Jefferson | — | Quantum Gravity, String Theory | 3 | 2026-07-09 |
-| 1343 | Pau Solé-Vilaró | — | AdS/CFT | 3 | 2026-07-02 |
-| 1344 | Paulo José Porfírio | — | Entanglement & Geometry | 3 | 2026-10-08 |
-| 1345 | Pavel Kovtun | — | AdS/CFT, CFT, String Theory | 3 | 2026-10-23 |
-| 1346 | Pavlos Protopapas | — | AdS/CFT | 3 | 2026-07-02 |
-| 1347 | Pedro Meert | — | Quantum Gravity | 3 | 2026-08-15 |
-| 1348 | Pedro Tarancón-Álvarez | — | AdS/CFT | 3 | 2026-07-02 |
-| 1349 | Pei-Ming Ho | — | Quantum Gravity | 3 | 2026-06-21 |
-| 1350 | Pelayo V. Calzada | — | Geometric Gravity | 3 | 2026-08-02 |
-| 1351 | Pengfei Zhu | — | CFT, String Theory | 3 | 2026-10-25 |
-| 1352 | Per Kraus | — | Celestial Holography, Quantum Gravity | 3 | 2026-07-17 |
-| 1353 | Petr M. Lavrov | — | Quantum Gravity | 3 | 2026-08-13 |
-| 1354 | Philipp Hauke | — | AdS/CFT, Quantum Gravity | 3 | 2026-11-06 |
-| 1355 | Piero Beretta | — | CFT | 3 | 2026-11-05 |
-| 1356 | Pietro Capuozzo | — | CFT | 3 | 2026-11-19 |
-| 1357 | Pietro Ferrero | — | AdS/CFT, String Theory | 3 | 2026-12-17 |
-| 1358 | Pietro Fre | — | Geometric Gravity | 3 | 2026-07-30 |
-| 1359 | Pisin Chen | — | Celestial Holography, Quantum Gravity | 3 | 2026-08-15 |
-| 1360 | Piyabut Burikham | — | AdS/CFT, CFT | 3 | 2026-08-06 |
-| 1361 | Po-Yao Chang | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 3 | 2026-06-19 |
-| 1362 | Prajit Baruah | — | CFT | 3 | 2026-09-12 |
-| 1363 | Prakriti Singh | — | AdS/CFT, CFT | 3 | 2026-09-12 |
-| 1364 | Pramod Kamal Kharel | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-01 |
-| 1365 | Prasant Samantray | — | CFT | 3 | 2026-08-01 |
-| 1366 | Prasanta K. Tripathy | — | CFT | 3 | 2026-09-20 |
-| 1367 | Prateek Agrawal | — | AdS/CFT | 3 | 2026-08-16 |
-| 1368 | Prateksh Dhivakar | — | AdS/CFT, CFT, Celestial Holography | 3 | 2026-08-30 |
-| 1369 | Preslav Asenov | — | AdS/CFT | 3 | 2026-08-01 |
-| 1370 | Promit Ghosal | — | Quantum Gravity | 3 | 2026-12-17 |
-| 1371 | Pronobesh Maity | — | String Theory | 3 | 2026-12-13 |
-| 1372 | Puxun Wu | — | Quantum Gravity | 3 | 2026-07-30 |
-| 1373 | Q. -L. Zhao | — | Asymptotic Symmetries | 3 | 2026-10-03 |
-| 1374 | Qi Wang | — | CFT | 3 | 2026-12-19 |
-| 1375 | Qi-Qi Liang | — | AdS/CFT, String Theory | 3 | 2026-12-17 |
-| 1376 | Qianyu Hao | — | CFT | 3 | 2026-11-26 |
-| 1377 | Qicheng Tang | — | CFT | 3 | 2026-07-03 |
-| 1378 | Qing-Hua Qin | — | Quantum Gravity | 3 | 2026-07-18 |
-| 1379 | Qiyu Liu | — | CFT | 3 | 2026-09-12 |
-| 1380 | Qiyuan Pan | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-08-21 |
-| 1381 | Quentin Bonnefoy | — | String Theory | 3 | 2026-07-04 |
-| 1382 | R. P. Woodard | — | Quantum Gravity | 3 | 2026-11-04 |
-| 1383 | R. ~C. ~Rashkov | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-10-22 |
-| 1384 | Rabia Saleem | — | Entanglement & Geometry | 3 | 2026-10-23 |
-| 1385 | Radoslav C. Rashkov | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-09-18 |
-| 1386 | Rafael A. Costa-Silva | — | AdS/CFT | 3 | 2026-11-12 |
-| 1387 | Rajesh Kumar Gupta | — | CFT | 3 | 2026-06-20 |
-| 1388 | Rakesh K Jha | — | CFT | 3 | 2026-08-01 |
-| 1389 | Ramires Nascimento da Silva | — | Entanglement & Geometry | 3 | 2026-10-08 |
-| 1390 | Ramon Torres | — | Quantum Gravity | 3 | 2026-09-24 |
-| 1391 | Rana Muhammad Zulqarnain | — | Entanglement & Geometry | 3 | 2026-08-15 |
-| 1392 | Rathindra Nath Das | — | AdS/CFT, CFT | 3 | 2026-06-11 |
-| 1393 | Raul Aguero-Santacruz | — | Geometric Gravity, Quantum Gravity | 3 | 2026-07-04 |
-| 1394 | Raul Jimenez | — | AdS/CFT | 3 | 2026-07-02 |
-| 1395 | Remo Garattini | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 3 | 2026-09-01 |
-| 1396 | Ricardo Perez-Martinez | — | String Theory | 3 | 2026-09-27 |
-| 1397 | Riccardo Gandolfo | — | Quantum Gravity | 3 | 2026-06-18 |
-| 1398 | Riccardo Salto | — | AdS/CFT, String Theory | 3 | 2026-10-02 |
-| 1399 | Riccardo Sturani | — | Asymptotic Symmetries | 3 | 2026-09-27 |
-| 1400 | Riccardo Travaglino | — | Entanglement & Geometry | 3 | 2026-06-21 |
-| 1401 | Richard Dawid | — | String Theory | 3 | 2026-12-17 |
-| 1402 | Richard Eager | — | String Theory | 3 | 2026-11-21 |
-| 1403 | Richard R. Allen | — | Entanglement & Geometry | 3 | 2026-09-06 |
-| 1404 | Richard Van Dongen | — | AdS/CFT, CFT | 3 | 2026-06-27 |
-| 1405 | Rinkesh Panigrahi | — | AdS/CFT, Celestial Holography, Quantum Gravity | 3 | 2026-06-11 |
-| 1406 | Ritabrata Bhattacharya | — | AdS/CFT, CFT, String Theory | 3 | 2026-07-31 |
-| 1407 | Robert Mann | — | AdS/CFT, CFT | 3 | 2026-08-06 |
-| 1408 | Roberto Casadio | — | Quantum Gravity | 3 | 2026-08-15 |
-| 1409 | Robi Peschanski | — | Entanglement & Geometry | 3 | 2026-11-07 |
-| 1410 | Robie A. Hennigar | — | AdS/CFT | 3 | 2026-09-20 |
-| 1411 | Rodolfo Russo | — | CFT | 3 | 2026-06-21 |
-| 1412 | Rodrigo Schmidt Pitombo | — | AdS/CFT, String Theory | 3 | 2026-06-11 |
-| 1413 | Roldao da Rocha | — | AdS/CFT, Geometric Gravity | 3 | 2026-11-07 |
-| 1414 | Romain Ruzziconi | — | AdS/CFT, CFT, Celestial Holography, String Theory | 3 | 2026-09-26 |
-| 1415 | Romain Usciati | — | CFT | 3 | 2026-08-06 |
-| 1416 | Romuald A. Janik | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-11-07 |
-| 1417 | Ronald Reid-Edwards | — | AdS/CFT, String Theory | 3 | 2026-11-07 |
-| 1418 | Ross Dempsey | — | AdS/CFT, String Theory | 3 | 2026-12-17 |
-| 1419 | Ruben Minasian | — | String Theory | 3 | 2026-09-12 |
-| 1420 | Ruo-Cen Wu | — | AdS/CFT | 3 | 2026-11-21 |
-| 1421 | Ryan A. Lanzetta | — | CFT | 3 | 2026-09-06 |
-| 1422 | S. Lacroix | — | CFT | 3 | 2026-10-25 |
-| 1423 | S. M. Rupf | — | Quantum Gravity | 3 | 2026-11-13 |
-| 1424 | Sabahat | — | AdS/CFT, Geometric Gravity | 3 | 2026-07-25 |
-| 1425 | Safia Taj | — | AdS/CFT | 3 | 2026-11-27 |
-| 1426 | Saheb Soroushfar | — | AdS/CFT | 3 | 2026-10-23 |
-| 1427 | Sahil Devdutt | — | Geometric Gravity | 3 | 2026-08-29 |
-| 1428 | Salah Eddine Ennadifi | — | String Theory | 3 | 2026-08-15 |
-| 1429 | Sameer Murthy | — | AdS/CFT, CFT, String Theory | 3 | 2026-12-05 |
-| 1430 | Sami Viollet | — | Quantum Gravity | 3 | 2026-11-26 |
-| 1431 | Samim Akhtar | — | Asymptotic Symmetries | 3 | 2026-09-27 |
-| 1432 | Samim Ul Islam | — | AdS/CFT | 3 | 2026-12-13 |
-| 1433 | Samuel Shuman | — | Quantum Gravity | 3 | 2026-06-07 |
-| 1434 | Sanjaye Ramgoolam | — | String Theory | 3 | 2026-07-31 |
-| 1435 | Sanved Kolekar | — | AdS/CFT | 3 | 2026-06-12 |
-| 1436 | Sara Zeko | — | Celestial Holography, String Theory | 3 | 2026-07-09 |
-| 1437 | Sarah Hoback | — | AdS/CFT, CFT | 3 | 2026-07-03 |
-| 1438 | Sarbinaz Bazarbaeva | — | AdS/CFT | 3 | 2026-07-18 |
-| 1439 | Sarunas Verner | — | String Theory | 3 | 2026-07-03 |
-| 1440 | Sascha Husa | — | Asymptotic Symmetries | 3 | 2026-12-19 |
-| 1441 | Sashideep Gutti | — | CFT | 3 | 2026-08-01 |
-| 1442 | Satimbay Palvanov | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-07-16 |
-| 1443 | Savdeep Sethi | — | AdS/CFT, String Theory | 3 | 2026-10-11 |
-| 1444 | Sayan Chakrabarti | — | Entanglement & Geometry | 3 | 2026-11-13 |
-| 1445 | Sayed Farooq Ahmed Shah | — | AdS/CFT | 3 | 2026-11-27 |
-| 1446 | Saúl Pilatowsky-Cameo | — | Entanglement & Geometry | 3 | 2026-09-06 |
-| 1447 | Sebastian Dreizler | — | CFT | 3 | 2026-09-12 |
-| 1448 | Semra Gurtas Dogan | — | AdS/CFT, Geometric Gravity | 3 | 2026-11-18 |
-| 1449 | Seolhwa Kim | — | Celestial Holography, Quantum Gravity | 3 | 2026-07-17 |
-| 1450 | Sepideh Bakhoda | — | AdS/CFT, Quantum Gravity | 3 | 2026-06-14 |
-| 1451 | Sepideh Forouzi | — | CFT | 3 | 2026-07-30 |
-| 1452 | Sergei Nechaev | — | Quantum Gravity | 3 | 2026-10-04 |
-| 1453 | Sergio Alameda-Calvo | — | String Theory | 3 | 2026-11-22 |
-| 1454 | Sergio Cacciatori | — | AdS/CFT | 3 | 2026-10-23 |
-| 1455 | Sergio Cerezo-Roquebrún | — | CFT, Entanglement & Geometry | 3 | 2026-07-12 |
-| 1456 | Sergio Sanjurjo | — | AdS/CFT, String Theory | 3 | 2026-11-15 |
-| 1457 | Shahid Qaisar | — | AdS/CFT | 3 | 2026-11-21 |
-| 1458 | Shahn Majid | — | Quantum Gravity | 3 | 2026-11-20 |
-| 1459 | Shao-Chen Ho | — | Entanglement & Geometry | 3 | 2026-05-24 |
-| 1460 | Shao-Feng Wu | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-08-20 |
-| 1461 | Shauvik Biswas | — | Entanglement & Geometry | 3 | 2026-11-13 |
-| 1462 | Shiki Yoshikawa | — | AdS/CFT, CFT | 3 | 2026-05-28 |
-| 1463 | Shin Sasaki | — | String Theory | 3 | 2026-08-02 |
-| 1464 | Shin'ichi Nojiri | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-12-08 |
-| 1465 | Shinsei Ryu | — | CFT, Quantum Gravity | 3 | 2026-11-15 |
-| 1466 | Shirshendu Ganguly | — | Quantum Gravity | 3 | 2026-10-11 |
-| 1467 | Shiyang Chen | — | AdS/CFT, CFT | 3 | 2026-09-24 |
-| 1468 | Shokhzod Jumaniyozov | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-07-16 |
-| 1469 | Shokir Tursunov | — | AdS/CFT | 3 | 2026-07-18 |
-| 1470 | Shota Saito | — | String Theory | 3 | 2026-09-03 |
-| 1471 | Shotaro Kawanago | — | String Theory | 3 | 2026-09-03 |
-| 1472 | Shreyas Punacha | — | AdS/CFT | 3 | 2026-10-22 |
-| 1473 | Shu-Heng Shao | — | Entanglement & Geometry | 3 | 2026-11-06 |
-| 1474 | Shubhashis Mallik | — | Entanglement & Geometry | 3 | 2026-09-06 |
-| 1475 | Shulan Li | — | AdS/CFT, Geometric Gravity | 3 | 2026-08-16 |
-| 1476 | Si-wen Li | — | AdS/CFT | 3 | 2026-06-27 |
-| 1477 | Sichun Sun | — | AdS/CFT, Geometric Gravity | 3 | 2026-07-25 |
-| 1478 | Sid Maibach | — | CFT | 3 | 2026-08-26 |
-| 1479 | Siddhant Tiwari | — | CFT | 3 | 2026-06-20 |
-| 1480 | Silvia Nagy | — | Celestial Holography | 3 | 2026-11-19 |
-| 1481 | Simon Beaudoin | — | String Theory | 3 | 2026-07-04 |
-| 1482 | Simon Lin | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-12-19 |
-| 1483 | Simon Schreyer | — | String Theory | 3 | 2026-12-19 |
-| 1484 | Simone D'Onofrio | — | AdS/CFT, Geometric Gravity | 3 | 2026-10-11 |
-| 1485 | Simone Giombi | — | AdS/CFT, CFT | 3 | 2026-07-24 |
-| 1486 | Simone Speziale | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-12-05 |
-| 1487 | Sinong Liu | — | String Theory | 3 | 2026-07-03 |
-| 1488 | Siyi Chen | — | CFT | 3 | 2026-12-19 |
-| 1489 | Sobhan Kazempour | — | AdS/CFT, Geometric Gravity | 3 | 2026-07-25 |
-| 1490 | Sohail | — | Entanglement & Geometry | 3 | 2026-06-19 |
-| 1491 | Soham Sen | — | Quantum Gravity | 3 | 2026-06-11 |
-| 1492 | Soonwon Choi | — | Entanglement & Geometry | 3 | 2026-09-06 |
-| 1493 | Sophie Mutzel | — | Entanglement & Geometry | 3 | 2026-09-20 |
-| 1494 | Sotirios Mygdalas | — | Quantum Gravity, String Theory | 3 | 2026-10-10 |
-| 1495 | Sotirios-Neilos Vlachos | — | Quantum Gravity | 3 | 2026-05-17 |
-| 1496 | Sourav Bhattacharya | — | Quantum Gravity | 3 | 2026-06-18 |
-| 1497 | Sourav Roychowdhury | — | AdS/CFT, String Theory | 3 | 2026-11-13 |
-| 1498 | Sourav Singha | — | AdS/CFT, CFT | 3 | 2026-11-28 |
-| 1499 | Souvik Ghose | — | Geometric Gravity | 3 | 2026-06-13 |
-| 1500 | Spencer Stubbs | — | CFT | 3 | 2026-09-24 |
-| 1501 | Sreeshma A | — | AdS/CFT, Geometric Gravity | 3 | 2026-11-01 |
-| 1502 | Sruthi A. Narayanan | — | CFT, Celestial Holography | 3 | 2026-07-04 |
-| 1503 | Stefan Hohenegger | — | Quantum Gravity | 3 | 2026-11-13 |
-| 1504 | Stefan Prohazka | — | Asymptotic Symmetries | 3 | 2026-09-03 |
-| 1505 | Stefano Carignano | — | CFT, Entanglement & Geometry | 3 | 2026-07-12 |
-| 1506 | Stefano Liberati | — | Quantum Gravity | 3 | 2026-08-15 |
-| 1507 | Stefano Lionetti | — | CFT | 3 | 2026-08-09 |
-| 1508 | Stefano Maurelli | — | AdS/CFT, String Theory | 3 | 2026-07-30 |
-| 1509 | Stefano Stocchetti | — | Quantum Gravity | 3 | 2026-07-19 |
-| 1510 | Stefanos R. Kousvos | — | CFT | 3 | 2026-11-05 |
-| 1511 | Stepan N. Andreev | — | Quantum Gravity | 3 | 2026-07-18 |
-| 1512 | Stephen D. H. Hsu | — | AdS/CFT, Quantum Gravity | 3 | 2026-08-22 |
-| 1513 | Stephon Alexander | — | Quantum Gravity | 3 | 2026-11-27 |
-| 1514 | Steven Weilong Hsia | — | AdS/CFT | 3 | 2026-12-17 |
-| 1515 | Stylianos A. Tsilioukas | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 3 | 2026-11-20 |
-| 1516 | Subhroneel Chakrabarti | — | AdS/CFT, String Theory | 3 | 2026-06-19 |
-| 1517 | Sucheta Majumdar | — | Celestial Holography | 3 | 2026-11-19 |
-| 1518 | Suddhasattwa Brahma | — | Entanglement & Geometry | 3 | 2026-07-04 |
-| 1519 | Sudip Ghosh | — | AdS/CFT, CFT | 3 | 2026-06-19 |
-| 1520 | Sudipta Dutta | — | AdS/CFT, CFT, Celestial Holography | 3 | 2026-06-27 |
-| 1521 | Sunil Kumar Sake | — | AdS/CFT, CFT | 3 | 2026-12-13 |
-| 1522 | Supakchai Ponglertsakul | — | AdS/CFT, Geometric Gravity | 3 | 2026-08-23 |
-| 1523 | Suresh Govindarajan | — | CFT | 3 | 2026-09-20 |
-| 1524 | Susana F. Huelga | — | Quantum Gravity | 3 | 2026-07-03 |
-| 1525 | Sushant G. Ghosh | — | Quantum Gravity | 3 | 2026-06-13 |
-| 1526 | Suvendu Giri | — | AdS/CFT, String Theory | 3 | 2026-12-07 |
-| 1527 | Sven Höfling | — | AdS/CFT, CFT | 3 | 2026-06-11 |
-| 1528 | Sébastien Reymond | — | AdS/CFT, String Theory | 3 | 2026-06-28 |
-| 1529 | T. L. Campos | — | AdS/CFT | 3 | 2026-08-20 |
-| 1530 | T. P. Shestakova | — | Quantum Gravity | 3 | 2026-07-25 |
-| 1531 | T. Pedroni | — | CFT | 3 | 2026-10-25 |
-| 1532 | T. Thiemann | — | Quantum Gravity | 3 | 2026-06-26 |
-| 1533 | Takashi Okamura | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-11-05 |
-| 1534 | Tanay Pathak | — | Entanglement & Geometry | 3 | 2026-08-13 |
-| 1535 | Tanmoy Paul | — | AdS/CFT, Geometric Gravity | 3 | 2026-10-11 |
-| 1536 | Tanmoy Sengupta | — | CFT | 3 | 2026-11-06 |
-| 1537 | Tapas K. Das | — | Geometric Gravity | 3 | 2026-06-13 |
-| 1538 | Tatjana Vukašinac | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-08-02 |
-| 1539 | Thomas M. Sangy | — | Quantum Gravity | 3 | 2026-08-13 |
-| 1540 | Thomas Tappeiner | — | Quantum Gravity | 3 | 2026-08-08 |
-| 1541 | Tian Lan | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-10-09 |
-| 1542 | Tian-Shun Chen | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-08-20 |
-| 1543 | Tianhao Wu | — | AdS/CFT, CFT, String Theory | 3 | 2026-08-16 |
-| 1544 | Tien Hsieh | — | Entanglement & Geometry | 3 | 2026-05-24 |
-| 1545 | Tim Eckert | — | Asymptotic Symmetries, Quantum Gravity | 3 | 2026-10-24 |
-| 1546 | Tim Schuhmann | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-13 |
-| 1547 | Titus K. Mathew | — | AdS/CFT, Geometric Gravity | 3 | 2026-09-05 |
-| 1548 | Tobias Hansen | — | AdS/CFT, CFT, String Theory | 3 | 2026-12-07 |
-| 1549 | Tobias Huber-Loyola | — | AdS/CFT, CFT | 3 | 2026-06-11 |
-| 1550 | Tobias Rindlisbacher | — | Entanglement & Geometry | 3 | 2026-07-10 |
-| 1551 | Toby Cubitt | — | Quantum Gravity | 3 | 2026-10-04 |
-| 1552 | Tom A. W. Wolterink | — | AdS/CFT, CFT | 3 | 2026-06-11 |
-| 1553 | Tomaž Prosen | — | Entanglement & Geometry | 3 | 2026-08-13 |
-| 1554 | Tommaso Bambagiotti | — | Quantum Gravity | 3 | 2026-08-15 |
-| 1555 | Tommaso Canneti | — | AdS/CFT | 3 | 2026-08-28 |
-| 1556 | Tomotaka Kuwahara | — | Entanglement & Geometry | 3 | 2026-11-22 |
-| 1557 | Torsten V. Zache | — | Quantum Gravity | 3 | 2026-11-07 |
-| 1558 | Trakshu Sharma | — | AdS/CFT, CFT | 3 | 2026-06-19 |
-| 1559 | Trinidad B. Lantaño | — | Quantum Gravity | 3 | 2026-07-03 |
-| 1560 | Tristan Hübsch | — | Quantum Gravity, String Theory | 3 | 2026-10-16 |
-| 1561 | Troels Harmark | — | AdS/CFT, CFT, String Theory | 3 | 2026-12-04 |
-| 1562 | Tsuyoshi Okubo | — | Entanglement & Geometry | 3 | 2026-11-13 |
-| 1563 | Tuhin Chatterjee | — | Quantum Gravity | 3 | 2026-06-11 |
-| 1564 | Tursunali Xamidov | — | AdS/CFT | 3 | 2026-11-01 |
-| 1565 | Tushar Waghmare | — | Quantum Gravity | 3 | 2026-09-20 |
-| 1566 | U. K. Khidirov | — | Entanglement & Geometry | 3 | 2026-08-23 |
-| 1567 | Ugo Moschella | — | AdS/CFT | 3 | 2026-10-23 |
-| 1568 | Ulf Danielsson | — | AdS/CFT, String Theory | 3 | 2026-12-07 |
-| 1569 | Ulf Leonhardt | — | Geometric Gravity, Quantum Gravity | 3 | 2026-07-04 |
-| 1570 | Umair Anwar | — | Quantum Gravity | 3 | 2026-08-20 |
-| 1571 | Uri Peleg | — | String Theory | 3 | 2026-11-19 |
-| 1572 | Urs Schreiber | — | String Theory | 3 | 2026-12-04 |
-| 1573 | V. F. C. Belo | — | Quantum Gravity | 3 | 2026-11-13 |
-| 1574 | V. S. Khiteev | — | AdS/CFT, CFT | 3 | 2026-09-27 |
-| 1575 | Valery E. Lyubovitskij | — | AdS/CFT | 3 | 2026-10-02 |
-| 1576 | Valle Varo | — | Celestial Holography | 3 | 2026-06-28 |
-| 1577 | Vania Vellucci | — | Geometric Gravity | 3 | 2026-06-26 |
-| 1578 | Vazha Loladze | — | AdS/CFT | 3 | 2026-08-16 |
-| 1579 | Venkatesa Chandrasekaran | — | Quantum Gravity | 3 | 2026-06-07 |
-| 1580 | Victor Ginsburg | — | Quantum Gravity | 3 | 2026-10-11 |
-| 1581 | Victor Gorbenko | — | AdS/CFT, String Theory | 3 | 2026-11-01 |
-| 1582 | Victor Saulquin | — | String Theory | 3 | 2026-07-04 |
-| 1583 | Viktor Mirjanić | — | String Theory | 3 | 2026-06-28 |
-| 1584 | Vincent Lahoche | — | Quantum Gravity | 3 | 2026-09-26 |
-| 1585 | Vincent Menet | — | AdS/CFT, String Theory | 3 | 2026-12-07 |
-| 1586 | Vincenzo Branchina | — | Quantum Gravity | 3 | 2026-06-18 |
-| 1587 | Vishal Gayari | — | AdS/CFT, CFT, Quantum Gravity | 3 | 2026-07-26 |
-| 1588 | Vitalii Vertogradov | — | Entanglement & Geometry | 3 | 2026-09-12 |
-| 1589 | Vladimir Juričić | — | Entanglement & Geometry | 3 | 2026-08-15 |
-| 1590 | Vladimir Narovlansky | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-09-27 |
-| 1591 | Volodymyr Takhistov | — | Quantum Gravity | 3 | 2026-06-11 |
-| 1592 | Vyshnav Mohan | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 3 | 2026-06-12 |
-| 1593 | Waheed A. Dar | — | AdS/CFT, Celestial Holography, Quantum Gravity | 3 | 2026-06-11 |
-| 1594 | Wei-Hsiang Shao | — | Quantum Gravity | 3 | 2026-06-21 |
-| 1595 | Weike Deng | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-09-03 |
-| 1596 | Weizhen Jia | — | AdS/CFT, Asymptotic Symmetries | 3 | 2026-12-18 |
-| 1597 | Wen-Xiang Chen | — | Geometric Gravity | 3 | 2026-11-08 |
-| 1598 | Wen-Zheng Chen | — | AdS/CFT, Geometric Gravity | 3 | 2026-08-16 |
-| 1599 | Wendelin Werner | — | CFT, Quantum Gravity | 3 | 2026-10-25 |
-| 1600 | Wenni Zheng | — | AdS/CFT, Geometric Gravity | 3 | 2026-12-18 |
-| 1601 | Wentao Cui | — | AdS/CFT, Quantum Gravity | 3 | 2026-07-18 |
-| 1602 | Wenxing Cheng | — | AdS/CFT | 3 | 2026-06-18 |
-| 1603 | Wijnand Steneker | — | Celestial Holography | 3 | 2026-07-02 |
-| 1604 | Wilfried Buchmuller | — | AdS/CFT, Quantum Gravity | 3 | 2026-10-11 |
-| 1605 | William Ballik | — | AdS/CFT, Geometric Gravity | 3 | 2026-07-02 |
-| 1606 | Wioletta Ruszel | — | CFT | 3 | 2026-09-12 |
-| 1607 | Xavier Calmet | — | AdS/CFT, Quantum Gravity | 3 | 2026-08-22 |
-| 1608 | Xi-Yang Ran | — | AdS/CFT, CFT | 3 | 2026-06-11 |
-| 1609 | Xiancong Luo | — | Entanglement & Geometry | 3 | 2026-07-04 |
-| 1610 | Xiangwen Guan | — | AdS/CFT, String Theory | 3 | 2026-06-28 |
-| 1611 | Xiankai Pang | — | Quantum Gravity | 3 | 2026-10-16 |
-| 1612 | Xiao-Han Ma | — | Quantum Gravity | 3 | 2026-06-11 |
-| 1613 | Xiao-Kan Guo | — | Quantum Gravity | 3 | 2026-10-16 |
-| 1614 | Xiaowei Li | — | AdS/CFT | 3 | 2026-07-19 |
-| 1615 | Xin Gao | — | String Theory | 3 | 2026-11-20 |
-| 1616 | Xin Zhang | — | AdS/CFT | 3 | 2026-09-05 |
-| 1617 | Xin Zhao | — | Entanglement & Geometry | 3 | 2026-07-09 |
-| 1618 | Xin-Chen He | — | Quantum Gravity | 3 | 2026-06-11 |
-| 1619 | Xin-Hao Zhou | — | CFT, Celestial Holography | 3 | 2026-06-07 |
-| 1620 | Xing-Kun Zhang | — | Entanglement & Geometry | 3 | 2026-07-09 |
-| 1621 | Xinwu Liu | — | AdS/CFT | 3 | 2026-10-22 |
-| 1622 | Xu Cao | — | String Theory | 3 | 2026-11-20 |
-| 1623 | Xuao Zhang | — | AdS/CFT, CFT, Quantum Gravity, String Theory | 3 | 2026-11-30 |
-| 1624 | Xue-Ke Song | — | Entanglement & Geometry | 3 | 2026-10-11 |
-| 1625 | Xueda Wen | — | CFT | 3 | 2026-07-03 |
-| 1626 | Xuefeng Zhao | — | Geometric Gravity | 3 | 2026-08-09 |
-| 1627 | Y. Gomez-Leyton | — | Entanglement & Geometry | 3 | 2026-09-12 |
-| 1628 | Ya-Peng Hu | — | Entanglement & Geometry | 3 | 2026-07-09 |
-| 1629 | Yacine Ikhlef | — | CFT, Entanglement & Geometry | 3 | 2026-12-18 |
-| 1630 | Yan Liu | — | AdS/CFT | 3 | 2026-09-24 |
-| 1631 | Yan-qing Zhao | — | AdS/CFT | 3 | 2026-06-27 |
-| 1632 | Yang Wang | — | AdS/CFT, CFT | 3 | 2026-09-24 |
-| 1633 | Yang Zhao | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-13 |
-| 1634 | Yannick Mvondo-She | — | AdS/CFT, CFT | 3 | 2026-06-18 |
-| 1635 | Yassine Sekhmani | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-07-16 |
-| 1636 | Yasuaki Hikida | — | AdS/CFT, CFT, Quantum Gravity | 3 | 2026-10-25 |
-| 1637 | Yasusada Nambu | — | Celestial Holography, Quantum Gravity | 3 | 2026-08-15 |
-| 1638 | Yen Chin Ong | — | Entanglement & Geometry, Geometric Gravity, Quantum Gravity | 3 | 2026-11-03 |
-| 1639 | Yi Tian | — | Quantum Gravity | 3 | 2026-06-12 |
-| 1640 | Yi-An Yao | — | CFT | 3 | 2026-05-28 |
-| 1641 | Yi-Xiao Tao | — | AdS/CFT, String Theory | 3 | 2026-06-11 |
-| 1642 | Yidan Zhang | — | Entanglement & Geometry | 3 | 2026-06-28 |
-| 1643 | Yiming Chen | — | AdS/CFT | 3 | 2026-07-18 |
-| 1644 | Yiwei Zhong | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-11-26 |
-| 1645 | Yo-Chung Ko | — | Entanglement & Geometry | 3 | 2026-05-24 |
-| 1646 | Yong Zhang | — | CFT, String Theory | 3 | 2026-10-25 |
-| 1647 | Yu Wang | — | Quantum Gravity | 3 | 2026-07-19 |
-| 1648 | Yu-Ping An | — | AdS/CFT | 3 | 2026-10-02 |
-| 1649 | Yu-Sen An | — | Entanglement & Geometry | 3 | 2026-07-09 |
-| 1650 | Yu-Xuan Wei | — | CFT, Celestial Holography | 3 | 2026-06-07 |
-| 1651 | Yu-tin Huang | — | Asymptotic Symmetries | 3 | 2026-09-12 |
-| 1652 | Yuber F. Perez-Gonzalez | — | Quantum Gravity | 3 | 2026-06-07 |
-| 1653 | Yun-Long Zhang | — | AdS/CFT | 3 | 2026-11-21 |
-| 1654 | Yun-Ze Li | — | CFT | 3 | 2026-08-09 |
-| 1655 | Yunfeng Jiang | — | CFT | 3 | 2026-06-21 |
-| 1656 | Yusuke Makita | — | Entanglement & Geometry | 3 | 2026-05-24 |
-| 1657 | Yutaka Yoshida | — | AdS/CFT, CFT | 3 | 2026-09-18 |
-| 1658 | Yuxiao Xie | — | CFT | 3 | 2026-10-18 |
-| 1659 | Zakariae Ennadifi | — | String Theory | 3 | 2026-08-15 |
-| 1660 | Zan Cao | — | Entanglement & Geometry | 3 | 2026-10-11 |
-| 1661 | Ze-Xuan Xiong | — | Asymptotic Symmetries | 3 | 2026-08-22 |
-| 1662 | Zejun Liu | — | CFT, Entanglement & Geometry | 3 | 2026-08-09 |
-| 1663 | Zekun Qian | — | AdS/CFT | 3 | 2026-11-27 |
-| 1664 | Zhan-Feng Mai | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-06-07 |
-| 1665 | Zhang-Yu Nie | — | AdS/CFT | 3 | 2026-09-05 |
-| 1666 | Zhaoyu Wang | — | Entanglement & Geometry | 3 | 2026-06-28 |
-| 1667 | Zhe Feng | — | AdS/CFT, Asymptotic Symmetries | 3 | 2026-12-18 |
-| 1668 | Zhengcheng Gu | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-10-09 |
-| 1669 | Zhengping Gui | — | CFT | 3 | 2026-08-08 |
-| 1670 | Zhengyan Darius Shi | — | CFT | 3 | 2026-08-30 |
-| 1671 | Zhengye Zhou | — | Quantum Gravity | 3 | 2026-12-17 |
-| 1672 | Zhengyuan Du | — | AdS/CFT | 3 | 2026-09-24 |
-| 1673 | Zhi-Fu Gao | — | Quantum Gravity | 3 | 2026-08-13 |
-| 1674 | Zhihan Liu | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-08-06 |
-| 1675 | Zhou-Jian Cao | — | Quantum Gravity | 3 | 2026-08-13 |
-| 1676 | Zi-Hao Li | — | AdS/CFT | 3 | 2026-09-18 |
-| 1677 | Zi-Qiang Zhao | — | AdS/CFT | 3 | 2026-09-05 |
-| 1678 | Zi-Yang Li | — | Quantum Gravity | 3 | 2026-11-20 |
-| 1679 | Zi-qiang Zhang | — | AdS/CFT | 3 | 2026-06-18 |
-| 1680 | Zijian Liu | — | CFT, Celestial Holography | 3 | 2026-06-21 |
-| 1681 | Zishuo Zhao | — | AdS/CFT | 3 | 2026-09-26 |
-| 1682 | Ziyi Li | — | AdS/CFT, String Theory | 3 | 2026-10-16 |
-| 1683 | Ziyu Dong | — | Quantum Gravity | 3 | 2026-11-13 |
-| 1684 | Zong-Zhe Du | — | AdS/CFT, CFT | 3 | 2026-10-09 |
-| 1685 | Zongrui Yang | — | Quantum Gravity | 3 | 2026-12-17 |
-| 1686 | Zoujian Cao | — | AdS/CFT | 3 | 2026-11-21 |
-| 1687 | Éanna É. Flanagan | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-08-06 |
-| 1688 | Časlav Brukner | — | Quantum Gravity | 3 | 2026-08-20 |
-| 1689 | A Addazi | — | AdS/CFT, Quantum Gravity | 2 | 2026-12-09 |
-| 1690 | A. A. Araújo Filho | — | Geometric Gravity | 2 | 2026-07-02 |
-| 1691 | A. Alexandrov | — | CFT | 2 | 2026-08-12 |
-| 1692 | A. Bhadra | — | Quantum Gravity | 2 | 2026-07-01 |
-| 1693 | A. Chakraborty | — | Geometric Gravity | 2 | 2026-07-18 |
-| 1694 | A. Codello | — | CFT | 2 | 2026-12-11 |
-| 1695 | A. Errehymy | — | Entanglement & Geometry | 2 | 2026-10-21 |
-| 1696 | A. Errehymy G. Yergaliyeva | — | Entanglement & Geometry | 2 | 2026-10-21 |
-| 1697 | A. Faraggi | — | AdS/CFT | 2 | 2026-07-18 |
-| 1698 | A. Khaleghi Ardabili | — | Quantum Gravity | 2 | 2026-07-31 |
-| 1699 | A. López-Hormazábal | — | Entanglement & Geometry | 2 | 2026-10-29 |
-| 1700 | A. Ramesh Chandra | — | CFT, Entanglement & Geometry, String Theory | 2 | 2026-11-21 |
-| 1701 | A. Restuccia | — | String Theory | 2 | 2026-07-11 |
-| 1702 | A. Stratoudakis | — | AdS/CFT, CFT | 2 | 2026-07-02 |
-| 1703 | Aalok Misra | — | AdS/CFT, String Theory | 2 | 2026-08-29 |
-| 1704 | Aaron G. Markowitz | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1705 | Aashish A. Clerk | — | CFT | 2 | 2026-09-10 |
-| 1706 | Abdel Pérez-Lorenzana | — | Quantum Gravity | 2 | 2026-09-24 |
-| 1707 | Abdelmalek Bouzenada | — | Quantum Gravity | 2 | 2026-05-27 |
-| 1708 | Abhay Ashtekar | — | Quantum Gravity | 2 | 2026-12-09 |
-| 1709 | Abhinav Jaguri | — | Entanglement & Geometry | 2 | 2026-12-09 |
-| 1710 | Abhishek Rout | — | Quantum Gravity, String Theory | 2 | 2026-08-27 |
-| 1711 | Able Martinez | — | Asymptotic Symmetries | 2 | 2026-10-01 |
-| 1712 | Achilleas Gitsis | — | String Theory | 2 | 2026-07-09 |
-| 1713 | Achilleas Passias | — | AdS/CFT, String Theory | 2 | 2026-10-22 |
-| 1714 | Achilleas V. Koukas | — | AdS/CFT, Celestial Holography | 2 | 2026-10-24 |
-| 1715 | Adam Kmec | — | AdS/CFT, CFT | 2 | 2026-09-26 |
-| 1716 | Adar Sharon | — | AdS/CFT, CFT | 2 | 2026-11-12 |
-| 1717 | Adarsh Sudhakar | — | CFT | 2 | 2026-10-10 |
-| 1718 | Adi Armoni | — | AdS/CFT, String Theory | 2 | 2026-07-09 |
-| 1719 | Adithya A Rao | — | CFT | 2 | 2026-08-21 |
-| 1720 | Aditi V. Chandra | — | CFT, String Theory | 2 | 2026-07-18 |
-| 1721 | Adolfo Cisterna | — | AdS/CFT | 2 | 2026-12-11 |
-| 1722 | Adrian Lupascu | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1723 | Adriano Chialastri | — | Entanglement & Geometry | 2 | 2026-05-28 |
-| 1724 | Agnaldo A. da Silva | — | String Theory | 2 | 2026-08-26 |
-| 1725 | Agus Purwanto | — | Entanglement & Geometry | 2 | 2026-05-28 |
-| 1726 | Agya Sewara Alam | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1727 | Ahmad Moradpouri | — | CFT, String Theory | 2 | 2026-07-01 |
-| 1728 | Ahmet Cem Erdoğan | — | Geometric Gravity | 2 | 2026-09-10 |
-| 1729 | Ai-chen Li | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-09-11 |
-| 1730 | Aidan Etterer | — | CFT | 2 | 2026-12-19 |
-| 1731 | Akashdeep Roy | — | AdS/CFT, CFT | 2 | 2026-09-30 |
-| 1732 | Akihiro Sei | — | AdS/CFT, CFT, String Theory | 2 | 2026-12-04 |
-| 1733 | Alan Rios Fukelman | — | Entanglement & Geometry | 2 | 2026-11-12 |
-| 1734 | Alba Grassi | — | AdS/CFT, CFT | 2 | 2026-10-30 |
-| 1735 | Albert Roura | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1736 | Albert Schwarz | — | Geometric Gravity | 2 | 2026-07-22 |
-| 1737 | Alberto Castellano | — | String Theory | 2 | 2026-12-05 |
-| 1738 | Alberto Zaffaroni | — | AdS/CFT, CFT | 2 | 2026-10-08 |
-| 1739 | Aldo Riello | — | Celestial Holography | 2 | 2026-12-09 |
-| 1740 | Alejandro Rueda | — | Geometric Gravity | 2 | 2026-07-15 |
-| 1741 | Alessandra Gnecchi | — | CFT | 2 | 2026-09-03 |
-| 1742 | Alessandro Pesci | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1743 | Alessio Miscioscia | — | CFT | 2 | 2026-07-30 |
-| 1744 | Alex Goodenbour | — | AdS/CFT, CFT | 2 | 2026-09-26 |
-| 1745 | Alex Vañó-Viñuales | — | Celestial Holography, String Theory | 2 | 2026-11-26 |
-| 1746 | Alexander Frenkel | — | Entanglement & Geometry, Quantum Gravity, String Theory | 2 | 2026-10-01 |
-| 1747 | Alexander Jahn | — | Quantum Gravity | 2 | 2026-08-13 |
-| 1748 | Alexander Sandhu | — | Geometric Gravity | 2 | 2026-12-12 |
-| 1749 | Alexander Stewart | — | Quantum Gravity | 2 | 2026-07-25 |
-| 1750 | Alexandre Homrich | — | CFT | 2 | 2026-11-27 |
-| 1751 | Alexandros Siderakis | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-04 |
-| 1752 | Alexandros Zarafonitis | — | AdS/CFT, String Theory | 2 | 2026-11-12 |
-| 1753 | Alexandru Dima | — | Geometric Gravity, String Theory | 2 | 2026-12-11 |
-| 1754 | Alexandru Lupsasca | — | AdS/CFT, Asymptotic Symmetries, String Theory | 2 | 2026-08-28 |
-| 1755 | Alfio M. Bonanno | — | Quantum Gravity | 2 | 2026-10-22 |
-| 1756 | Ali Mohammadpour | — | Quantum Gravity | 2 | 2026-06-13 |
-| 1757 | Ali Riahinia | — | Quantum Gravity | 2 | 2026-12-03 |
-| 1758 | Alireza Maleki | — | Quantum Gravity | 2 | 2026-08-29 |
-| 1759 | Aliv Sahoo | — | Quantum Gravity | 2 | 2026-11-12 |
-| 1760 | Allan R. P. Moreira | — | Quantum Gravity | 2 | 2026-05-27 |
-| 1761 | Alonso Perez-Lona | — | AdS/CFT | 2 | 2026-06-06 |
-| 1762 | Alvaro Herráez | — | String Theory | 2 | 2026-09-03 |
-| 1763 | Amartya Saha | — | Celestial Holography | 2 | 2026-09-10 |
-| 1764 | Amaury Lhoste | — | CFT | 2 | 2026-09-24 |
-| 1765 | Ameya Kadhe | — | Asymptotic Symmetries | 2 | 2026-11-14 |
-| 1766 | Amilcar R. Queiroz | — | Geometric Gravity | 2 | 2026-07-02 |
-| 1767 | Amilson R. Fritsch | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-04 |
-| 1768 | Amit Giveon | — | AdS/CFT, CFT | 2 | 2026-09-12 |
-| 1769 | Amit Sever | — | String Theory | 2 | 2026-07-04 |
-| 1770 | Amit Vikram | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-18 |
-| 1771 | Ana-Maria Raclariu | — | Asymptotic Symmetries | 2 | 2026-10-29 |
-| 1772 | Anamaría Font | — | CFT | 2 | 2026-11-21 |
-| 1773 | Anatoly Konechny | — | CFT | 2 | 2026-10-24 |
-| 1774 | Anders Wallberg | — | AdS/CFT, String Theory | 2 | 2026-10-23 |
-| 1775 | Andre Kornell | — | Quantum Gravity | 2 | 2026-09-04 |
-| 1776 | Andrea Bulgarelli | — | Entanglement & Geometry | 2 | 2026-05-28 |
-| 1777 | Andrea Cipriani | — | Asymptotic Symmetries | 2 | 2026-12-04 |
-| 1778 | Andrea Mondino | — | AdS/CFT | 2 | 2026-12-19 |
-| 1779 | Andrea P. Sanna | — | Quantum Gravity | 2 | 2026-10-30 |
-| 1780 | Andrea Puhm | — | Asymptotic Symmetries | 2 | 2026-11-14 |
-| 1781 | Andreas Gleis | — | CFT | 2 | 2026-08-15 |
-| 1782 | Andreas Gustavsson | — | AdS/CFT, CFT | 2 | 2026-08-07 |
-| 1783 | Andreas Helset | — | Asymptotic Symmetries | 2 | 2026-08-01 |
-| 1784 | Andrei Katsevich | — | CFT | 2 | 2026-09-12 |
-| 1785 | Andrei O. Starinets | — | AdS/CFT | 2 | 2026-12-17 |
-| 1786 | Andrew Burbanks | — | Quantum Gravity | 2 | 2026-07-24 |
-| 1787 | Andrew Geraci | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1788 | Andrew Laeuger | — | Asymptotic Symmetries | 2 | 2026-09-19 |
-| 1789 | Andrew Lucas | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-18 |
-| 1790 | Andrés Collinucci | — | String Theory | 2 | 2026-07-09 |
-| 1791 | Angelo Bassi | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1792 | Anik Rudra | — | AdS/CFT, CFT | 2 | 2026-08-26 |
-| 1793 | Aninda Sinha | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1794 | Anirban Roy Chowdhury | — | Quantum Gravity | 2 | 2026-07-08 |
-| 1795 | Anna Chiara Rescigno | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1796 | Anna Cusenza | — | String Theory | 2 | 2026-12-05 |
-| 1797 | Anom Trenggana | — | Quantum Gravity | 2 | 2026-06-13 |
-| 1798 | Anouchah Latifi | — | AdS/CFT | 2 | 2026-07-10 |
-| 1799 | Anson Hook | — | String Theory | 2 | 2026-09-12 |
-| 1800 | Antal Jevicki | — | AdS/CFT | 2 | 2026-07-08 |
-| 1801 | Antoine Rignon-Bret | — | Celestial Holography | 2 | 2026-12-05 |
-| 1802 | Antoine Soulas | — | Quantum Gravity | 2 | 2026-09-05 |
-| 1803 | Anton Nedelin | — | AdS/CFT, String Theory | 2 | 2026-12-05 |
-| 1804 | Antonino Flachi | — | Quantum Gravity | 2 | 2026-07-01 |
-| 1805 | Antonino Marcianò | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1806 | Antonio De Felice | — | Asymptotic Symmetries | 2 | 2026-12-05 |
-| 1807 | Antonio Del Prete | — | Quantum Gravity | 2 | 2026-12-05 |
-| 1808 | Antonio F. Rotundo | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-09-05 |
-| 1809 | Antonio Junior Iovino | — | Quantum Gravity | 2 | 2026-12-19 |
-| 1810 | Antonio M. García-García | — | Quantum Gravity | 2 | 2026-07-04 |
-| 1811 | Antony Wendels | — | String Theory | 2 | 2026-10-01 |
-| 1812 | Apriadi Salim Adam | — | Entanglement & Geometry | 2 | 2026-05-28 |
-| 1813 | Ar Rohim | — | Entanglement & Geometry | 2 | 2026-05-28 |
-| 1814 | Arash Alipour Shahmiri | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-09-10 |
-| 1815 | Archana Maji | — | Quantum Gravity, String Theory | 2 | 2026-10-16 |
-| 1816 | Arda Hasar | — | String Theory | 2 | 2026-08-21 |
-| 1817 | Arhum Ansari | — | AdS/CFT, Asymptotic Symmetries | 2 | 2026-06-06 |
-| 1818 | Arif Er | — | String Theory | 2 | 2026-12-05 |
-| 1819 | Arindam Bhattacharya | — | CFT | 2 | 2026-09-26 |
-| 1820 | Arista Romadani | — | Entanglement & Geometry | 2 | 2026-05-28 |
-| 1821 | Aritra Banerjee | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-06-06 |
-| 1822 | Arián Gorza | — | Entanglement & Geometry | 2 | 2026-07-31 |
-| 1823 | Armin Ghazi | — | CFT, String Theory | 2 | 2026-07-01 |
-| 1824 | Arnab Kundu | — | AdS/CFT, CFT | 2 | 2026-08-01 |
-| 1825 | Arpita Jana | — | Geometric Gravity | 2 | 2026-09-03 |
-| 1826 | Arsam Najafian | — | AdS/CFT, String Theory | 2 | 2026-11-05 |
-| 1827 | Arvin Shahbazi-Moghaddam | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-09-12 |
-| 1828 | Arwa Alabbasi | — | String Theory | 2 | 2026-10-03 |
-| 1829 | Asad Fayiz | — | String Theory | 2 | 2026-11-26 |
-| 1830 | Ashish Khanal | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-07-01 |
-| 1831 | Ashish Rayal | — | Entanglement & Geometry | 2 | 2026-12-09 |
-| 1832 | Astha Kakkar | — | AdS/CFT, CFT | 2 | 2026-10-16 |
-| 1833 | Aswini Bala | — | CFT | 2 | 2026-08-21 |
-| 1834 | Athanasios G. Tzikas | — | Entanglement & Geometry | 2 | 2026-08-20 |
-| 1835 | Atul Sharma | — | AdS/CFT, String Theory | 2 | 2026-10-16 |
-| 1836 | Augustine Larweh Mahu | — | AdS/CFT, CFT | 2 | 2026-08-26 |
-| 1837 | Aurélien Dersy | — | CFT | 2 | 2026-09-26 |
-| 1838 | Avi Wadhwa | — | AdS/CFT, CFT | 2 | 2026-10-16 |
-| 1839 | Avik Chakraborty | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-12-12 |
-| 1840 | Avinandan Mondal | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-08-01 |
-| 1841 | Ayan Mukhopadhyay | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-12-12 |
-| 1842 | Ayush Bidlan | — | AdS/CFT, Asymptotic Symmetries, Geometric Gravity, Quantum Gravity | 2 | 2026-06-24 |
-| 1843 | B. Bose | — | Quantum Gravity | 2 | 2026-09-17 |
-| 1844 | B. Yesilyurt | — | Quantum Gravity | 2 | 2026-11-04 |
-| 1845 | Badis Labbedi | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-12-04 |
-| 1846 | Baijun Zeng | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-09-17 |
-| 1847 | Baishali Roy | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-11-21 |
-| 1848 | Baptiste Royer | — | Entanglement & Geometry | 2 | 2026-05-30 |
-| 1849 | Barry C. Sanders | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1850 | Barton Zwiebach | — | CFT, String Theory | 2 | 2026-08-14 |
-| 1851 | Bas Hensen | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1852 | Beat Nairz | — | AdS/CFT, String Theory | 2 | 2026-11-21 |
-| 1853 | Beatriz Elizaga Navascués | — | Quantum Gravity | 2 | 2026-12-09 |
-| 1854 | Bekir Can Lütfüoğlu | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-06-09 |
-| 1855 | Ben Heidenreich | — | String Theory | 2 | 2026-07-16 |
-| 1856 | Benjamin Koch | — | Quantum Gravity | 2 | 2026-12-03 |
-| 1857 | Benjamin Mellado | — | AdS/CFT | 2 | 2026-11-27 |
-| 1858 | Benjamin Moy | — | CFT | 2 | 2026-08-21 |
-| 1859 | Benjamin Withers | — | AdS/CFT, CFT | 2 | 2026-07-30 |
-| 1860 | Bercel Boldis | — | AdS/CFT, CFT | 2 | 2026-07-17 |
-| 1861 | Bernardo S. Vieira | — | String Theory | 2 | 2026-08-26 |
-| 1862 | Bhaskar Mondal | — | Entanglement & Geometry | 2 | 2026-12-12 |
-| 1863 | Bianka Meçaj | — | CFT | 2 | 2026-08-22 |
-| 1864 | Bikun Li | — | Entanglement & Geometry | 2 | 2026-09-03 |
-| 1865 | Bin Gui | — | CFT | 2 | 2026-07-02 |
-| 1866 | Binsong Xiong | — | Asymptotic Symmetries | 2 | 2026-10-29 |
-| 1867 | Bintoro Anang Subagyo | — | Entanglement & Geometry | 2 | 2026-05-28 |
-| 1868 | Bobby Acharya | — | String Theory | 2 | 2026-08-13 |
-| 1869 | Borja Diez | — | AdS/CFT, CFT | 2 | 2026-11-06 |
-| 1870 | Bowei Liu | — | Entanglement & Geometry | 2 | 2026-11-12 |
-| 1871 | Bowen Ouyang | — | Quantum Gravity | 2 | 2026-07-04 |
-| 1872 | Boyu Yang | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-08-08 |
-| 1873 | Brahim Asfour | — | Entanglement & Geometry, Geometric Gravity, Quantum Gravity | 2 | 2026-08-06 |
-| 1874 | Brayden Hull | — | String Theory | 2 | 2026-07-25 |
-| 1875 | Brett Altschul | — | Quantum Gravity, String Theory | 2 | 2026-08-27 |
-| 1876 | Brian D'Urso | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1877 | Brian Swingle | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-10-16 |
-| 1878 | Brijesh Thakkar | — | AdS/CFT, Asymptotic Symmetries | 2 | 2026-06-06 |
-| 1879 | Bu-Fan Shan | — | AdS/CFT | 2 | 2026-12-19 |
-| 1880 | Buddhadeb Ghosh | — | String Theory | 2 | 2026-10-30 |
-| 1881 | Bum-Hoon Lee | — | AdS/CFT | 2 | 2026-11-04 |
-| 1882 | Burkhard Kleihaus | — | Entanglement & Geometry | 2 | 2026-10-31 |
-| 1883 | Byoungjoon Ahn | — | AdS/CFT | 2 | 2026-07-08 |
-| 1884 | C. -J. David Lin | — | Entanglement & Geometry | 2 | 2026-11-26 |
-| 1885 | C. F. S. Pereira | — | Geometric Gravity | 2 | 2026-07-02 |
-| 1886 | C. Papageorgakis | — | AdS/CFT, CFT | 2 | 2026-07-02 |
-| 1887 | C. R. Ordóñez | — | Geometric Gravity | 2 | 2026-07-18 |
-| 1888 | Cagatay Okyay | — | AdS/CFT, CFT, String Theory | 2 | 2026-11-14 |
-| 1889 | Caius Gordon-Bruno | — | String Theory | 2 | 2026-11-11 |
-| 1890 | Camilla Lavino | — | AdS/CFT, Geometric Gravity, String Theory | 2 | 2026-07-30 |
-| 1891 | Cara Nel | — | Quantum Gravity | 2 | 2026-08-07 |
-| 1892 | Carlo A. Trugenberger | — | Entanglement & Geometry, String Theory | 2 | 2026-12-19 |
-| 1893 | Carlo Cepollaro | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1894 | Carlo Heissenberg | — | Asymptotic Symmetries | 2 | 2026-12-04 |
-| 1895 | Carlo Maccaferri | — | String Theory | 2 | 2026-07-04 |
-| 1896 | Carlos Bercini | — | CFT | 2 | 2026-12-12 |
-| 1897 | Carlos Pérez-Pardavila | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-10-24 |
-| 1898 | Carlos Sabín | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1899 | Carlos Vera | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-05-28 |
-| 1900 | Catalina Curceanu | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1901 | Catherine Notman | — | CFT, String Theory | 2 | 2026-10-08 |
-| 1902 | Cemal Berfu Senisik | — | AdS/CFT, CFT, String Theory | 2 | 2026-11-14 |
-| 1903 | Chandrasekhar Bhamidipati | — | AdS/CFT, CFT | 2 | 2026-06-06 |
-| 1904 | Chang Liu | — | Quantum Gravity | 2 | 2026-12-19 |
-| 1905 | Chang-Han Chen | — | AdS/CFT, Celestial Holography, Entanglement & Geometry | 2 | 2026-09-04 |
-| 1906 | Chanyoung Joung | — | AdS/CFT, String Theory | 2 | 2026-09-05 |
-| 1907 | Chatchai Promsiri | — | AdS/CFT, CFT | 2 | 2026-06-24 |
-| 1908 | Chen Bai | — | CFT | 2 | 2026-12-04 |
-| 1909 | Chenan Wei | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1910 | Chenyuan Li | — | CFT, Entanglement & Geometry | 2 | 2026-08-07 |
-| 1911 | Chi-Ming Chang | — | AdS/CFT, String Theory | 2 | 2026-09-10 |
-| 1912 | Chia-Hsien Shen | — | CFT | 2 | 2026-12-12 |
-| 1913 | Chiara Altavista | — | String Theory | 2 | 2026-07-04 |
-| 1914 | Chiara Marletto | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1915 | Chih-Hung Wu | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 2 | 2026-09-25 |
-| 1916 | Chintan Patel | — | AdS/CFT, CFT, String Theory | 2 | 2026-11-07 |
-| 1917 | Chitrak Sarkar | — | String Theory | 2 | 2026-10-30 |
-| 1918 | Chong-Sun Chu | — | AdS/CFT, Quantum Gravity | 2 | 2026-09-17 |
-| 1919 | Chris Fields | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-11-11 |
-| 1920 | Chris Hull | — | CFT, String Theory | 2 | 2026-10-31 |
-| 1921 | Chris Stevens | — | Celestial Holography, String Theory | 2 | 2026-08-05 |
-| 1922 | Chris Waddell | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-11-19 |
-| 1923 | Christian Ferko | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-08-28 |
-| 1924 | Christoph Chiaffrino | — | CFT, String Theory | 2 | 2026-08-14 |
-| 1925 | Christoph Minz | — | Entanglement & Geometry | 2 | 2026-05-28 |
-| 1926 | Christopher M. Hirata | — | Quantum Gravity | 2 | 2026-08-07 |
-| 1927 | Christopher Monroe | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
-| 1928 | Chrysoula Markou | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-01 |
-| 1929 | Chuanxin Cui | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-11-12 |
-| 1930 | Chunshan Lin | — | AdS/CFT, Quantum Gravity | 2 | 2026-12-19 |
-| 1931 | Chuying Wang | — | String Theory | 2 | 2026-07-04 |
-| 1932 | Cisco Gooding | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1933 | Claudio Furtado | — | Entanglement & Geometry | 2 | 2026-11-14 |
-| 1934 | Colin Guillarmou | — | CFT | 2 | 2026-10-05 |
-| 1935 | Conghua Liu | — | Geometric Gravity | 2 | 2026-12-03 |
-| 1936 | Cosimo Bambi | — | Quantum Gravity | 2 | 2026-12-09 |
-| 1937 | Cristhiam Lopez-Arcos | — | AdS/CFT | 2 | 2026-06-25 |
-| 1938 | Cristian Joana | — | Geometric Gravity | 2 | 2026-11-06 |
-| 1939 | Cristoforo Iossa | — | AdS/CFT, CFT | 2 | 2026-07-30 |
-| 1940 | Crystal Noel | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
-| 1941 | Curtis T. Asplund | — | Quantum Gravity | 2 | 2026-09-26 |
-| 1942 | Cynthia Yan | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-09-17 |
-| 1943 | Cyuan-Han Chang | — | AdS/CFT, CFT, Celestial Holography | 2 | 2026-08-21 |
-| 1944 | Céline Zwikel | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-09-12 |
-| 1945 | César A. Agón | — | AdS/CFT | 2 | 2026-10-03 |
-| 1946 | César García-Pérez | — | CFT, Celestial Holography | 2 | 2026-07-11 |
-| 1947 | D. Arteaga | — | AdS/CFT | 2 | 2026-07-18 |
-| 1948 | Dachen Zhang | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity | 2 | 2026-12-12 |
-| 1949 | Daisuke Yamamoto | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1950 | Daiwei Zhu | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
-| 1951 | Damian R. Musk | — | CFT | 2 | 2026-09-03 |
-| 1952 | Damian van de Heisteeg | — | String Theory | 2 | 2026-12-11 |
-| 1953 | Damiano Tietto | — | AdS/CFT | 2 | 2026-06-27 |
-| 1954 | Daniel Arean | — | AdS/CFT, CFT | 2 | 2026-07-18 |
-| 1955 | Daniel Braun | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1956 | Daniel Chemisana | — | Quantum Gravity | 2 | 2026-07-04 |
-| 1957 | Daniel Fondevila | — | Entanglement & Geometry | 2 | 2026-11-19 |
-| 1958 | Daniel K. L. Oi | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1959 | Daniel McLoughlin | — | Quantum Gravity | 2 | 2026-10-30 |
-| 1960 | Daniel Vainshtein | — | AdS/CFT, CFT, Geometric Gravity, String Theory | 2 | 2026-06-27 |
-| 1961 | Daniel Waldram | — | Quantum Gravity, String Theory | 2 | 2026-05-28 |
-| 1962 | Daniele Pranzetti | — | AdS/CFT, CFT | 2 | 2026-10-30 |
-| 1963 | Dario L. Lorenzoni | — | Quantum Gravity, String Theory | 2 | 2026-08-01 |
-| 1964 | Dario Martelli | — | AdS/CFT, String Theory | 2 | 2026-08-14 |
-| 1965 | Dario Rosa | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-04 |
-| 1966 | David Garcia-Fariña | — | AdS/CFT, CFT | 2 | 2026-07-18 |
-| 1967 | David Groswasser | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1968 | David J. Bacon | — | Quantum Gravity | 2 | 2026-07-24 |
-| 1969 | David Kutasov | — | AdS/CFT, CFT | 2 | 2026-09-12 |
-| 1970 | David Lindemann | — | Quantum Gravity, String Theory | 2 | 2026-12-19 |
-| 1971 | David Rivera-Betancour | — | AdS/CFT, Geometric Gravity, String Theory | 2 | 2026-11-19 |
-| 1972 | Davide Bonomi | — | AdS/CFT, CFT | 2 | 2026-10-10 |
-| 1973 | Davide Cassani | — | AdS/CFT, CFT, String Theory | 2 | 2026-08-28 |
-| 1974 | Davide Gaiotto | — | AdS/CFT, String Theory | 2 | 2026-12-03 |
-| 1975 | Dazhuo Cheng | — | CFT, Entanglement & Geometry | 2 | 2026-11-11 |
-| 1976 | Debabrata Sahu | — | AdS/CFT, CFT | 2 | 2026-06-06 |
-| 1977 | Debapriyo Chowdhury | — | CFT, String Theory | 2 | 2026-10-22 |
-| 1978 | Debarshi Das | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1979 | Debopriyo Biswas | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
-| 1980 | Debtroy Das | — | Quantum Gravity | 2 | 2026-12-09 |
-| 1981 | Demosthenes Kivotides | — | Geometric Gravity | 2 | 2026-12-12 |
-| 1982 | Denis Bernard | — | CFT | 2 | 2026-12-11 |
-| 1983 | Deniz N. Bozkurt | — | CFT | 2 | 2026-07-30 |
-| 1984 | Dennis Rätzel | — | Quantum Gravity | 2 | 2026-10-08 |
-| 1985 | Dennis Zavaleta | — | AdS/CFT, String Theory | 2 | 2026-11-25 |
-| 1986 | Dennis le Plat | — | AdS/CFT, CFT | 2 | 2026-07-17 |
-| 1987 | Diana Muñoz-Valencia | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
-| 1988 | Diandian Wang | — | AdS/CFT, Quantum Gravity | 2 | 2026-06-24 |
-| 1989 | Dibakar Roychowdhury | — | AdS/CFT, CFT, String Theory | 2 | 2026-08-06 |
-| 1990 | Diego Blas | — | Asymptotic Symmetries | 2 | 2026-08-28 |
-| 1991 | Diego H. Correa | — | AdS/CFT, String Theory | 2 | 2026-10-16 |
-| 1992 | Diego Liska | — | AdS/CFT, CFT | 2 | 2026-10-24 |
-| 1993 | Diego M. Hofman | — | AdS/CFT, Quantum Gravity | 2 | 2026-07-18 |
-| 1994 | Diego Perugini | — | String Theory | 2 | 2026-09-24 |
-| 1995 | Diego Rodriguez-Gomez | — | String Theory | 2 | 2026-10-08 |
-| 1996 | Diego Sáez-Chillón Gómez | — | Entanglement & Geometry | 2 | 2026-05-18 |
-| 1997 | Diego de Maria Almazan | — | AdS/CFT, CFT, String Theory | 2 | 2026-07-02 |
-| 1998 | Dima Fontaine | — | Asymptotic Symmetries | 2 | 2026-10-02 |
-| 1999 | Dimitrios Katsinis | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-08-07 |
-| 2000 | Dimitrios Zoakos | — | AdS/CFT, String Theory | 2 | 2026-05-17 |
-| 2001 | Dipankar Home | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2002 | Diptarka Das | — | AdS/CFT, CFT | 2 | 2026-08-01 |
-| 2003 | Dipyendu Dhar | — | CFT | 2 | 2026-12-12 |
-| 2004 | Djedai Ayang Kamo | — | Geometric Gravity, Quantum Gravity | 2 | 2026-08-19 |
-| 2005 | Djordje Minic | — | Quantum Gravity, String Theory | 2 | 2026-10-16 |
-| 2006 | Dmitri Vassilevich | — | CFT, Celestial Holography | 2 | 2026-12-17 |
-| 2007 | Dmitry Noshchenko | — | String Theory | 2 | 2026-11-07 |
-| 2008 | Dmitry Ponomarev | — | AdS/CFT | 2 | 2026-12-12 |
-| 2009 | Dominic O. Chang | — | AdS/CFT, String Theory | 2 | 2026-06-25 |
-| 2010 | Donald Marolf | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-11-20 |
-| 2011 | Dong-Yu Fang | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-18 |
-| 2012 | Donghao Sun | — | AdS/CFT | 2 | 2026-12-04 |
-| 2013 | Dongming He | — | AdS/CFT | 2 | 2026-09-11 |
-| 2014 | Dongze Sun | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
-| 2015 | E. Ferreira | — | Quantum Gravity | 2 | 2026-09-17 |
-| 2016 | E. H. Saidi | — | AdS/CFT | 2 | 2026-12-06 |
-| 2017 | E. Kiritsis | — | AdS/CFT | 2 | 2026-12-18 |
-| 2018 | E. Sharpe | — | AdS/CFT, CFT, Quantum Gravity, String Theory | 2 | 2026-12-17 |
-| 2019 | Edilberto O. Silva | — | Quantum Gravity | 2 | 2026-09-03 |
-| 2020 | Edoardo Anastasi | — | String Theory | 2 | 2026-07-04 |
-| 2021 | Eduardo C. Andrés | — | CFT | 2 | 2026-11-21 |
-| 2022 | Eduardo Fradkin | — | CFT | 2 | 2026-08-21 |
-| 2023 | Eduardo Silva | — | CFT | 2 | 2026-12-12 |
-| 2024 | Edward Wilson-Ewing | — | Quantum Gravity | 2 | 2026-09-12 |
-| 2025 | Efraín Rojas Marcial | — | Quantum Gravity | 2 | 2026-11-20 |
-| 2026 | Eggon Viana | — | AdS/CFT | 2 | 2026-12-05 |
-| 2027 | Egor Im | — | AdS/CFT, CFT, String Theory | 2 | 2026-10-08 |
-| 2028 | Ekapong Hirunsirisawat | — | AdS/CFT, CFT | 2 | 2026-06-24 |
-| 2029 | Ekim Taylan Hanımeli | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2030 | Elena Gramellini | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-10-18 |
-| 2031 | Eliezer Rabinovici | — | String Theory | 2 | 2026-08-14 |
-| 2032 | Elif Büşra Güraksın | — | AdS/CFT, CFT | 2 | 2026-07-30 |
-| 2033 | Elisa I. Marieni | — | CFT | 2 | 2026-11-21 |
-| 2034 | Elisa Sabadini | — | Entanglement & Geometry | 2 | 2026-11-14 |
-| 2035 | Elisa Tabor | — | AdS/CFT, Celestial Holography, Entanglement & Geometry | 2 | 2026-09-04 |
-| 2036 | Ema Dimastrogiovanni | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2037 | Emanuele Di Salvo | — | Entanglement & Geometry | 2 | 2026-12-04 |
-| 2038 | Emily Koivu | — | Quantum Gravity | 2 | 2026-08-07 |
-| 2039 | Emily Nardoni | — | String Theory | 2 | 2026-11-11 |
-| 2040 | Enes Yılmaz | — | AdS/CFT, String Theory | 2 | 2026-12-09 |
-| 2041 | Enrico Cinti | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-08-29 |
-| 2042 | Enrico Marchetto | — | CFT | 2 | 2026-07-30 |
-| 2043 | Enzo Boschilia Vita | — | String Theory | 2 | 2026-11-14 |
-| 2044 | Eoin Dowd | — | AdS/CFT, String Theory | 2 | 2026-12-05 |
-| 2045 | Eric D'Hoker | — | AdS/CFT, String Theory | 2 | 2026-10-01 |
-| 2046 | Eric Sharpe | — | AdS/CFT | 2 | 2026-06-06 |
-| 2047 | Eric Woolgar | — | Geometric Gravity | 2 | 2026-12-12 |
-| 2048 | Erick Pastén | — | Entanglement & Geometry | 2 | 2026-07-24 |
-| 2049 | Erik Aurell | — | Quantum Gravity | 2 | 2026-12-19 |
-| 2050 | Erik Verlinde | — | Quantum Gravity | 2 | 2026-12-10 |
-| 2051 | Erol Aksoy | — | AdS/CFT, CFT, String Theory | 2 | 2026-11-14 |
-| 2052 | Ettore Bernardi | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2053 | Eugene Y. S. Chua | — | Quantum Gravity | 2 | 2026-05-27 |
-| 2054 | Eunwoo Lee | — | AdS/CFT, CFT, String Theory | 2 | 2026-11-07 |
-| 2055 | Eva Kilian-Rademacher | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2056 | Evgeny Epifanovsky | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
-| 2057 | Eyoab Bahiru | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-11-20 |
-| 2058 | F. Caro-Pérez | — | String Theory | 2 | 2026-07-11 |
-| 2059 | F. Nitti | — | AdS/CFT | 2 | 2026-12-18 |
-| 2060 | Fabian A. Portilla | — | String Theory | 2 | 2026-07-31 |
-| 2061 | Fabian Wagner | — | Quantum Gravity | 2 | 2026-11-07 |
-| 2062 | Fabiano F. Santos | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-08-13 |
-| 2063 | Fabián Caro-Pérez | — | String Theory | 2 | 2026-05-18 |
-| 2064 | Fabrizio Piacentini | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2065 | Facundo Arreyes | — | Entanglement & Geometry | 2 | 2026-07-31 |
-| 2066 | Fahimeh Bayeh | — | Quantum Gravity | 2 | 2026-09-04 |
-| 2067 | Faisal Karimi | — | CFT | 2 | 2026-10-10 |
-| 2068 | Faizan Bhat | — | AdS/CFT, CFT | 2 | 2026-08-20 |
-| 2069 | Falk Hassler | — | String Theory | 2 | 2026-07-09 |
-| 2070 | Faramarz Rahmani | — | AdS/CFT | 2 | 2026-11-26 |
-| 2071 | Fatima Abbasi | — | Quantum Gravity | 2 | 2026-11-12 |
-| 2072 | Federico Capeccia | — | AdS/CFT, CFT | 2 | 2026-06-25 |
-| 2073 | Federico Manzoni | — | Asymptotic Symmetries | 2 | 2026-12-05 |
-| 2074 | Felipe Dilho Alves | — | Quantum Gravity | 2 | 2026-08-06 |
-| 2075 | Felipe F. Fanchini | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-04 |
-| 2076 | Felix M. Haehl | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-11-27 |
-| 2077 | Fernando Quevedo | — | String Theory | 2 | 2026-10-03 |
-| 2078 | Filipp Chernikov | — | String Theory | 2 | 2026-07-04 |
-| 2079 | Florent Baume | — | AdS/CFT, CFT | 2 | 2026-07-16 |
-| 2080 | Florian Millo | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2081 | Francesco Benini | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-12-05 |
-| 2082 | Francesco Bertucci | — | CFT | 2 | 2026-08-08 |
-| 2083 | Francesco Di Filippo | — | Quantum Gravity | 2 | 2026-09-11 |
-| 2084 | Francesco Fazzini | — | Celestial Holography, Quantum Gravity | 2 | 2026-11-26 |
-| 2085 | Francesco Mangialardi | — | AdS/CFT, CFT | 2 | 2026-06-18 |
-| 2086 | Francesco Russo | — | AdS/CFT, CFT | 2 | 2026-06-18 |
-| 2087 | Francisco G. Pedro | — | Quantum Gravity, String Theory | 2 | 2026-08-01 |
-| 2088 | Francisco Gil Pedro | — | String Theory | 2 | 2026-07-31 |
-| 2089 | Frank Saueressig | — | Quantum Gravity | 2 | 2026-12-12 |
-| 2090 | Friederike Ihssen | — | Quantum Gravity | 2 | 2026-09-10 |
-| 2091 | G. E. Volovik | — | String Theory | 2 | 2026-12-05 |
-| 2092 | G. Mustafa | — | Quantum Gravity | 2 | 2026-07-18 |
-| 2093 | G. Valdivia-Mera | — | Geometric Gravity | 2 | 2026-07-18 |
-| 2094 | G. Y. Tuleganova | — | Quantum Gravity | 2 | 2026-07-01 |
-| 2095 | G. Yu. Prokhorov | — | CFT, Entanglement & Geometry | 2 | 2026-05-24 |
-| 2096 | Gabriel Cuomo | — | AdS/CFT, CFT | 2 | 2026-11-12 |
-| 2097 | Gabriel Vasquez | — | Quantum Gravity | 2 | 2026-08-07 |
-| 2098 | Gabriele Barbagallo | — | String Theory | 2 | 2026-10-10 |
-| 2099 | Gaetano Lambiase | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2100 | Gaetano Maria Sifo | — | AdS/CFT, String Theory | 2 | 2026-09-17 |
-| 2101 | Galin Gyulchev | — | Quantum Gravity | 2 | 2026-12-19 |
-| 2102 | Gaston Giribet | — | AdS/CFT, CFT, String Theory | 2 | 2026-07-16 |
-| 2103 | Gauri Batra | — | AdS/CFT | 2 | 2026-06-19 |
-| 2104 | Gautam Satishchandran | — | AdS/CFT, Celestial Holography, Entanglement & Geometry | 2 | 2026-09-04 |
-| 2105 | Gavin Hull | — | Entanglement & Geometry | 2 | 2026-10-21 |
-| 2106 | Gavin W. Morley | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2107 | Geoff Penington | — | AdS/CFT, Celestial Holography, Entanglement & Geometry | 2 | 2026-09-04 |
-| 2108 | George Georgiou | — | AdS/CFT, String Theory | 2 | 2026-05-17 |
-| 2109 | George K. Leontaris | — | String Theory | 2 | 2026-08-13 |
-| 2110 | George Koutsoumbas | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-04 |
-| 2111 | Georgios Pastras | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-08-07 |
-| 2112 | Georgios Tringas | — | AdS/CFT | 2 | 2026-12-19 |
-| 2113 | Gerardo Aldazabal | — | CFT | 2 | 2026-11-21 |
-| 2114 | Gerben Oling | — | Celestial Holography | 2 | 2026-07-11 |
-| 2115 | Gero von Gersdorff | — | Quantum Gravity | 2 | 2026-07-02 |
-| 2116 | Gerui Chen | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-11-07 |
-| 2117 | Geum Lee | — | AdS/CFT, String Theory | 2 | 2026-09-05 |
-| 2118 | Giacomo Maggiorotti | — | String Theory | 2 | 2026-10-23 |
-| 2119 | Gianluca Calcagni | — | AdS/CFT, Quantum Gravity | 2 | 2026-10-31 |
-| 2120 | Gianluca Gregori | — | AdS/CFT | 2 | 2026-12-17 |
-| 2121 | Gideon Vos | — | CFT | 2 | 2026-11-18 |
-| 2122 | Giovanni Oglialoro | — | Quantum Gravity | 2 | 2026-07-10 |
-| 2123 | Giovanni Ravazzini | — | CFT | 2 | 2026-12-10 |
-| 2124 | Gislaine Varão | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2125 | Giulia Gubitosi | — | Geometric Gravity, Quantum Gravity | 2 | 2026-08-27 |
-| 2126 | Giulio Codogni | — | CFT, Geometric Gravity | 2 | 2026-05-28 |
-| 2127 | Giulio Gasbarri | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2128 | Giulio Neri | — | Quantum Gravity | 2 | 2026-09-18 |
-| 2129 | Giulio Sanzeni | — | Geometric Gravity | 2 | 2026-12-12 |
-| 2130 | Giuseppe Casale | — | AdS/CFT, CFT, String Theory | 2 | 2026-12-19 |
-| 2131 | Giuseppe Di Giulio | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-12-05 |
-| 2132 | Giuseppe Filiberto Vitale | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2133 | Giuseppe Policastro | — | AdS/CFT, CFT | 2 | 2026-10-02 |
-| 2134 | Giwan Kim | — | CFT | 2 | 2026-11-27 |
-| 2135 | Gizem Şengör | — | AdS/CFT, CFT | 2 | 2026-07-30 |
-| 2136 | Gongrui Cheng | — | String Theory | 2 | 2026-11-14 |
-| 2137 | Gonzalo J. Olmo | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-09-24 |
-| 2138 | Gopal Yadav | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-10-18 |
-| 2139 | Gopinath Guin | — | Geometric Gravity | 2 | 2026-09-03 |
-| 2140 | Gordon Rogelberg | — | AdS/CFT, CFT | 2 | 2026-11-11 |
-| 2141 | Goro Ishiki | — | AdS/CFT, String Theory | 2 | 2026-07-30 |
-| 2142 | Grant Salton | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
-| 2143 | Gregory W. Moore | — | String Theory | 2 | 2026-08-14 |
-| 2144 | Guido Bonori | — | CFT | 2 | 2026-12-10 |
-| 2145 | Guido Da Re | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
-| 2146 | Guilherme E. L. Pexe | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-04 |
-| 2147 | Guoyang Fu | — | Quantum Gravity | 2 | 2026-12-19 |
-| 2148 | Guri K. Buza | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2149 | Gurudev Dutt | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2150 | Gérard M. T. Watts | — | CFT | 2 | 2026-10-24 |
-| 2151 | Géza Tóth | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2152 | H. E. Camblong | — | Geometric Gravity | 2 | 2026-07-18 |
-| 2153 | H. M. Dong | — | Entanglement & Geometry | 2 | 2026-12-09 |
-| 2154 | H. Wang | — | Geometric Gravity | 2 | 2026-07-18 |
-| 2155 | Hai-Feng Ding | — | AdS/CFT, Geometric Gravity | 2 | 2026-09-25 |
-| 2156 | Hai-Shan Liu | — | CFT | 2 | 2026-07-04 |
-| 2157 | Haiyu Wang | — | Entanglement & Geometry | 2 | 2026-12-10 |
-| 2158 | Hajar Belmahi | — | AdS/CFT | 2 | 2026-11-14 |
-| 2159 | Hajime Furuta | — | CFT | 2 | 2026-11-07 |
-| 2160 | Hamed Pejhan | — | AdS/CFT | 2 | 2026-07-22 |
-| 2161 | Han Lin | — | AdS/CFT | 2 | 2026-12-16 |
-| 2162 | Hannes Malcha | — | AdS/CFT, CFT, String Theory | 2 | 2026-10-08 |
-| 2163 | Hanzhi Jiang | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-11-07 |
-| 2164 | Hao Dai | — | Entanglement & Geometry | 2 | 2026-12-03 |
-| 2165 | Hao Geng | — | AdS/CFT, Quantum Gravity | 2 | 2026-10-10 |
-| 2166 | Hao Wu | — | CFT | 2 | 2026-10-08 |
-| 2167 | Haoyu Zhang | — | CFT | 2 | 2026-12-17 |
-| 2168 | Harvey S. Reall | — | Quantum Gravity | 2 | 2026-11-27 |
-| 2169 | Haryanto M. Siahaan | — | String Theory | 2 | 2026-08-12 |
-| 2170 | Hassaan Saleem | — | AdS/CFT | 2 | 2026-12-19 |
-| 2171 | Hassan Firouzjahi | — | Geometric Gravity, Quantum Gravity | 2 | 2026-10-18 |
-| 2172 | Hayata Yamasaki | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-02 |
-| 2173 | Helen M Sheehy | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2174 | Heliudson Bernardo | — | String Theory | 2 | 2026-07-25 |
-| 2175 | Hendrik Ulbricht | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2176 | Hengrui Zhu | — | Celestial Holography, Entanglement & Geometry, Geometric Gravity | 2 | 2026-12-09 |
-| 2177 | Henri Scheppach | — | AdS/CFT, String Theory | 2 | 2026-08-22 |
-| 2178 | Henriette Elvang | — | CFT, String Theory | 2 | 2026-07-18 |
-| 2179 | Henrique N. Sá Earp | — | String Theory | 2 | 2026-08-26 |
-| 2180 | Herman Verlinde | — | AdS/CFT | 2 | 2026-06-27 |
-| 2181 | Hexuan Li | — | CFT, Entanglement & Geometry | 2 | 2026-11-11 |
-| 2182 | Hidde Stoffels | — | CFT | 2 | 2026-08-22 |
-| 2183 | Himanshu Buragohain | — | AdS/CFT | 2 | 2026-08-27 |
-| 2184 | Himanshu Chaudhary | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
-| 2185 | Himasri Pinapothu | — | AdS/CFT | 2 | 2026-06-27 |
-| 2186 | Hirohiko Shimada | — | CFT | 2 | 2026-11-20 |
-| 2187 | Hiromasa Tajima | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-06-06 |
-| 2188 | Hiroyasu Tajima | — | CFT | 2 | 2026-09-17 |
-| 2189 | Hishan Farfán-Bachiloglu | — | Entanglement & Geometry | 2 | 2026-10-29 |
-| 2190 | Hitoshi Murayama | — | Asymptotic Symmetries | 2 | 2026-08-28 |
-| 2191 | Hong Liu | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-08-06 |
-| 2192 | Hong-Li Zeng | — | Quantum Gravity | 2 | 2026-12-19 |
-| 2193 | Hoseob Shin | — | AdS/CFT, String Theory | 2 | 2026-10-31 |
-| 2194 | Houssam Ennoura | — | AdS/CFT, CFT | 2 | 2026-12-18 |
-| 2195 | Hrant Gharibyan | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
-| 2196 | Hu Zheng | — | AdS/CFT, Celestial Holography | 2 | 2026-06-06 |
-| 2197 | Hua Xing Zhu | — | CFT | 2 | 2026-09-18 |
-| 2198 | Huai-Dong Cao | — | AdS/CFT | 2 | 2026-12-19 |
-| 2199 | Huaxuan Zeng | — | AdS/CFT, Asymptotic Symmetries, CFT, Celestial Holography | 2 | 2026-07-10 |
-| 2200 | Hubert Saleur | — | CFT | 2 | 2026-12-10 |
-| 2201 | Hugo A. Morales | — | Quantum Gravity | 2 | 2026-05-23 |
-| 2202 | Hugo Lange | — | Quantum Gravity | 2 | 2026-11-27 |
-| 2203 | Hui Liu | — | AdS/CFT | 2 | 2026-10-08 |
-| 2204 | Hui Yang | — | AdS/CFT | 2 | 2026-07-08 |
-| 2205 | Huiyuan Wang | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-19 |
-| 2206 | Humberto A. Borges | — | AdS/CFT, String Theory | 2 | 2026-10-02 |
-| 2207 | Humberto Gomez | — | AdS/CFT | 2 | 2026-06-25 |
-| 2208 | Hynek Paul | — | AdS/CFT, CFT, Quantum Gravity, String Theory | 2 | 2026-07-30 |
-| 2209 | Hyojoong Kim | — | AdS/CFT, String Theory | 2 | 2026-10-31 |
-| 2210 | Hyun-Cheol Kim | — | AdS/CFT | 2 | 2026-10-21 |
-| 2211 | Ian Vega | — | Entanglement & Geometry | 2 | 2026-07-01 |
-| 2212 | Iarley P. Lobo | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2213 | Ida G. Zadeh | — | CFT | 2 | 2026-11-21 |
-| 2214 | Igal Arav | — | AdS/CFT, CFT | 2 | 2026-10-02 |
-| 2215 | Ignacio Quiroz Vargas | — | AdS/CFT | 2 | 2026-09-26 |
-| 2216 | Igor Mol | — | Celestial Holography | 2 | 2026-05-27 |
-| 2217 | Igor Pikovski | — | Quantum Gravity | 2 | 2026-11-07 |
-| 2218 | Indra K. P. Chettri | — | AdS/CFT | 2 | 2026-12-04 |
-| 2219 | Ingo Runkel | — | CFT | 2 | 2026-10-24 |
-| 2220 | Ipsita Mandal | — | CFT, Entanglement & Geometry | 2 | 2026-12-04 |
-| 2221 | Iva Lovrekovic | — | AdS/CFT, Asymptotic Symmetries, CFT | 2 | 2026-09-10 |
-| 2222 | Ivan Dneprov | — | AdS/CFT, CFT | 2 | 2026-07-01 |
-| 2223 | Ivan Pérez-Castro | — | Quantum Gravity | 2 | 2026-09-24 |
-| 2224 | Ivar Martin | — | CFT | 2 | 2026-09-10 |
-| 2225 | Iván Salvador-García | — | AdS/CFT, Quantum Gravity | 2 | 2026-10-31 |
-| 2226 | J. D. D. Martin | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2227 | J. L. Raymond | — | AdS/CFT | 2 | 2026-12-18 |
-| 2228 | J. R. Villanueva | — | AdS/CFT | 2 | 2026-10-22 |
-| 2229 | J. X. Lu | — | String Theory | 2 | 2026-08-12 |
-| 2230 | Jack Isen | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-07-24 |
-| 2231 | Jack Keable-Elliott | — | Quantum Gravity | 2 | 2026-07-24 |
-| 2232 | Jacob McNamara | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-04 |
-| 2233 | Jacopo De Nardis | — | Entanglement & Geometry | 2 | 2026-12-04 |
-| 2234 | Jacopo Mazza | — | Entanglement & Geometry | 2 | 2026-08-06 |
-| 2235 | Jacques Distler | — | AdS/CFT, CFT | 2 | 2026-09-17 |
-| 2236 | Jae-Hyuk Oh | — | AdS/CFT | 2 | 2026-10-21 |
-| 2237 | Jaehyeok Choi | — | AdS/CFT, CFT | 2 | 2026-09-19 |
-| 2238 | Jaewoo Joo | — | Quantum Gravity | 2 | 2026-07-24 |
-| 2239 | Jailson Alcaniz | — | AdS/CFT, String Theory | 2 | 2026-10-02 |
-| 2240 | Jake McNaughton | — | Quantum Gravity | 2 | 2026-11-12 |
-| 2241 | Jakob Hollweck | — | CFT | 2 | 2026-06-19 |
-| 2242 | Jakob Moritz | — | String Theory | 2 | 2026-12-06 |
-| 2243 | Jakub Vošmera | — | String Theory | 2 | 2026-07-04 |
-| 2244 | James Bonifacio | — | CFT | 2 | 2026-08-08 |
-| 2245 | James Buda | — | Asymptotic Symmetries | 2 | 2026-09-19 |
-| 2246 | James F. Glazebrook | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-11-11 |
-| 2247 | James Fullwood | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-08-08 |
-| 2248 | James Mangan | — | Asymptotic Symmetries | 2 | 2026-10-01 |
-| 2249 | James Read | — | String Theory | 2 | 2026-12-18 |
-| 2250 | Jan Albert | — | CFT | 2 | 2026-11-27 |
-| 2251 | Jan Boruch | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-11-27 |
-| 2252 | Jan M. Pawlowski | — | Quantum Gravity | 2 | 2026-09-10 |
-| 2253 | Jan Schütte-Engel | — | Asymptotic Symmetries | 2 | 2026-08-28 |
-| 2254 | Jan de Boer | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-12-11 |
-| 2255 | Janek Kozicki | — | Quantum Gravity | 2 | 2026-08-06 |
-| 2256 | Jani Kastikainen | — | AdS/CFT, String Theory | 2 | 2026-08-22 |
-| 2257 | Jann Zosso | — | Asymptotic Symmetries | 2 | 2026-08-28 |
-| 2258 | Jarosław K. Korbicz | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2259 | Jason D. Lotay | — | String Theory | 2 | 2026-08-13 |
-| 2260 | Jason Hallsten | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-11-20 |
-| 2261 | Jasper Roosmale Nepveu | — | CFT | 2 | 2026-12-12 |
-| 2262 | Jatin Narde | — | AdS/CFT, CFT | 2 | 2026-08-15 |
-| 2263 | Jaume Gomis | — | AdS/CFT, CFT, String Theory | 2 | 2026-07-10 |
-| 2264 | Javier Molina-Vilaplana | — | AdS/CFT | 2 | 2026-10-03 |
-| 2265 | Jean-Marie Stéphan | — | CFT | 2 | 2026-08-06 |
-| 2266 | Jean-Pierre Gazeau | — | AdS/CFT | 2 | 2026-07-22 |
-| 2267 | Jed Thompson-Fawcett | — | Celestial Holography, String Theory | 2 | 2026-08-05 |
-| 2268 | Jeffrey V. Backus | — | String Theory | 2 | 2026-09-26 |
-| 2269 | Jennifer Lin | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-07-02 |
-| 2270 | Jeong-Hyuck Park | — | AdS/CFT | 2 | 2026-10-21 |
-| 2271 | Jeroen Monnee | — | String Theory | 2 | 2026-10-03 |
-| 2272 | Jerome P. Mecca | — | Entanglement & Geometry | 2 | 2026-07-01 |
-| 2273 | Jerzy Paczos | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2274 | Jesper Lykke Jacobsen | — | CFT | 2 | 2026-12-10 |
-| 2275 | Jesse Held | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-11-20 |
-| 2276 | Ji-Yang Wang | — | String Theory | 2 | 2026-10-22 |
-| 2277 | Jian Wang | — | Quantum Gravity | 2 | 2026-12-12 |
-| 2278 | Jian-Peng Zhang | — | AdS/CFT, CFT | 2 | 2026-09-24 |
-| 2279 | Jiawei Heng | — | AdS/CFT, String Theory | 2 | 2026-12-19 |
-| 2280 | Jiaxin Qiao | — | CFT | 2 | 2026-09-24 |
-| 2281 | Jiayin Gu | — | Entanglement & Geometry | 2 | 2026-10-10 |
-| 2282 | Jie Gu | — | CFT, String Theory | 2 | 2026-11-14 |
-| 2283 | Jie Yang | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-11-26 |
-| 2284 | Jie-ping Zheng | — | Quantum Gravity | 2 | 2026-07-04 |
-| 2285 | Jin Wang | — | Geometric Gravity | 2 | 2026-12-03 |
-| 2286 | Jin-Yang Shen | — | CFT | 2 | 2026-07-04 |
-| 2287 | Jingxin Tu | — | Quantum Gravity | 2 | 2026-12-10 |
-| 2288 | Jinwei Chu | — | AdS/CFT, CFT | 2 | 2026-09-12 |
-| 2289 | Jitendra Kumar | — | Entanglement & Geometry | 2 | 2026-11-04 |
-| 2290 | Jiyuan Fang | — | Entanglement & Geometry | 2 | 2026-09-02 |
-| 2291 | Joao A. A. S. Reis | — | Quantum Gravity | 2 | 2026-09-03 |
-| 2292 | Joao Caetano | — | AdS/CFT, String Theory | 2 | 2026-10-23 |
-| 2293 | Joaquin Masias | — | String Theory | 2 | 2026-09-03 |
-| 2294 | Joerg Jaeckel | — | String Theory | 2 | 2026-11-27 |
-| 2295 | Joeri Van der Veken | — | AdS/CFT | 2 | 2026-12-19 |
-| 2296 | Johan Henriksson | — | CFT, String Theory | 2 | 2026-08-29 |
-| 2297 | John F. Dawson | — | Asymptotic Symmetries, CFT | 2 | 2026-10-23 |
-| 2298 | John Preskill | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
-| 2299 | Jonah Baerman | — | CFT | 2 | 2026-12-10 |
-| 2300 | Jonas T. Hartwig | — | CFT | 2 | 2026-11-20 |
-| 2301 | Jonathan Karl | — | AdS/CFT, String Theory | 2 | 2026-08-22 |
-| 2302 | Jonathan M. H. Gosling | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2303 | Jonathan Sorce | — | AdS/CFT, CFT | 2 | 2026-06-25 |
-| 2304 | Jonathan Steiner | — | String Theory | 2 | 2026-11-27 |
-| 2305 | Jonibek Khasanov | — | Quantum Gravity | 2 | 2026-10-15 |
-| 2306 | Jose Miguel Ladino | — | Geometric Gravity | 2 | 2026-10-03 |
-| 2307 | Joseph Thomas | — | Asymptotic Symmetries | 2 | 2026-10-01 |
-| 2308 | Joshua Foo | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2309 | Joshua Yi | — | Entanglement & Geometry | 2 | 2026-11-12 |
-| 2310 | José Calderón-Infante | — | AdS/CFT, CFT, String Theory | 2 | 2026-07-16 |
-| 2311 | José Luis Jaramillo | — | Geometric Gravity | 2 | 2026-07-30 |
-| 2312 | José Matos | — | CFT, String Theory | 2 | 2026-07-03 |
-| 2313 | José Padua-Argüelles | — | Geometric Gravity, Quantum Gravity | 2 | 2026-08-21 |
-| 2314 | João Barata | — | CFT | 2 | 2026-09-18 |
-| 2315 | João Gomide | — | AdS/CFT, String Theory | 2 | 2026-11-26 |
-| 2316 | João Paulo Cavalcante | — | String Theory | 2 | 2026-11-14 |
-| 2317 | João Vilas Boas | — | CFT | 2 | 2026-12-12 |
-| 2318 | Juan A. Valiente Kroon | — | AdS/CFT, Celestial Holography | 2 | 2026-10-24 |
-| 2319 | Juan Carlos Del Águila | — | Quantum Gravity | 2 | 2026-05-23 |
-| 2320 | Juan Maldacena | — | AdS/CFT, Asymptotic Symmetries, String Theory | 2 | 2026-08-28 |
-| 2321 | Juan Sebastián Ardenghi | — | Entanglement & Geometry | 2 | 2026-07-31 |
-| 2322 | Julio A. Méndez-Zavaleta | — | Quantum Gravity | 2 | 2026-11-20 |
-| 2323 | Julio Oliva | — | AdS/CFT | 2 | 2026-11-27 |
-| 2324 | Jun Liu | — | AdS/CFT | 2 | 2026-11-12 |
-| 2325 | Jun Maeda | — | CFT | 2 | 2026-10-31 |
-| 2326 | Jun Tao | — | CFT, Entanglement & Geometry | 2 | 2026-10-16 |
-| 2327 | Jun-Bao Wu | — | AdS/CFT | 2 | 2026-12-19 |
-| 2328 | Jun-ichi Sakamoto | — | Entanglement & Geometry | 2 | 2026-12-11 |
-| 2329 | Junding Chen | — | AdS/CFT, CFT, Quantum Gravity, String Theory | 2 | 2026-07-30 |
-| 2330 | Junwu Huang | — | String Theory | 2 | 2026-09-12 |
-| 2331 | Juri Dimaschko | — | Entanglement & Geometry | 2 | 2026-07-31 |
-| 2332 | Justin Berman | — | CFT, String Theory | 2 | 2026-07-18 |
-| 2333 | Justin Kaidi | — | String Theory | 2 | 2026-12-04 |
-| 2334 | János Östör | — | Celestial Holography, Entanglement & Geometry, Geometric Gravity | 2 | 2026-12-09 |
-| 2335 | Jörg Frauendiener | — | Celestial Holography, String Theory | 2 | 2026-08-05 |
-| 2336 | Jörg Hennig | — | Celestial Holography, String Theory | 2 | 2026-08-05 |
-| 2337 | Jörg Teschner | — | CFT | 2 | 2026-12-10 |
-| 2338 | Júlio C. Fabris | — | Entanglement & Geometry | 2 | 2026-08-20 |
-| 2339 | K. B. Alkalaev | — | CFT | 2 | 2026-05-28 |
-| 2340 | K. Karimizadeh | — | Entanglement & Geometry | 2 | 2026-07-11 |
-| 2341 | Kai Lin | — | Entanglement & Geometry | 2 | 2026-07-01 |
-| 2342 | Kai-Peng Lu | — | AdS/CFT | 2 | 2026-10-29 |
-| 2343 | Kaichi Mizohata | — | CFT | 2 | 2026-11-11 |
-| 2344 | Kamiko Kouemeni Jean Rodrigue | — | Geometric Gravity, Quantum Gravity | 2 | 2026-08-19 |
-| 2345 | Kangning Liu | — | AdS/CFT, String Theory | 2 | 2026-09-10 |
-| 2346 | Kanhu Kishore Nanda | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-10-18 |
-| 2347 | Karim Benakli | — | String Theory | 2 | 2026-11-21 |
-| 2348 | Karl Jansen | — | Entanglement & Geometry, String Theory | 2 | 2026-12-19 |
-| 2349 | Kashif Ammar Yasir | — | Quantum Gravity | 2 | 2026-11-04 |
-| 2350 | Kathryn M. Zurek | — | Asymptotic Symmetries | 2 | 2026-06-13 |
-| 2351 | Kaustubh Singhi | — | AdS/CFT, CFT | 2 | 2026-11-06 |
-| 2352 | Kazuhiro Sakai | — | String Theory | 2 | 2026-09-12 |
-| 2353 | Kazumi Okuyama | — | AdS/CFT, String Theory | 2 | 2026-11-14 |
-| 2354 | Kazuya Yonekura | — | String Theory | 2 | 2026-11-11 |
-| 2355 | Keefe Mitman | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
-| 2356 | Kei Kaneda | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-11-04 |
-| 2357 | Keigo Horikoshi | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-06-06 |
-| 2358 | Kelly Wurtz | — | AdS/CFT | 2 | 2026-09-17 |
-| 2359 | Kemal Döner | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2360 | Kenan Oggad | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-11-11 |
-| 2361 | Kengo Kikuchi | — | Entanglement & Geometry | 2 | 2026-08-07 |
-| 2362 | Kensuke Gallock-Yoshimura | — | Geometric Gravity | 2 | 2026-05-28 |
-| 2363 | Keshav Dasgupta | — | String Theory | 2 | 2026-07-25 |
-| 2364 | Kevin Falls | — | Quantum Gravity | 2 | 2026-07-10 |
-| 2365 | Kevin Zhou | — | String Theory | 2 | 2026-09-12 |
-| 2366 | Kinjal Banerjee | — | AdS/CFT, Celestial Holography | 2 | 2026-10-31 |
-| 2367 | Kiril Hristov | — | AdS/CFT, String Theory | 2 | 2026-11-27 |
-| 2368 | Kirill A. Bronnikov | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-16 |
-| 2369 | Kiyoharu Kawana | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-15 |
-| 2370 | Klaus Kaja | — | String Theory | 2 | 2026-07-04 |
-| 2371 | Ko Sanders | — | Entanglement & Geometry | 2 | 2026-05-28 |
-| 2372 | Kohtaro Kato | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-02 |
-| 2373 | Konstantinos Boutivas | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-08-07 |
-| 2374 | Konstantinos Chalas | — | Entanglement & Geometry | 2 | 2026-12-10 |
-| 2375 | Koray Düztaş | — | Geometric Gravity | 2 | 2026-09-10 |
-| 2376 | Kotaro Tamaoka | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-09-18 |
-| 2377 | Kourosh Nozari | — | Quantum Gravity | 2 | 2026-06-13 |
-| 2378 | Krishna Jalan | — | CFT, Quantum Gravity | 2 | 2026-07-30 |
-| 2379 | Krishnanand Karthikeyan | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
-| 2380 | Krishnendu Sengupta | — | AdS/CFT, CFT | 2 | 2026-08-01 |
-| 2381 | Kristiansen Lara | — | AdS/CFT | 2 | 2026-07-10 |
-| 2382 | Krzysztof Pilch | — | AdS/CFT, String Theory | 2 | 2026-11-27 |
-| 2383 | Kumar Narain | — | CFT | 2 | 2026-11-21 |
-| 2384 | Kurt Hinterbichler | — | CFT | 2 | 2026-08-08 |
-| 2385 | Kwing Lam Leung | — | Entanglement & Geometry | 2 | 2026-11-14 |
-| 2386 | Kyle C. Nelli | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
-| 2387 | Kyriakos Papadodimas | — | CFT | 2 | 2026-09-03 |
-| 2388 | Kyung Kiu Kim | — | AdS/CFT, Celestial Holography, String Theory | 2 | 2026-12-19 |
-| 2389 | L. Marchetti | — | Quantum Gravity | 2 | 2026-09-17 |
-| 2390 | Lajos Diósi | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2391 | Lamis Al Sheikh | — | Geometric Gravity | 2 | 2026-07-30 |
-| 2392 | Laura Donnay | — | Asymptotic Symmetries | 2 | 2026-12-04 |
-| 2393 | Laurent Freidel | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2394 | Leandro A. Lessa | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-09-24 |
-| 2395 | Leandro Martinek | — | AdS/CFT | 2 | 2026-08-27 |
-| 2396 | Lei Su | — | CFT | 2 | 2026-09-10 |
-| 2397 | Lei Yin | — | AdS/CFT | 2 | 2026-12-04 |
-| 2398 | Leo C. Stein | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
-| 2399 | Leo Zhou | — | Entanglement & Geometry | 2 | 2026-10-07 |
-| 2400 | Leon Loveridge | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2401 | Leonard Susskind | — | AdS/CFT | 2 | 2026-07-09 |
-| 2402 | Leonardo Modesto | — | Entanglement & Geometry | 2 | 2026-07-16 |
-| 2403 | Leonardo Pipolo de Gioia | — | AdS/CFT | 2 | 2026-09-10 |
-| 2404 | Leonardo Rastelli | — | Quantum Gravity, String Theory | 2 | 2026-06-11 |
-| 2405 | Leonel Bixano | — | Asymptotic Symmetries, Entanglement & Geometry | 2 | 2026-10-23 |
-| 2406 | Li-Guo Qin | — | Entanglement & Geometry | 2 | 2026-12-03 |
-| 2407 | Li-Shuai Wang | — | Quantum Gravity | 2 | 2026-07-22 |
-| 2408 | Li-Yuan Chiang | — | CFT | 2 | 2026-11-07 |
-| 2409 | Liang Jiang | — | Entanglement & Geometry | 2 | 2026-09-03 |
-| 2410 | Ling-Yan Hung | — | CFT, Entanglement & Geometry | 2 | 2026-11-11 |
-| 2411 | Lionel Mason | — | AdS/CFT, CFT | 2 | 2026-09-26 |
-| 2412 | Liyun Hu | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-19 |
-| 2413 | Loki L. Lin | — | CFT, String Theory | 2 | 2026-07-18 |
-| 2414 | Long-Xiang Li | — | AdS/CFT | 2 | 2026-08-05 |
-| 2415 | Lorenzo Bianchi | — | AdS/CFT, CFT | 2 | 2026-10-10 |
-| 2416 | Lorenzo Braccini | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2417 | Lorenzo Di Giacomo | — | AdS/CFT, CFT | 2 | 2026-10-30 |
-| 2418 | Lorenzo Foscolo | — | AdS/CFT | 2 | 2026-12-19 |
-| 2419 | Lorenzo Piroli | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-10-18 |
-| 2420 | Luca Brunelli | — | String Theory | 2 | 2026-07-31 |
-| 2421 | Luca Giorgetti | — | CFT | 2 | 2026-09-03 |
-| 2422 | Luca Mrini | — | Celestial Holography | 2 | 2026-12-09 |
-| 2423 | Luca Scala | — | String Theory | 2 | 2026-07-09 |
-| 2424 | Lucas A. M. Rattighieri | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-04 |
-| 2425 | Lucas N. S. Martins | — | AdS/CFT, String Theory | 2 | 2026-11-25 |
-| 2426 | Lucas de Souza | — | CFT, Celestial Holography | 2 | 2026-12-17 |
-| 2427 | Lucía Cabrera | — | String Theory | 2 | 2026-08-13 |
-| 2428 | Ludvig Chen | — | CFT | 2 | 2026-12-12 |
-| 2429 | Luigi Cacciapuoti | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2430 | Luiz C. S. Leite | — | Quantum Gravity | 2 | 2026-08-08 |
-| 2431 | Luka Vinck | — | Quantum Gravity | 2 | 2026-10-18 |
-| 2432 | Lukas Nakamura | — | String Theory | 2 | 2026-11-07 |
-| 2433 | M. A. Aguirre Cortés | — | Quantum Gravity | 2 | 2026-11-20 |
-| 2434 | M. A. Rbah | — | AdS/CFT | 2 | 2026-12-06 |
-| 2435 | M. Arroyo | — | AdS/CFT | 2 | 2026-07-18 |
-| 2436 | M. Bañados | — | AdS/CFT | 2 | 2026-07-18 |
-| 2437 | M. Cristina Diamantini | — | Entanglement & Geometry, String Theory | 2 | 2026-12-19 |
-| 2438 | M. O. Scully | — | Geometric Gravity | 2 | 2026-07-18 |
-| 2439 | M. P Garcia del Moral | — | String Theory | 2 | 2026-07-11 |
-| 2440 | M. Reza Mohammadi Mozaffar | — | Entanglement & Geometry | 2 | 2026-12-16 |
-| 2441 | M. S. Kim | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2442 | M. Tsedrik | — | Quantum Gravity | 2 | 2026-09-17 |
-| 2443 | Maciej T. Jarema | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2444 | Maddalena Ferragatta | — | AdS/CFT, CFT | 2 | 2026-10-10 |
-| 2445 | Magdalena Zych | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2446 | Mai Qi | — | AdS/CFT | 2 | 2026-11-26 |
-| 2447 | Makana Silva | — | Quantum Gravity | 2 | 2026-08-07 |
-| 2448 | Makoto Tsubota | — | AdS/CFT | 2 | 2026-10-02 |
-| 2449 | Mandas Biswas | — | AdS/CFT | 2 | 2026-07-23 |
-| 2450 | Manizheh Botshekananfard | — | AdS/CFT, CFT | 2 | 2026-07-30 |
-| 2451 | Manu Kurian | — | AdS/CFT, CFT | 2 | 2026-09-17 |
-| 2452 | Manuel González-Espinoza | — | Geometric Gravity | 2 | 2026-07-15 |
-| 2453 | Manuel Loparco | — | AdS/CFT, CFT | 2 | 2026-07-03 |
-| 2454 | Manuel Schneider | — | Entanglement & Geometry | 2 | 2026-11-26 |
-| 2455 | Marc Schiffer | — | Quantum Gravity | 2 | 2026-12-18 |
-| 2456 | Marcelo H. Alvarenga | — | Entanglement & Geometry | 2 | 2026-08-20 |
-| 2457 | Marcelo R. Barbosa | — | String Theory | 2 | 2026-07-02 |
-| 2458 | Marco A. A. de Paula | — | Quantum Gravity | 2 | 2026-08-08 |
-| 2459 | Marco Bosquez | — | Entanglement & Geometry | 2 | 2026-07-24 |
-| 2460 | Marco Genovese | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2461 | Marco Melis | — | Geometric Gravity, String Theory | 2 | 2026-12-11 |
-| 2462 | Marco Merkli | — | Entanglement & Geometry | 2 | 2026-10-21 |
-| 2463 | Marco Muccino | — | Geometric Gravity, Quantum Gravity | 2 | 2026-07-31 |
-| 2464 | Marco Olivares | — | AdS/CFT | 2 | 2026-10-22 |
-| 2465 | Marco Panero | — | Entanglement & Geometry | 2 | 2026-05-28 |
-| 2466 | Marco Pasini | — | Quantum Gravity | 2 | 2026-07-01 |
-| 2467 | Marco Piva | — | Quantum Gravity | 2 | 2026-11-12 |
-| 2468 | Marco Zambon | — | AdS/CFT | 2 | 2026-12-19 |
-| 2469 | Marco de Cesare | — | Geometric Gravity, Quantum Gravity | 2 | 2026-08-27 |
-| 2470 | Marcos L. W. Basso | — | Entanglement & Geometry, Geometric Gravity | 2 | 2026-11-27 |
-| 2471 | Mari Carmen Bañuls | — | Entanglement & Geometry | 2 | 2026-11-26 |
-| 2472 | Maria Guadalupe Olmos Andrade | — | AdS/CFT | 2 | 2026-11-27 |
-| 2473 | Maria Muretova | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2474 | Mariano Chernicoff | — | AdS/CFT | 2 | 2026-11-27 |
-| 2475 | Mariem Magdy | — | AdS/CFT, Celestial Holography | 2 | 2026-10-24 |
-| 2476 | Marina Huerta | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-17 |
-| 2477 | Marion Cromb | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2478 | Marius Gerbershagen | — | CFT | 2 | 2026-06-19 |
-| 2479 | Marius Krumm | — | Quantum Gravity | 2 | 2026-10-23 |
-| 2480 | Mark A. Scheel | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
-| 2481 | Marko Stošić | — | String Theory | 2 | 2026-11-07 |
-| 2482 | Marko Toroš | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2483 | Marko Vojinovic | — | Quantum Gravity | 2 | 2026-12-05 |
-| 2484 | Marko Vojinović | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2485 | Markus A. G. Amano | — | AdS/CFT | 2 | 2026-11-18 |
-| 2486 | Markus Rademacher | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2487 | Marta Maria Marchese | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2488 | Martin Roetteler | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
-| 2489 | Martin Sasieta | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-10-16 |
-| 2490 | Martine Schut | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2491 | Martí Berenguer Mimó | — | AdS/CFT | 2 | 2026-10-30 |
-| 2492 | Maryam Bajalan | — | AdS/CFT | 2 | 2026-07-22 |
-| 2493 | Maryam Sharifian | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-09-10 |
-| 2494 | Maryam Shiravand | — | Quantum Gravity | 2 | 2026-07-25 |
-| 2495 | María Pilar García del Moral | — | String Theory | 2 | 2026-05-18 |
-| 2496 | Masahiro Nozaki | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-10 |
-| 2497 | Masaki Tezuka | — | AdS/CFT, Quantum Gravity | 2 | 2026-08-19 |
-| 2498 | Masayoshi Sato | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-08-26 |
-| 2499 | Masazumi Honda | — | AdS/CFT, CFT, Quantum Gravity | 2 | 2026-09-12 |
-| 2500 | Masoud Gharahi | — | Entanglement & Geometry | 2 | 2026-12-04 |
-| 2501 | Matheus Balisa | — | AdS/CFT, String Theory | 2 | 2026-07-04 |
-| 2502 | Matheus G. Barbosa | — | Geometric Gravity, Quantum Gravity | 2 | 2026-09-24 |
-| 2503 | Mathieu Boisvert | — | Quantum Gravity, String Theory | 2 | 2026-06-11 |
-| 2504 | Matilda Delgado | — | String Theory | 2 | 2026-06-19 |
-| 2505 | Matteo Della Rocca | — | Quantum Gravity | 2 | 2026-10-30 |
-| 2506 | Matteo Fadel | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2507 | Matteo G. A. Paris | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2508 | Matteo Guglielmetti | — | AdS/CFT, String Theory | 2 | 2026-11-25 |
-| 2509 | Matteo Lotito | — | String Theory | 2 | 2026-07-16 |
-| 2510 | Matteo Zatti | — | CFT, String Theory | 2 | 2026-11-05 |
-| 2511 | Matthew D. Schwartz | — | CFT | 2 | 2026-09-26 |
-| 2512 | Matthew Forslund | — | CFT | 2 | 2026-11-27 |
-| 2513 | Matthew Headrick | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-10-27 |
-| 2514 | Matthew M. Roberts | — | AdS/CFT, String Theory | 2 | 2026-11-26 |
-| 2515 | Matthew S. Mitchell | — | CFT | 2 | 2026-12-10 |
-| 2516 | Matthew T. Walters | — | CFT | 2 | 2026-08-22 |
-| 2517 | Matthieu Vilatte | — | AdS/CFT, CFT, Celestial Holography | 2 | 2026-12-10 |
-| 2518 | Matías Colaneri | — | AdS/CFT, String Theory | 2 | 2026-10-16 |
-| 2519 | Matěj Krátký | — | String Theory | 2 | 2026-12-18 |
-| 2520 | Mauro Paternostro | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2521 | Maurício Richartz | — | String Theory | 2 | 2026-11-14 |
-| 2522 | Max Downing | — | CFT | 2 | 2026-10-10 |
-| 2523 | Max Hübner | — | String Theory | 2 | 2026-11-21 |
-| 2524 | Max Wiesner | — | String Theory | 2 | 2026-10-23 |
-| 2525 | Maxence Mayrand | — | Entanglement & Geometry | 2 | 2026-05-30 |
-| 2526 | Md. Abhishek | — | AdS/CFT | 2 | 2026-12-10 |
-| 2527 | Meenu Prajapati | — | Entanglement & Geometry | 2 | 2026-12-09 |
-| 2528 | Meghaa AK | — | AdS/CFT, Celestial Holography | 2 | 2026-10-31 |
-| 2529 | Mehrdad Farhoudi | — | Quantum Gravity | 2 | 2026-07-25 |
-| 2530 | Meirong Tang | — | AdS/CFT, Geometric Gravity | 2 | 2026-09-17 |
-| 2531 | Menachem Givon | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2532 | Meng-Chwan Tan | — | String Theory | 2 | 2026-12-05 |
-| 2533 | Meng-Yao Zhang | — | Quantum Gravity | 2 | 2026-05-30 |
-| 2534 | Merlyn Barrer | — | Celestial Holography, String Theory | 2 | 2026-08-05 |
-| 2535 | Merna Youssef | — | AdS/CFT | 2 | 2026-09-26 |
-| 2536 | Michael Boyle | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
-| 2537 | Michael E Tobar | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2538 | Michał Bobula | — | Celestial Holography, Quantum Gravity | 2 | 2026-11-26 |
-| 2539 | Michelangelo Preti | — | AdS/CFT, CFT | 2 | 2026-11-26 |
-| 2540 | Michele Arzano | — | Quantum Gravity | 2 | 2026-12-05 |
-| 2541 | Michele Schiavina | — | Celestial Holography | 2 | 2026-12-09 |
-| 2542 | Michele Tortora | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-12-05 |
-| 2543 | Michelle Xu | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-11-19 |
-| 2544 | Mick van Vliet | — | Quantum Gravity | 2 | 2026-09-19 |
-| 2545 | Milton C. Mamani-Leqque | — | AdS/CFT | 2 | 2026-10-09 |
-| 2546 | Ming-Qiang Hou | — | AdS/CFT | 2 | 2026-12-19 |
-| 2547 | Mingchang Liu | — | CFT | 2 | 2026-10-08 |
-| 2548 | Mingyue Guo | — | Entanglement & Geometry | 2 | 2026-07-30 |
-| 2549 | Minjae Cho | — | AdS/CFT, String Theory | 2 | 2026-11-26 |
-| 2550 | Minyong Guo | — | Entanglement & Geometry | 2 | 2026-10-22 |
-| 2551 | Miriam Cozzolino | — | Quantum Gravity | 2 | 2026-12-05 |
-| 2552 | Mirzabek Alloqulov | — | Quantum Gravity | 2 | 2026-10-15 |
-| 2553 | Mitchell Woolley | — | AdS/CFT, CFT, String Theory | 2 | 2026-12-03 |
-| 2554 | Mohamed M. Anber | — | CFT | 2 | 2026-05-28 |
-| 2555 | Mohd Aariyan Khan | — | AdS/CFT | 2 | 2026-12-11 |
-| 2556 | Mohsen Fathi | — | AdS/CFT | 2 | 2026-10-22 |
-| 2557 | Mohsen Khodadi | — | Quantum Gravity | 2 | 2026-07-15 |
-| 2558 | Moises Bravo-Gaete | — | AdS/CFT | 2 | 2026-11-27 |
-| 2559 | Moritz Gessner | — | Quantum Gravity | 2 | 2026-07-23 |
-| 2560 | Mostafa 'Neo' Mohsenvand | — | AdS/CFT, Quantum Gravity | 2 | 2026-12-04 |
-| 2561 | Muhammad Asaduzzaman | — | Entanglement & Geometry | 2 | 2026-09-26 |
-| 2562 | Muhammad Hassan | — | String Theory | 2 | 2026-07-31 |
-| 2563 | Mustafa Gündoğan | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2564 | Muxin Han | — | Quantum Gravity | 2 | 2026-12-11 |
-| 2565 | Márk Mezei | — | AdS/CFT, Quantum Gravity | 2 | 2026-06-24 |
-| 2566 | N. Heidari | — | Geometric Gravity | 2 | 2026-07-02 |
-| 2567 | Naba Jyoti Gogoi | — | AdS/CFT | 2 | 2026-06-27 |
-| 2568 | Nabaraj Khatri | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-07-01 |
-| 2569 | Nahuel Mirón-Granese | — | Celestial Holography, String Theory | 2 | 2026-12-05 |
-| 2570 | Nanami Nakamura | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-06-19 |
-| 2571 | Naoki Yoshioka | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-09-12 |
-| 2572 | Naomi Gendler | — | String Theory | 2 | 2026-12-11 |
-| 2573 | Naor Levi | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2574 | Nathan Borak | — | CFT, String Theory | 2 | 2026-08-29 |
-| 2575 | Nathan Smeyers | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-08-07 |
-| 2576 | Navdeep Arya | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2577 | Neil Talwar | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-12-05 |
-| 2578 | Nejc Čeplak | — | AdS/CFT, CFT | 2 | 2026-09-23 |
-| 2579 | Nenad Tomasev | — | String Theory | 2 | 2026-11-19 |
-| 2580 | Netta Engelhardt | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity, String Theory | 2 | 2026-11-19 |
-| 2581 | Nicholas A. Parrilla | — | Quantum Gravity | 2 | 2026-09-26 |
-| 2582 | Nicholas P. Warner | — | AdS/CFT, CFT | 2 | 2026-12-17 |
-| 2583 | Nico Groenenboom | — | Celestial Holography, Quantum Gravity | 2 | 2026-11-27 |
-| 2584 | Nicolas Maindiaux | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-12-19 |
-| 2585 | Nicolas Pinochet | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-12-12 |
-| 2586 | Nicolás A. Ivanovich | — | AdS/CFT, String Theory | 2 | 2026-10-16 |
-| 2587 | Nicolás Abate | — | AdS/CFT | 2 | 2026-08-27 |
-| 2588 | Nicolò De Ponti | — | AdS/CFT | 2 | 2026-12-19 |
-| 2589 | Niels A. Obers | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-12-11 |
-| 2590 | Nikolaos Tetradis | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-08-07 |
-| 2591 | Nikolay Gromov | — | String Theory | 2 | 2026-07-04 |
-| 2592 | Nils Deppe | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
-| 2593 | Noah Miller | — | AdS/CFT, Celestial Holography, Quantum Gravity | 2 | 2026-08-29 |
-| 2594 | Norbert M. Linke | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
-| 2595 | Norihiro Tanahashi | — | AdS/CFT | 2 | 2026-05-23 |
-| 2596 | Norman Cruz | — | Entanglement & Geometry | 2 | 2026-07-24 |
-| 2597 | Nosratolla Jafari | — | Quantum Gravity | 2 | 2026-07-15 |
-| 2598 | Nowar E. Koning | — | AdS/CFT, String Theory | 2 | 2026-05-30 |
-| 2599 | O. V. Teryaev | — | CFT, Entanglement & Geometry | 2 | 2026-05-24 |
-| 2600 | Ohkyung Kwon | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2601 | Olaf Hohm | — | AdS/CFT, Geometric Gravity, String Theory | 2 | 2026-07-30 |
-| 2602 | Oleg Evnin | — | Quantum Gravity | 2 | 2026-11-27 |
-| 2603 | Oleksandr Stashko | — | Quantum Gravity | 2 | 2026-06-17 |
-| 2604 | Oleksandra Hrytseniak | — | Celestial Holography | 2 | 2026-12-09 |
-| 2605 | Oliver Benz | — | Quantum Gravity | 2 | 2026-10-23 |
-| 2606 | Oliver Markwell | — | Celestial Holography, String Theory | 2 | 2026-08-05 |
-| 2607 | Om Gupta | — | AdS/CFT, Quantum Gravity | 2 | 2026-06-24 |
-| 2608 | Omar Valdivia | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-05-28 |
-| 2609 | Omer Feldman | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2610 | Omkar Shetye | — | AdS/CFT | 2 | 2026-10-30 |
-| 2611 | Or Dobkowski | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2612 | P. K. Sahoo | — | Entanglement & Geometry | 2 | 2026-09-26 |
-| 2613 | Pablo Bayona-Pena | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-10-18 |
-| 2614 | Palash Singh | — | AdS/CFT, CFT | 2 | 2026-10-08 |
-| 2615 | Pan Li | — | Entanglement & Geometry | 2 | 2026-12-17 |
-| 2616 | Pankaj Sheoran | — | Entanglement & Geometry | 2 | 2026-12-09 |
-| 2617 | Pantelis Panopoulos | — | CFT | 2 | 2026-11-18 |
-| 2618 | Panyinyan Li | — | CFT, Entanglement & Geometry | 2 | 2026-10-16 |
-| 2619 | Paolo Arnaudo | — | AdS/CFT, CFT | 2 | 2026-07-30 |
-| 2620 | Paolo Bertozzini | — | Quantum Gravity | 2 | 2026-11-19 |
-| 2621 | Paolo Di Vecchia | — | String Theory | 2 | 2026-09-10 |
-| 2622 | Paolo Fragolino | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2623 | Paolo Luppi | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2624 | Paolo Palumbo | — | Quantum Gravity | 2 | 2026-12-05 |
-| 2625 | Paolo Ribeca | — | CFT | 2 | 2026-10-31 |
-| 2626 | Paolo Soresina | — | AdS/CFT, String Theory | 2 | 2026-10-23 |
-| 2627 | Paolo Stornati | — | Entanglement & Geometry | 2 | 2026-05-28 |
-| 2628 | Paolo Vallarino | — | AdS/CFT | 2 | 2026-09-11 |
-| 2629 | Papadopoulos Stylianos | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2630 | Param Gogia | — | String Theory | 2 | 2026-11-11 |
-| 2631 | Paras Balani | — | Entanglement & Geometry | 2 | 2026-09-26 |
-| 2632 | Parthapratim Pradhan | — | AdS/CFT, CFT, Geometric Gravity | 2 | 2026-07-30 |
-| 2633 | Pasquale Bosso | — | Quantum Gravity | 2 | 2026-07-04 |
-| 2634 | Patrick Hager | — | Asymptotic Symmetries | 2 | 2026-08-01 |
-| 2635 | Paul P. Sprenger | — | Quantum Gravity | 2 | 2026-09-10 |
-| 2636 | Paul Veltman | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-12-05 |
-| 2637 | Paul Wiegmann | — | CFT | 2 | 2026-12-19 |
-| 2638 | Pavel K. Kovtun | — | AdS/CFT | 2 | 2026-12-17 |
-| 2639 | Pawan Kumar Gupta | — | Asymptotic Symmetries | 2 | 2026-12-05 |
-| 2640 | Pawel Caputa | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-08-22 |
-| 2641 | Pedro Castellini Grand | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-08-22 |
-| 2642 | Pedro Martinez | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-17 |
-| 2643 | Pedro Schmied | — | AdS/CFT, CFT, String Theory | 2 | 2026-07-16 |
-| 2644 | Peng Wang | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-05-18 |
-| 2645 | Peng-Xiang Hao | — | AdS/CFT, CFT, Celestial Holography | 2 | 2026-10-08 |
-| 2646 | Peng-Yu Wu | — | Geometric Gravity | 2 | 2026-10-02 |
-| 2647 | Per Sundell | — | AdS/CFT, CFT | 2 | 2026-11-06 |
-| 2648 | Petar Petrasinovic | — | Quantum Gravity | 2 | 2026-12-05 |
-| 2649 | Petar Tadić | — | AdS/CFT | 2 | 2026-12-17 |
-| 2650 | Peter F. Barker | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2651 | Peter Skakunenko | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2652 | Peter Weck | — | String Theory | 2 | 2026-11-11 |
-| 2653 | Petya Nedkova | — | Quantum Gravity | 2 | 2026-12-19 |
-| 2654 | Philine van Vliet | — | CFT | 2 | 2026-12-11 |
-| 2655 | Phuwadon Chunaksorn | — | AdS/CFT, CFT | 2 | 2026-06-24 |
-| 2656 | Piero Nicolini | — | Quantum Gravity | 2 | 2026-09-26 |
-| 2657 | Pieter Bomans | — | AdS/CFT, String Theory | 2 | 2026-10-02 |
-| 2658 | Pim van den Heuvel | — | Quantum Gravity | 2 | 2026-12-10 |
-| 2659 | Pinaki Patra | — | Quantum Gravity | 2 | 2026-06-18 |
-| 2660 | Ping Gao | — | AdS/CFT | 2 | 2026-12-16 |
-| 2661 | Piotr Kucharski | — | String Theory | 2 | 2026-11-07 |
-| 2662 | Piotr T. Grochowski | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2663 | Polina Petriakova | — | Quantum Gravity | 2 | 2026-10-30 |
-| 2664 | Pongwit Srisangyingcharoen | — | AdS/CFT, CFT | 2 | 2026-05-17 |
-| 2665 | Pouya Golmohammadi | — | Quantum Gravity | 2 | 2026-05-27 |
-| 2666 | Pralay Kumar Karmakar | — | AdS/CFT | 2 | 2026-07-10 |
-| 2667 | Pramod Shukla | — | String Theory | 2 | 2026-08-13 |
-| 2668 | Pranav Prasanthan | — | Geometric Gravity | 2 | 2026-07-03 |
-| 2669 | Pratik Roy | — | Entanglement & Geometry | 2 | 2026-07-11 |
-| 2670 | Pratika Dayal | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2671 | Pulastya Parekh | — | Celestial Holography | 2 | 2026-08-08 |
-| 2672 | Qi Chen | — | AdS/CFT, String Theory | 2 | 2026-11-27 |
-| 2673 | Qi-Feng Wu | — | Asymptotic Symmetries, CFT, Entanglement & Geometry | 2 | 2026-05-30 |
-| 2674 | Qian Xiang | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2675 | Qiaoyin Pan | — | AdS/CFT | 2 | 2026-05-28 |
-| 2676 | Qihong Huang | — | Quantum Gravity | 2 | 2026-05-30 |
-| 2677 | Qing-Guo Huang | — | Geometric Gravity | 2 | 2026-11-06 |
-| 2678 | Qingsong Li | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-06-17 |
-| 2679 | R. Ahl Laamara | — | AdS/CFT | 2 | 2026-12-06 |
-| 2680 | R. Cartas-Fuentevilla | — | Geometric Gravity | 2 | 2026-10-31 |
-| 2681 | R. Loganayagam | — | AdS/CFT, CFT | 2 | 2026-10-16 |
-| 2682 | R. V. Khakimov | — | CFT, Entanglement & Geometry | 2 | 2026-05-24 |
-| 2683 | Rafael Carrasco | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-10-24 |
-| 2684 | Rafael Carrasco Carmona | — | AdS/CFT | 2 | 2026-10-30 |
-| 2685 | Rafael Grossi | — | AdS/CFT | 2 | 2026-12-05 |
-| 2686 | Rafael Álvarez-García | — | String Theory | 2 | 2026-06-06 |
-| 2687 | Ragil Brand Tsafack Ndongmo | — | Geometric Gravity, Quantum Gravity | 2 | 2026-08-19 |
-| 2688 | Rahul Metya | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-08-22 |
-| 2689 | Rahul Roy | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-11-21 |
-| 2690 | Rainer Kaltenbaek | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2691 | Rajae Sammani | — | AdS/CFT | 2 | 2026-12-06 |
-| 2692 | Rajat Sharma | — | Quantum Gravity | 2 | 2026-10-30 |
-| 2693 | Raji Ashenafi Mamade | — | CFT, String Theory | 2 | 2026-08-14 |
-| 2694 | Ralph Jason Costales | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2695 | Ramadevi Pichai | — | String Theory | 2 | 2026-11-07 |
-| 2696 | Rana Zibakhsh | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity, Quantum Gravity | 2 | 2026-10-03 |
-| 2697 | Ranveer Kumar Singh | — | String Theory | 2 | 2026-08-14 |
-| 2698 | Raphael Bousso | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-09-12 |
-| 2699 | Rashed Abu Hammour | — | Entanglement & Geometry | 2 | 2026-12-17 |
-| 2700 | Rasim Bekir | — | Quantum Gravity | 2 | 2026-12-19 |
-| 2701 | Ratchaphat Nakarachinda | — | AdS/CFT, CFT | 2 | 2026-06-24 |
-| 2702 | Raz Monsonego | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-09-05 |
-| 2703 | Raúl Arias | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-17 |
-| 2704 | Raúl E. Arias | — | Entanglement & Geometry | 2 | 2026-11-19 |
-| 2705 | Renan B. Magalhães | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-09-24 |
-| 2706 | Reza Baghbani | — | Geometric Gravity, Quantum Gravity | 2 | 2026-10-15 |
-| 2707 | Ricardo Rodrigues | — | CFT | 2 | 2026-12-12 |
-| 2708 | Ricardo Stuardo | — | AdS/CFT, CFT, String Theory | 2 | 2026-10-02 |
-| 2709 | Richard Howl | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2710 | Riley Stewart | — | Asymptotic Symmetries | 2 | 2026-08-12 |
-| 2711 | Rishi Pokhrel | — | AdS/CFT | 2 | 2026-12-04 |
-| 2712 | Rita B. Neves | — | Quantum Gravity | 2 | 2026-08-01 |
-| 2713 | Rita Vadala | — | AdS/CFT, CFT | 2 | 2026-10-08 |
-| 2714 | Ritam Basu | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-10-03 |
-| 2715 | Robert Bourne | — | AdS/CFT, CFT | 2 | 2026-07-04 |
-| 2716 | Robert Brandenberger | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2717 | Robert M. Wald | — | AdS/CFT | 2 | 2026-09-12 |
-| 2718 | Robert Penna | — | CFT | 2 | 2026-09-18 |
-| 2719 | Roberta Angius | — | String Theory | 2 | 2026-07-04 |
-| 2720 | Roberto Conti | — | Quantum Gravity | 2 | 2026-11-19 |
-| 2721 | Roberto Volpato | — | CFT | 2 | 2026-09-05 |
-| 2722 | Robin Karlsson | — | AdS/CFT, CFT | 2 | 2026-07-30 |
-| 2723 | Robin Oberfrank | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2724 | Rodolfo Véliz | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-05-28 |
-| 2725 | Rodrigo Andrade e Silva | — | Quantum Gravity | 2 | 2026-09-03 |
-| 2726 | Rodrigo Olea | — | AdS/CFT, Geometric Gravity, String Theory | 2 | 2026-11-19 |
-| 2727 | Rodrigo Santos Bufalo | — | Entanglement & Geometry | 2 | 2026-08-20 |
-| 2728 | Rodrigo von Marttens | — | AdS/CFT, String Theory | 2 | 2026-10-02 |
-| 2729 | Roger Morales | — | CFT, String Theory | 2 | 2026-07-18 |
-| 2730 | Roji Pius | — | AdS/CFT, CFT, Quantum Gravity, String Theory | 2 | 2026-10-10 |
-| 2731 | Romain Piron | — | CFT, String Theory | 2 | 2026-08-29 |
-| 2732 | Roman Konoplya | — | Quantum Gravity | 2 | 2026-06-17 |
-| 2733 | Roman Stemplowski | — | AdS/CFT, String Theory | 2 | 2026-08-27 |
-| 2734 | Rome Samanta | — | String Theory | 2 | 2026-08-22 |
-| 2735 | Romina Ballesteros | — | Celestial Holography, String Theory | 2 | 2026-12-05 |
-| 2736 | Ron Folman | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2737 | Rong-Xin Miao | — | AdS/CFT | 2 | 2026-07-02 |
-| 2738 | Rory O'Dwyer | — | Quantum Gravity, String Theory | 2 | 2026-09-04 |
-| 2739 | Ru-Min Wang | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-19 |
-| 2740 | Rudranil Basu | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-06-06 |
-| 2741 | Ruggero Noris | — | AdS/CFT, String Theory | 2 | 2026-11-19 |
-| 2742 | Rumi Hasegawa | — | AdS/CFT, Quantum Gravity | 2 | 2026-05-17 |
-| 2743 | Rundong Tang | — | Quantum Gravity | 2 | 2026-12-17 |
-| 2744 | Ryan J Marshman | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2745 | Ryan Rizaldy | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2746 | Ryo Adachi | — | AdS/CFT, Quantum Gravity | 2 | 2026-05-17 |
-| 2747 | Ryohei Kobayashi | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-12-10 |
-| 2748 | Ryosuke Yoshii | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2749 | Ryota Maeda | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-06-19 |
-| 2750 | Rémi Rhodes | — | CFT | 2 | 2026-10-05 |
-| 2751 | S. -H. Henry Tye | — | String Theory | 2 | 2026-08-12 |
-| 2752 | S. González-Salud | — | Geometric Gravity | 2 | 2026-10-31 |
-| 2753 | S. Mosaddegh | — | Quantum Gravity | 2 | 2026-07-31 |
-| 2754 | S. Saoud | — | AdS/CFT | 2 | 2026-12-06 |
-| 2755 | S. Shankaranarayanan | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-08-10 |
-| 2756 | Saad Eddine Baddis | — | AdS/CFT | 2 | 2026-11-14 |
-| 2757 | Sabrina Pasterski | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-11-14 |
-| 2758 | Sachin Chauhan | — | String Theory | 2 | 2026-11-07 |
-| 2759 | Sachin Grover | — | Celestial Holography | 2 | 2026-09-10 |
-| 2760 | Sachin Jain | — | CFT | 2 | 2026-08-21 |
-| 2761 | Sadia Zahid | — | Geometric Gravity | 2 | 2026-09-10 |
-| 2762 | Saeed Fakhry | — | Quantum Gravity | 2 | 2026-07-25 |
-| 2763 | Safiqul Islam | — | Entanglement & Geometry | 2 | 2026-08-27 |
-| 2764 | Safyan Mukhtar | — | Entanglement & Geometry | 2 | 2026-08-27 |
-| 2765 | Sagar Shrivastava | — | CFT | 2 | 2026-11-20 |
-| 2766 | Saibal Ray | — | Entanglement & Geometry | 2 | 2026-12-09 |
-| 2767 | Saikat Sur | — | Entanglement & Geometry | 2 | 2026-07-01 |
-| 2768 | Saleh Mahamat | — | Geometric Gravity, Quantum Gravity | 2 | 2026-08-19 |
-| 2769 | Salvatore Capozziello | — | Quantum Gravity | 2 | 2026-12-19 |
-| 2770 | Salvatore Raucci | — | String Theory | 2 | 2026-07-02 |
-| 2771 | Sami Kaya | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-09-12 |
-| 2772 | Samira Elghaayda | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2773 | Samuel Kováčik | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2774 | Samuele Silveravalle | — | Entanglement & Geometry | 2 | 2026-11-19 |
-| 2775 | Sanjay Raman | — | Quantum Gravity | 2 | 2026-07-25 |
-| 2776 | Santanu Singh | — | CFT, Entanglement & Geometry | 2 | 2026-08-07 |
-| 2777 | Sara F. Uria | — | Quantum Gravity | 2 | 2026-09-12 |
-| 2778 | Sare Khoshdooni | — | Entanglement & Geometry | 2 | 2026-12-16 |
-| 2779 | Satyabrata Datta | — | String Theory | 2 | 2026-08-22 |
-| 2780 | Saul A. Teukolsky | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
-| 2781 | Saulo Carneiro | — | AdS/CFT, String Theory | 2 | 2026-10-02 |
-| 2782 | Saurya Das | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2783 | Savan Kharel | — | AdS/CFT | 2 | 2026-09-19 |
-| 2784 | Sayan Das | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-06-06 |
-| 2785 | Sayan Kar | — | Entanglement & Geometry | 2 | 2026-12-12 |
-| 2786 | Sašo Grozdanov | — | AdS/CFT, Celestial Holography | 2 | 2026-06-12 |
-| 2787 | Sean A. Hartnoll | — | AdS/CFT, Entanglement & Geometry, String Theory | 2 | 2026-12-03 |
-| 2788 | Sebastian Franco | — | String Theory | 2 | 2026-10-08 |
-| 2789 | Sebastian Harris | — | CFT | 2 | 2026-12-12 |
-| 2790 | Sebastian Murk | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2791 | Sebastiano Bernuzzi | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-12-03 |
-| 2792 | Sejin Kim | — | AdS/CFT | 2 | 2026-11-11 |
-| 2793 | Semanti Dutta | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-06-18 |
-| 2794 | Sen Guo | — | Entanglement & Geometry | 2 | 2026-07-01 |
-| 2795 | Seok Kim | — | AdS/CFT, CFT | 2 | 2026-09-19 |
-| 2796 | Seongmin Jeon | — | String Theory | 2 | 2026-07-09 |
-| 2797 | Sercan Hüsnügil | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography | 2 | 2026-07-23 |
-| 2798 | Sergei G. Ovchinnikov | — | AdS/CFT, Geometric Gravity, String Theory | 2 | 2026-12-16 |
-| 2799 | Sergio Benvenuti | — | CFT | 2 | 2026-12-19 |
-| 2800 | Sergio Patiño-López | — | Celestial Holography, String Theory | 2 | 2026-12-05 |
-| 2801 | Seungjoon Hyun | — | AdS/CFT, Celestial Holography, String Theory | 2 | 2026-12-19 |
-| 2802 | Seyed Ehsan Qoreishi | — | String Theory | 2 | 2026-07-31 |
-| 2803 | Shafaq Gulzar Elahi | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2804 | Shahin Mamedov | — | Quantum Gravity | 2 | 2026-07-15 |
-| 2805 | Shaojie Liu | — | AdS/CFT | 2 | 2026-10-08 |
-| 2806 | Shaoqi Hou | — | Asymptotic Symmetries | 2 | 2026-12-12 |
-| 2807 | Sharang Rajesh Iyer | — | Celestial Holography | 2 | 2026-09-10 |
-| 2808 | Shatarupa Maity | — | Quantum Gravity | 2 | 2026-06-18 |
-| 2809 | Shengjing Xu | — | Quantum Gravity | 2 | 2026-09-18 |
-| 2810 | Shi Chen | — | String Theory | 2 | 2026-12-05 |
-| 2811 | Shi-Lin Wan | — | String Theory | 2 | 2026-10-22 |
-| 2812 | Shilpa Nandi | — | Quantum Gravity | 2 | 2026-06-18 |
-| 2813 | Shinji Shimasaki | — | AdS/CFT, String Theory | 2 | 2026-07-30 |
-| 2814 | Shinji Tsujikawa | — | Asymptotic Symmetries | 2 | 2026-12-05 |
-| 2815 | Shinya Tomizawa | — | Entanglement & Geometry | 2 | 2026-12-11 |
-| 2816 | Shion Yamashika | — | CFT | 2 | 2026-09-17 |
-| 2817 | Shivam K. Sharma | — | AdS/CFT | 2 | 2026-12-19 |
-| 2818 | Shonosuke Takeshita | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-09-12 |
-| 2819 | Shota Suzuki | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-09-18 |
-| 2820 | Shouryya Ray | — | Quantum Gravity | 2 | 2026-07-23 |
-| 2821 | Shuai Qi | — | Quantum Gravity | 2 | 2026-12-19 |
-| 2822 | Shuang-Yong Zhou | — | String Theory | 2 | 2026-10-22 |
-| 2823 | Shubham Kala | — | Quantum Gravity | 2 | 2026-07-18 |
-| 2824 | Shubhang Dadhich | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2825 | Shunichiro Kinoshita | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2826 | Shunta Takahashi | — | AdS/CFT, CFT, Celestial Holography | 2 | 2026-10-08 |
-| 2827 | Shunya Adachi | — | CFT | 2 | 2026-10-15 |
-| 2828 | Shuta Ishigaki | — | AdS/CFT | 2 | 2026-07-25 |
-| 2829 | Shyamalee Bora | — | AdS/CFT | 2 | 2026-07-10 |
-| 2830 | Sidan A | — | Quantum Gravity | 2 | 2026-07-04 |
-| 2831 | Siddharth Dwivedi | — | Entanglement & Geometry | 2 | 2026-11-11 |
-| 2832 | Silas Mezger | — | Quantum Gravity | 2 | 2026-09-10 |
-| 2833 | Silvia Gasparotto | — | Asymptotic Symmetries | 2 | 2026-08-28 |
-| 2834 | Simon Baier | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2835 | Simon Caron-Huot | — | CFT, String Theory | 2 | 2026-07-18 |
-| 2836 | Simone Corbo | — | String Theory | 2 | 2026-08-13 |
-| 2837 | Simran Sain | — | Entanglement & Geometry | 2 | 2026-11-11 |
-| 2838 | Sneha Pradhan | — | Entanglement & Geometry | 2 | 2026-09-26 |
-| 2839 | Sodabe Nasirimoghadam | — | Entanglement & Geometry | 2 | 2026-05-23 |
-| 2840 | Sofia Qvarfort | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2841 | Soma Elek | — | CFT | 2 | 2026-08-27 |
-| 2842 | Song Cheng | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-08-22 |
-| 2843 | Songsong Pan | — | AdS/CFT | 2 | 2026-12-12 |
-| 2844 | Songyuan Li | — | CFT | 2 | 2026-10-09 |
-| 2845 | Sougato Bose | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2846 | Soumya Adhikari | — | AdS/CFT, String Theory | 2 | 2026-09-05 |
-| 2847 | Soumya Jana | — | Entanglement & Geometry | 2 | 2026-12-12 |
-| 2848 | Sourav Chaudhary | — | Entanglement & Geometry | 2 | 2026-11-04 |
-| 2849 | Sourish Banerjee | — | AdS/CFT, Celestial Holography | 2 | 2026-10-31 |
-| 2850 | Souvik Bera | — | AdS/CFT, String Theory | 2 | 2026-05-31 |
-| 2851 | Souvik Paul | — | Quantum Gravity | 2 | 2026-07-08 |
-| 2852 | Spyros Sotiriadis | — | Entanglement & Geometry | 2 | 2026-12-10 |
-| 2853 | Srijit Bhattacharjee | — | Entanglement & Geometry | 2 | 2026-12-03 |
-| 2854 | Sriram Bharadwaj | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-07-24 |
-| 2855 | Stathis Vitouladitis | — | Entanglement & Geometry | 2 | 2026-11-12 |
-| 2856 | Stefan Czimek | — | Geometric Gravity | 2 | 2026-10-29 |
-| 2857 | Stefania De Matteo | — | Quantum Gravity | 2 | 2026-09-12 |
-| 2858 | Stefano Bellucci | — | Quantum Gravity | 2 | 2026-09-12 |
-| 2859 | Stefano Viaggiu | — | Geometric Gravity | 2 | 2026-12-10 |
-| 2860 | Stephan Stieberger | — | Celestial Holography | 2 | 2026-09-10 |
-| 2861 | Stephanie Baines | — | Quantum Gravity, String Theory | 2 | 2026-05-28 |
-| 2862 | Stoytcho Yazadjiev | — | Quantum Gravity | 2 | 2026-12-19 |
-| 2863 | Subhadeep De | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2864 | Subham Dutta Chowdhury | — | AdS/CFT, CFT, Celestial Holography | 2 | 2026-08-21 |
-| 2865 | Subir Sachdev | — | CFT, Entanglement & Geometry | 2 | 2026-08-07 |
-| 2866 | Sudan Hansraj | — | Entanglement & Geometry | 2 | 2026-10-23 |
-| 2867 | Suman Das | — | AdS/CFT, Quantum Gravity | 2 | 2026-07-16 |
-| 2868 | Sumilan Banerjee | — | CFT, Entanglement & Geometry | 2 | 2026-08-07 |
-| 2869 | Sumit Banik | — | AdS/CFT, String Theory | 2 | 2026-05-31 |
-| 2870 | Sunil Sake | — | AdS/CFT, Quantum Gravity | 2 | 2026-11-05 |
-| 2871 | Suprakash Paul | — | AdS/CFT, CFT | 2 | 2026-08-15 |
-| 2872 | Supratim Halder | — | AdS/CFT, CFT | 2 | 2026-09-17 |
-| 2873 | Suprit Singh | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2874 | Surajit Bera | — | CFT, Entanglement & Geometry | 2 | 2026-08-07 |
-| 2875 | Suriyah Rajalingam Kannagi | — | AdS/CFT, CFT, String Theory | 2 | 2026-07-10 |
-| 2876 | Suting Zhao | — | AdS/CFT, CFT | 2 | 2026-11-07 |
-| 2877 | Swagata Bhattacharyya | — | String Theory | 2 | 2026-08-13 |
-| 2878 | Swarnim Shashank | — | Quantum Gravity | 2 | 2026-12-09 |
-| 2879 | Sérgio V. M. C. B. Xavier | — | String Theory | 2 | 2026-11-14 |
-| 2880 | T. M. Crispim | — | Entanglement & Geometry | 2 | 2026-12-10 |
-| 2881 | Tadashi Okazaki | — | AdS/CFT, String Theory | 2 | 2026-12-04 |
-| 2882 | Tadeusz Adach | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2883 | Taehyeon Song | — | AdS/CFT, Celestial Holography, String Theory | 2 | 2026-12-19 |
-| 2884 | Taishi Kawamoto | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-07-16 |
-| 2885 | Takanori Ishii | — | AdS/CFT, Quantum Gravity | 2 | 2026-05-17 |
-| 2886 | Takuya Yoda | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-02 |
-| 2887 | Tal Schwartzman | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-09-05 |
-| 2888 | Tanay K. Dey | — | AdS/CFT | 2 | 2026-12-04 |
-| 2889 | Tanmay Kumar Poddar | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2890 | Taoufik Ouali | — | Entanglement & Geometry, Geometric Gravity, Quantum Gravity | 2 | 2026-08-06 |
-| 2891 | Tarek Anous | — | AdS/CFT | 2 | 2026-10-30 |
-| 2892 | Tatsuya Daniel | — | String Theory | 2 | 2026-07-25 |
-| 2893 | Ted Jacobson | — | Quantum Gravity | 2 | 2026-09-03 |
-| 2894 | Temple He | — | Asymptotic Symmetries | 2 | 2026-06-13 |
-| 2895 | Teruaki Suyama | — | Geometric Gravity | 2 | 2026-11-06 |
-| 2896 | Theodore Bertrand | — | AdS/CFT, CFT | 2 | 2026-10-02 |
-| 2897 | Thiago Fleury | — | AdS/CFT, String Theory | 2 | 2026-11-25 |
-| 2898 | Thibaut Coudarchet | — | String Theory | 2 | 2026-11-27 |
-| 2899 | Thomas Bouetou Bouetou | — | Geometric Gravity, Quantum Gravity | 2 | 2026-08-19 |
-| 2900 | Thomas Faulkner | — | Entanglement & Geometry | 2 | 2026-12-19 |
-| 2901 | Thomas Junkai Wang | — | String Theory | 2 | 2026-06-18 |
-| 2902 | Thomas Koutsikos | — | Quantum Gravity | 2 | 2026-08-13 |
-| 2903 | Thomas Kögel | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-12-05 |
-| 2904 | Thomas W. Grimm | — | Quantum Gravity, String Theory | 2 | 2026-12-12 |
-| 2905 | Tian Zhou | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2906 | Timoleon Crepin Kofane | — | Geometric Gravity, Quantum Gravity | 2 | 2026-08-19 |
-| 2907 | Timothy Cohen | — | Asymptotic Symmetries | 2 | 2026-08-01 |
-| 2908 | Timothy Kovachy | — | Quantum Gravity | 2 | 2026-10-08 |
-| 2909 | Tinhong Shen | — | CFT | 2 | 2026-06-11 |
-| 2910 | Titus Lupu | — | CFT | 2 | 2026-10-08 |
-| 2911 | Tiziano Gaudio | — | CFT | 2 | 2026-09-03 |
-| 2912 | Tom Banks | — | Quantum Gravity | 2 | 2026-07-04 |
-| 2913 | Tom Rudelius | — | Quantum Gravity, String Theory | 2 | 2026-09-05 |
-| 2914 | Tom Wetzstein | — | AdS/CFT, CFT, Celestial Holography | 2 | 2026-12-10 |
-| 2915 | Tomasz R. Taylor | — | CFT | 2 | 2026-12-19 |
-| 2916 | Tommaso Marini | — | Quantum Gravity | 2 | 2026-10-30 |
-| 2917 | Tomohiro Harada | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-10-07 |
-| 2918 | Tonatiuh Matos | — | Asymptotic Symmetries, Entanglement & Geometry | 2 | 2026-10-23 |
-| 2919 | Tong Liu | — | Entanglement & Geometry | 2 | 2026-07-01 |
-| 2920 | Torben Skrzypek | — | String Theory | 2 | 2026-11-21 |
-| 2921 | Toshiki Onagi | — | CFT | 2 | 2026-10-31 |
-| 2922 | Tsanimir Angelov | — | Quantum Gravity | 2 | 2026-12-19 |
+| 794 | Antonio Junior Iovino | — | Quantum Gravity | 3 | 2026-12-20 |
+| 795 | Antonio Riotto | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-09-26 |
+| 796 | António Torres Manso | — | Quantum Gravity | 3 | 2026-09-27 |
+| 797 | Apashanka Das | — | Geometric Gravity | 3 | 2026-06-13 |
+| 798 | Aram Bahroz Brzo | — | Quantum Gravity | 3 | 2026-08-20 |
+| 799 | Aranya Bhattacharya | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-13 |
+| 800 | Arcangelo Pernace | — | Quantum Gravity | 3 | 2026-06-18 |
+| 801 | Arkajyoti Manna | — | AdS/CFT, String Theory | 3 | 2026-06-19 |
+| 802 | Armin Hatefi | — | String Theory | 3 | 2026-11-22 |
+| 803 | Arpit Das | — | AdS/CFT | 3 | 2026-12-13 |
+| 804 | Arpita Mitra | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-12-06 |
+| 805 | Arshid Shabir | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-15 |
+| 806 | Arthur Lipstein | — | AdS/CFT, CFT, Celestial Holography, String Theory | 3 | 2026-09-07 |
+| 807 | Artyom P. Nevecheria | — | Quantum Gravity | 3 | 2026-07-18 |
+| 808 | Asalkhon Alimova | — | Entanglement & Geometry | 3 | 2026-08-14 |
+| 809 | Ashish Chandra | — | AdS/CFT | 3 | 2026-08-29 |
+| 810 | Ashish Shukla | — | Celestial Holography | 3 | 2026-09-19 |
+| 811 | Asier Alonso-Bardaji | — | Quantum Gravity | 3 | 2026-09-27 |
+| 812 | Asifa Ashraf | — | Entanglement & Geometry | 3 | 2026-08-15 |
+| 813 | Athanasios Zoumis | — | String Theory | 3 | 2026-09-06 |
+| 814 | Atharva Naik | — | Entanglement & Geometry, Quantum Gravity | 3 | 2026-10-24 |
+| 815 | Atsushi Ueda | — | CFT | 3 | 2026-11-22 |
+| 816 | Aurélie Strömholm Sangaré | — | AdS/CFT, String Theory | 3 | 2026-06-11 |
+| 817 | Avijit Sen Majumder | — | Quantum Gravity | 3 | 2026-06-18 |
+| 818 | Ayan Chatterjee | — | Geometric Gravity | 3 | 2026-08-29 |
+| 819 | Ayan Kumar Naskar | — | Quantum Gravity | 3 | 2026-06-18 |
+| 820 | Ayla Rossboth | — | CFT, Entanglement & Geometry | 3 | 2026-12-18 |
+| 821 | B. Koch | — | Geometric Gravity | 3 | 2026-05-24 |
+| 822 | Baptiste Cerclé | — | CFT | 3 | 2026-08-06 |
+| 823 | Basie Seibert | — | Quantum Gravity | 3 | 2026-06-07 |
+| 824 | Bastien Girault | — | AdS/CFT, CFT | 3 | 2026-11-28 |
+| 825 | Beatrix Mühlmann | — | CFT, String Theory | 3 | 2026-10-04 |
+| 826 | Behrouz Mirza | — | AdS/CFT | 3 | 2026-11-27 |
+| 827 | Benjamin Sauer | — | String Theory | 3 | 2026-10-25 |
+| 828 | Benjamin Suzzoni | — | CFT | 3 | 2026-11-19 |
+| 829 | Benoit Estienne | — | CFT, Entanglement & Geometry | 3 | 2026-12-18 |
+| 830 | Bertrand Berche | — | AdS/CFT, Geometric Gravity | 3 | 2026-07-18 |
+| 831 | Bertrand Giraud | — | Entanglement & Geometry | 3 | 2026-11-07 |
+| 832 | Bhasker Shukla | — | AdS/CFT | 3 | 2026-08-22 |
+| 833 | Bidyut Hazarika | — | Geometric Gravity | 3 | 2026-05-28 |
+| 834 | Bing-Nan Liu | — | Quantum Gravity | 3 | 2026-06-14 |
+| 835 | Bingbing Chen | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-23 |
+| 836 | Bingtian Ye | — | Entanglement & Geometry | 3 | 2026-09-06 |
+| 837 | Binye Dong | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-10-04 |
+| 838 | Bo Sundborg | — | AdS/CFT, String Theory | 3 | 2026-11-10 |
+| 839 | Bo-Rui Li | — | CFT | 3 | 2026-08-09 |
+| 840 | Bobomurat Ahmedov | — | Asymptotic Symmetries, Entanglement & Geometry | 3 | 2026-09-19 |
+| 841 | Bogdan Stefański | — | CFT | 3 | 2026-09-25 |
+| 842 | Boris A. Khanikati | — | AdS/CFT, CFT | 3 | 2026-10-10 |
+| 843 | Boris De Vos | — | CFT | 3 | 2026-11-22 |
+| 844 | Boris Kjær | — | Entanglement & Geometry | 3 | 2026-11-12 |
+| 845 | Boris Kruglikov | — | Celestial Holography | 3 | 2026-07-02 |
+| 846 | Boris Post | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity | 3 | 2026-10-24 |
+| 847 | Boyang Yu | — | AdS/CFT, CFT, Celestial Holography | 3 | 2026-12-06 |
+| 848 | Brandon Robinson | — | CFT | 3 | 2026-11-19 |
+| 849 | Brenno Carlini Vallilo | — | AdS/CFT, String Theory | 3 | 2026-07-31 |
+| 850 | Brian R. Williams | — | CFT | 3 | 2026-08-08 |
+| 851 | Brian R. Zielazienski | — | AdS/CFT, String Theory | 3 | 2026-11-01 |
+| 852 | Brin Harper | — | Quantum Gravity | 3 | 2026-06-12 |
+| 853 | Bruce A. Bassett | — | AdS/CFT | 3 | 2026-10-23 |
+| 854 | Bruno Bertini | — | Entanglement & Geometry | 3 | 2026-06-21 |
+| 855 | Bruno Le Floch | — | CFT | 3 | 2026-07-03 |
+| 856 | Bruno Toniato | — | AdS/CFT, Geometric Gravity | 3 | 2026-11-07 |
+| 857 | C. L. Ahmed Rizwan | — | AdS/CFT, Geometric Gravity | 3 | 2026-11-01 |
+| 858 | C. R. Muniz | — | Entanglement & Geometry | 3 | 2026-12-10 |
+| 859 | Cameron Gibson | — | AdS/CFT, String Theory | 3 | 2026-11-28 |
+| 860 | Carl Jordan Eriksen | — | Asymptotic Symmetries | 3 | 2026-10-22 |
+| 861 | Carlo A. Trugenberger | — | Entanglement & Geometry, String Theory | 3 | 2026-12-20 |
+| 862 | Carlo Branchina | — | Quantum Gravity | 3 | 2026-06-18 |
+| 863 | Carlos A. Sánchez-Villalobos | — | CFT | 3 | 2026-11-05 |
+| 864 | Carlos Fulgado-Claudio | — | Quantum Gravity | 3 | 2026-11-07 |
+| 865 | Carmelo P. Martin | — | Celestial Holography | 3 | 2026-10-16 |
+| 866 | Challenger Mishra | — | String Theory | 3 | 2026-06-28 |
+| 867 | Changqing Liu | — | AdS/CFT | 3 | 2026-10-22 |
+| 868 | Changrim Ahn | — | CFT | 3 | 2026-08-27 |
+| 869 | Charles Arnal | — | String Theory | 3 | 2026-06-28 |
+| 870 | Charlotte Kristjansen | — | AdS/CFT | 3 | 2026-08-14 |
+| 871 | Chengye Yu | — | AdS/CFT, Geometric Gravity | 3 | 2026-07-25 |
+| 872 | Chengyu Bi | — | Quantum Gravity | 3 | 2026-07-26 |
+| 873 | Chenqi Meng | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-10-09 |
+| 874 | Chiara Coviello | — | AdS/CFT | 3 | 2026-09-20 |
+| 875 | Chihiro Matsui | — | Quantum Gravity | 3 | 2026-12-17 |
+| 876 | Chris Akers | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-12-19 |
+| 877 | Christian H. Johansen | — | AdS/CFT, Quantum Gravity | 3 | 2026-11-06 |
+| 878 | Christian Hoelbling | — | Entanglement & Geometry | 3 | 2026-09-20 |
+| 879 | Christian Saemann | — | String Theory | 3 | 2026-10-11 |
+| 880 | Christoph Karrasch | — | CFT | 3 | 2026-09-12 |
+| 881 | Christopher Couzens | — | AdS/CFT, CFT, String Theory | 3 | 2026-12-13 |
+| 882 | Christopher Rosen | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-26 |
+| 883 | Chunshan Lin | — | AdS/CFT, Quantum Gravity | 3 | 2026-12-20 |
+| 884 | Claudio Corianò | — | CFT | 3 | 2026-08-09 |
+| 885 | Clement Delcamp | — | Entanglement & Geometry | 3 | 2026-11-12 |
+| 886 | Colin Rylands | — | CFT, Entanglement & Geometry | 3 | 2026-07-24 |
+| 887 | Congkao Wen | — | AdS/CFT, CFT, String Theory | 3 | 2026-07-26 |
+| 888 | Connor Behan | — | AdS/CFT, String Theory | 3 | 2026-12-03 |
+| 889 | Coraline Bacq | — | AdS/CFT, CFT | 3 | 2026-06-11 |
+| 890 | Corentin Vitel | — | AdS/CFT, Asymptotic Symmetries | 3 | 2026-08-02 |
+| 891 | Cristian Quinzacara | — | Entanglement & Geometry | 3 | 2026-08-20 |
+| 892 | Cristina Sardón | — | Geometric Gravity | 3 | 2026-08-09 |
+| 893 | Cristobal Laporte | — | Geometric Gravity | 3 | 2026-11-21 |
+| 894 | D. Dou | — | Entanglement & Geometry | 3 | 2026-09-12 |
+| 895 | D. G. C. McKeon | — | Quantum Gravity | 3 | 2026-10-18 |
+| 896 | D. Santana | — | Geometric Gravity | 3 | 2026-08-16 |
+| 897 | D. V. Diakonov | — | Entanglement & Geometry | 3 | 2026-10-11 |
+| 898 | Da-Shin Lee | — | Entanglement & Geometry | 3 | 2026-05-24 |
+| 899 | Dalimil Mazac | — | CFT | 3 | 2026-11-07 |
+| 900 | Dam Thanh Son | — | AdS/CFT, CFT, Celestial Holography, Quantum Gravity | 3 | 2026-10-27 |
+| 901 | Damir Sadekov | — | AdS/CFT | 3 | 2026-06-18 |
+| 902 | Damián A. Galante | — | CFT | 3 | 2026-12-10 |
+| 903 | Daniel Espín | — | Quantum Gravity | 3 | 2026-09-27 |
+| 904 | Daniel F. Litim | — | Quantum Gravity | 3 | 2026-06-20 |
+| 905 | Daniel L. Jafferis | — | AdS/CFT, CFT | 3 | 2026-07-03 |
+| 906 | Daniele Artico | — | CFT | 3 | 2026-10-02 |
+| 907 | Daniele Granata | — | Quantum Gravity | 3 | 2026-10-01 |
+| 908 | Daniele Licciardello | — | Entanglement & Geometry | 3 | 2026-06-27 |
+| 909 | Dario van den Berg | — | String Theory | 3 | 2026-08-08 |
+| 910 | David A. Craig | — | Quantum Gravity | 3 | 2026-06-07 |
+| 911 | David A. Huse | — | Entanglement & Geometry, Quantum Gravity | 3 | 2026-10-24 |
+| 912 | David Bermudez | — | Geometric Gravity, Quantum Gravity | 3 | 2026-07-04 |
+| 913 | David K. Kolchmeyer | — | AdS/CFT, Quantum Gravity | 3 | 2026-07-18 |
+| 914 | David Mateos | — | AdS/CFT | 3 | 2026-07-02 |
+| 915 | Davide Pedrotti | — | Quantum Gravity | 3 | 2026-06-07 |
+| 916 | Davide Polvara | — | AdS/CFT, String Theory | 3 | 2026-07-18 |
+| 917 | Dean Carmi | — | AdS/CFT, CFT | 3 | 2026-06-19 |
+| 918 | Debangshu Mukherjee | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-12-06 |
+| 919 | Deden M. Akbar | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 3 | 2026-11-22 |
+| 920 | Dejiang Yin | — | AdS/CFT, String Theory | 3 | 2026-12-17 |
+| 921 | Delong Kong | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-12-18 |
+| 922 | Deyou Chen | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-23 |
+| 923 | Dhruva K. S | — | AdS/CFT, CFT, String Theory | 3 | 2026-12-05 |
+| 924 | Dicong Liang | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-06-07 |
+| 925 | Dieter Lüst | — | Quantum Gravity, String Theory | 3 | 2026-09-05 |
+| 926 | Digen Das | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 3 | 2026-07-23 |
+| 927 | Dikshant Rathore | — | AdS/CFT, CFT, Entanglement & Geometry, String Theory | 3 | 2026-10-29 |
+| 928 | Dilshod Karshiev | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-07-16 |
+| 929 | Dimitri V. Nanopoulos | — | String Theory | 3 | 2026-07-03 |
+| 930 | Dine Ousmane Samary | — | Quantum Gravity | 3 | 2026-09-26 |
+| 931 | Diogo S. Gorgulho | — | String Theory | 3 | 2026-06-21 |
+| 932 | Dogan Akpinar | — | Geometric Gravity | 3 | 2026-06-14 |
+| 933 | Dominic John Ryder | — | Quantum Gravity | 3 | 2026-09-12 |
+| 934 | Dong Wang | — | Entanglement & Geometry | 3 | 2026-10-11 |
+| 935 | Dongchang Liu | — | CFT | 3 | 2026-06-18 |
+| 936 | Donghoon Kim | — | Entanglement & Geometry | 3 | 2026-11-22 |
+| 937 | Dyuman Bhattacharya | — | AdS/CFT | 3 | 2026-09-27 |
+| 938 | E. L. Karapetyan | — | AdS/CFT | 3 | 2026-06-11 |
+| 939 | E. V. Arbuzova | — | AdS/CFT | 3 | 2026-08-29 |
+| 940 | Edgar Shaghoulian | — | AdS/CFT, CFT | 3 | 2026-12-13 |
+| 941 | Eduardo J. S. Villaseñor | — | Celestial Holography | 3 | 2026-06-28 |
+| 942 | Edwan Préau | — | AdS/CFT, String Theory | 3 | 2026-12-17 |
+| 943 | Ehsan Hatefi | — | String Theory | 3 | 2026-11-22 |
+| 944 | Eirini C. Telali | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 3 | 2026-09-26 |
+| 945 | Eivind Schneider | — | Celestial Holography | 3 | 2026-07-02 |
+| 946 | Elena Cáceres | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity | 3 | 2026-08-09 |
+| 947 | Elena Simón Félix | — | Celestial Holography, String Theory | 3 | 2026-07-09 |
+| 948 | Elizaveta Kovalenko | — | Quantum Gravity | 3 | 2026-10-04 |
+| 949 | Emiliano Maria Glaviano | — | Quantum Gravity | 3 | 2026-06-14 |
+| 950 | Emiliano Rizza | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-13 |
+| 951 | Emilio Onorati | — | Quantum Gravity | 3 | 2026-10-04 |
+| 952 | Engui Fan | — | Entanglement & Geometry | 3 | 2026-06-28 |
+| 953 | Enrico M. Brehm | — | AdS/CFT, String Theory | 3 | 2026-07-18 |
+| 954 | Enrico Zunino | — | Asymptotic Symmetries, CFT | 3 | 2026-10-04 |
+| 955 | Eran Sela | — | CFT, Entanglement & Geometry | 3 | 2026-07-24 |
+| 956 | Erez Y. Urbach | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-09-27 |
+| 957 | Eric A. Bergshoeff | — | Celestial Holography, String Theory | 3 | 2026-07-09 |
+| 958 | Eric Vernier | — | CFT | 3 | 2026-06-27 |
+| 959 | Erik Aurell | — | Quantum Gravity | 3 | 2026-12-20 |
+| 960 | Ernesto Frodden | — | Geometric Gravity | 3 | 2026-11-01 |
+| 961 | Ernesto Medina | — | AdS/CFT, Geometric Gravity | 3 | 2026-07-18 |
+| 962 | Esperanza Lopez | — | CFT, Entanglement & Geometry | 3 | 2026-07-12 |
+| 963 | Etsuko Itou | — | Entanglement & Geometry | 3 | 2026-11-13 |
+| 964 | Eugenio Megias | — | AdS/CFT, CFT, String Theory | 3 | 2026-08-20 |
+| 965 | Evangelos Afxonidis | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-26 |
+| 966 | Evangelos Melas | — | CFT, Geometric Gravity, Quantum Gravity | 3 | 2026-11-15 |
+| 967 | Evgeny Skvortsov | — | AdS/CFT, CFT | 3 | 2026-06-27 |
+| 968 | Eytan Grosfeld | — | CFT, Entanglement & Geometry | 3 | 2026-07-24 |
+| 969 | Eyuri Wakakuwa | — | Quantum Gravity | 3 | 2026-07-03 |
+| 970 | F. Dahia | — | Quantum Gravity | 3 | 2026-11-07 |
+| 971 | F. G. S. Menezes | — | Quantum Gravity | 3 | 2026-11-13 |
+| 972 | F. T. Brandt | — | Quantum Gravity | 3 | 2026-10-18 |
+| 973 | Fabian Hahner | — | String Theory | 3 | 2026-11-15 |
+| 974 | Fabian Willaschek | — | Quantum Gravity | 3 | 2026-09-27 |
+| 975 | Fabio Ori | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity | 3 | 2026-07-18 |
+| 976 | Fabián Molina | — | Entanglement & Geometry | 3 | 2026-08-15 |
+| 977 | Fabrizio del Monte | — | CFT | 3 | 2026-12-18 |
+| 978 | Fan Zhu | — | CFT, String Theory | 3 | 2026-10-25 |
+| 979 | Farah Verbeure | — | AdS/CFT | 3 | 2026-07-02 |
+| 980 | Farid Charmchi | — | AdS/CFT, String Theory | 3 | 2026-07-17 |
+| 981 | Fatemeh Khosravani | — | AdS/CFT, Geometric Gravity | 3 | 2026-07-11 |
+| 982 | Fatemeh Sadeghi | — | Geometric Gravity | 3 | 2026-07-30 |
+| 983 | Federico Faedo | — | AdS/CFT, Geometric Gravity | 3 | 2026-12-18 |
+| 984 | Federico Galli | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity | 3 | 2026-07-18 |
+| 985 | Federico Greco | — | Quantum Gravity | 3 | 2026-08-15 |
+| 986 | Fei Huang | — | CFT, Celestial Holography | 3 | 2026-06-25 |
+| 987 | Feiyi Liu | — | AdS/CFT, CFT | 3 | 2026-09-24 |
+| 988 | Felix M. Lev | — | AdS/CFT | 3 | 2026-10-02 |
+| 989 | Feng Hao | — | AdS/CFT, CFT | 3 | 2026-06-11 |
+| 990 | Fernando Goméz | — | Entanglement & Geometry | 3 | 2026-08-20 |
+| 991 | Fien Apers | — | AdS/CFT, String Theory | 3 | 2026-12-19 |
+| 992 | Filipe Serrano | — | AdS/CFT, CFT | 3 | 2026-10-02 |
+| 993 | Filippo Contino | — | Quantum Gravity | 3 | 2026-06-18 |
+| 994 | Flaminia Giacomini | — | Quantum Gravity | 3 | 2026-06-11 |
+| 995 | Flavio Mercati | — | Quantum Gravity | 3 | 2026-06-19 |
+| 996 | Fotis Farakos | — | AdS/CFT, String Theory | 3 | 2026-11-12 |
+| 997 | Francesca Mariani | — | Quantum Gravity | 3 | 2026-08-08 |
+| 998 | Francesca Vidotto | — | Quantum Gravity | 3 | 2026-10-08 |
+| 999 | Francesco Bigazzi | — | AdS/CFT | 3 | 2026-08-28 |
+| 1000 | Francisco Correa | — | AdS/CFT, Geometric Gravity | 3 | 2026-11-28 |
+| 1001 | Francisco Fernández-Álvarez | — | AdS/CFT, Celestial Holography | 3 | 2026-09-03 |
+| 1002 | Francisco Manzano | — | Geometric Gravity | 3 | 2026-11-01 |
+| 1003 | François Charton | — | String Theory | 3 | 2026-06-28 |
+| 1004 | G. Alencar | — | Entanglement & Geometry | 3 | 2026-12-10 |
+| 1005 | G. Bonelli | — | CFT | 3 | 2026-10-25 |
+| 1006 | G. Bruno De Luca | — | AdS/CFT, String Theory | 3 | 2026-12-19 |
+| 1007 | G. V. Mirzoyan | — | AdS/CFT | 3 | 2026-06-11 |
+| 1008 | Gabriel Assant | — | Quantum Gravity | 3 | 2026-06-20 |
+| 1009 | Gabriel Lopes Cardoso | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 3 | 2026-07-17 |
+| 1010 | Galin Gyulchev | — | Quantum Gravity | 3 | 2026-12-20 |
+| 1011 | Gary Shiu | — | String Theory | 3 | 2026-06-28 |
+| 1012 | Gaurang Ramakant Kane | — | AdS/CFT | 3 | 2026-08-16 |
+| 1013 | Gaurav Narain | — | Entanglement & Geometry | 3 | 2026-09-06 |
+| 1014 | Gaya Yun | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-11-21 |
+| 1015 | George Lavrelashvili | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-17 |
+| 1016 | George Tringas | — | AdS/CFT, String Theory | 3 | 2026-09-05 |
+| 1017 | Giacomo Cacciapaglia | — | Geometric Gravity | 3 | 2026-06-26 |
+| 1018 | Gianfranco De Simone | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-08-20 |
+| 1019 | Gianni Gagliardo | — | String Theory | 3 | 2026-10-11 |
+| 1020 | Giorgos Anastasiou | — | AdS/CFT, CFT | 3 | 2026-11-14 |
+| 1021 | Giorgos Batzios | — | AdS/CFT, String Theory | 3 | 2026-11-22 |
+| 1022 | Giovanni Amelino-Camelia | — | Quantum Gravity | 3 | 2026-07-19 |
+| 1023 | Giuseppe Casale | — | AdS/CFT, CFT, String Theory | 3 | 2026-12-20 |
+| 1024 | Gleb S. Zverev | — | Entanglement & Geometry | 3 | 2026-10-11 |
+| 1025 | Guglielmo Grimaldi | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 3 | 2026-12-03 |
+| 1026 | Guillermo A. Mena Marugán | — | Quantum Gravity | 3 | 2026-08-14 |
+| 1027 | Guillermo F. Quispe Peña | — | String Theory | 3 | 2026-12-06 |
+| 1028 | Guo-Qiang Jin | — | Quantum Gravity | 3 | 2026-08-13 |
+| 1029 | Guo-Ying Li | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-17 |
+| 1030 | Guoping Li | — | AdS/CFT | 3 | 2026-07-19 |
+| 1031 | Gustav Ström | — | String Theory | 3 | 2026-09-06 |
+| 1032 | Gustav Uhre Jakobsen | — | Asymptotic Symmetries | 3 | 2026-10-22 |
+| 1033 | Gérard Clément | — | Entanglement & Geometry | 3 | 2026-07-24 |
+| 1034 | H. A. Borges | — | Quantum Gravity | 3 | 2026-11-13 |
+| 1035 | Hadas Tzarfati | — | AdS/CFT | 3 | 2026-06-12 |
+| 1036 | Hafiza Bushra Mujahid | — | AdS/CFT | 3 | 2026-11-21 |
+| 1037 | Haiguang Xu | — | Quantum Gravity | 3 | 2026-07-19 |
+| 1038 | Haiming Yuan | — | AdS/CFT, CFT | 3 | 2026-07-26 |
+| 1039 | Hanieh Moradipasha | — | AdS/CFT, CFT | 3 | 2026-09-12 |
+| 1040 | Hanjun Zou | — | AdS/CFT | 3 | 2026-11-21 |
+| 1041 | Hao Chen | — | CFT, Quantum Gravity | 3 | 2026-12-03 |
+| 1042 | Hao Feng | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-08-20 |
+| 1043 | Hao Ouyang | — | AdS/CFT, CFT | 3 | 2026-06-11 |
+| 1044 | Hao-Ran Zhou | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-13 |
+| 1045 | Haocheng Zhong | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-11-26 |
+| 1046 | Harita Palani Balaji | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity | 3 | 2026-08-09 |
+| 1047 | Harold C. Steinacker | — | Quantum Gravity | 3 | 2026-09-11 |
+| 1048 | Harriet Apel | — | Quantum Gravity | 3 | 2026-10-04 |
+| 1049 | Haruki Shimizu | — | CFT | 3 | 2026-06-18 |
+| 1050 | Hemant Rathi | — | Celestial Holography | 3 | 2026-09-19 |
+| 1051 | Heng-Yu Chen | — | AdS/CFT, CFT, Quantum Gravity | 3 | 2026-10-25 |
+| 1052 | Henning Samtleben | — | AdS/CFT, Geometric Gravity, String Theory | 3 | 2026-11-23 |
+| 1053 | Henrique Boschi-Filho | — | AdS/CFT | 3 | 2026-11-12 |
+| 1054 | Hernán A. González | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-11-28 |
+| 1055 | Hideo Furugori | — | Asymptotic Symmetries | 3 | 2026-06-14 |
+| 1056 | Himanshu Parihar | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-12-11 |
+| 1057 | Hiromi Ebisu | — | Entanglement & Geometry | 3 | 2026-08-13 |
+| 1058 | Hisham Sati | — | String Theory | 3 | 2026-12-04 |
+| 1059 | Hong-Da Lyu | — | AdS/CFT | 3 | 2026-09-24 |
+| 1060 | Hong-Li Zeng | — | Quantum Gravity | 3 | 2026-12-20 |
+| 1061 | Hongwei Tan | — | Quantum Gravity | 3 | 2026-06-13 |
+| 1062 | Hudson Almeida | — | AdS/CFT, Geometric Gravity | 3 | 2026-11-07 |
+| 1063 | Hui Wang | — | Quantum Gravity | 3 | 2026-08-13 |
+| 1064 | Hui-Huang Chen | — | CFT | 3 | 2026-08-18 |
+| 1065 | Huiyuan Wang | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-12-20 |
+| 1066 | I. Ibragimov | — | Entanglement & Geometry | 3 | 2026-10-21 |
+| 1067 | I. P. Lobo | — | Quantum Gravity | 3 | 2026-11-07 |
+| 1068 | I. P. R. Baranov | — | Quantum Gravity | 3 | 2026-11-13 |
+| 1069 | Igor Khavkine | — | String Theory | 3 | 2026-07-02 |
+| 1070 | Igor R. Klebanov | — | CFT, String Theory | 3 | 2026-10-26 |
+| 1071 | Ilarion V. Melnikov | — | String Theory | 3 | 2026-09-12 |
+| 1072 | Ilmar Gahramanov | — | String Theory | 3 | 2026-12-19 |
+| 1073 | Ilya L. Shapiro | — | Quantum Gravity | 3 | 2026-08-13 |
+| 1074 | Ilya Nachevsky | — | Entanglement & Geometry | 3 | 2026-10-24 |
+| 1075 | Ioannis Soranidis | — | AdS/CFT, Quantum Gravity | 3 | 2026-06-14 |
+| 1076 | Ioseph L. Buchbinder | — | Quantum Gravity | 3 | 2026-08-13 |
+| 1077 | Irene Valenzuela | — | AdS/CFT, CFT, String Theory | 3 | 2026-08-31 |
+| 1078 | J. A. Gracey | — | CFT | 3 | 2026-07-16 |
+| 1079 | J. Balog | — | Asymptotic Symmetries | 3 | 2026-10-03 |
+| 1080 | J. E. J. Matias | — | Quantum Gravity | 3 | 2026-11-07 |
+| 1081 | J. Fernando Barbero G | — | Celestial Holography | 3 | 2026-06-28 |
+| 1082 | J. Furtado | — | Entanglement & Geometry | 3 | 2026-08-01 |
+| 1083 | J. M. Isidro | — | Geometric Gravity | 3 | 2026-05-24 |
+| 1084 | J. M. Queiruga | — | String Theory | 3 | 2026-11-22 |
+| 1085 | J. O. Cedeño | — | Geometric Gravity | 3 | 2026-08-16 |
+| 1086 | J. Rayimbaev | — | Entanglement & Geometry | 3 | 2026-10-21 |
+| 1087 | Jacky H. T. Yip | — | String Theory | 3 | 2026-06-28 |
+| 1088 | Jacob A. Litterer | — | String Theory | 3 | 2026-06-21 |
+| 1089 | Jacopo Borga | — | Quantum Gravity | 3 | 2026-12-14 |
+| 1090 | Jahed Abedi | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-11-01 |
+| 1091 | Jaime Calderon-Figueroa | — | Entanglement & Geometry | 3 | 2026-07-04 |
+| 1092 | Jakob Klein | — | Quantum Gravity | 3 | 2026-06-28 |
+| 1093 | James Inglis | — | CFT | 3 | 2026-06-21 |
+| 1094 | Jan Rosseel | — | Celestial Holography, String Theory | 3 | 2026-07-09 |
+| 1095 | Jan Troost | — | AdS/CFT, String Theory | 3 | 2026-06-26 |
+| 1096 | Jan-Niklas Herre | — | CFT | 3 | 2026-09-12 |
+| 1097 | Jana N. Guenther | — | Entanglement & Geometry | 3 | 2026-09-20 |
+| 1098 | Jaroslav Scheinpflug | — | AdS/CFT, String Theory | 3 | 2026-11-26 |
+| 1099 | Jaume Gine | — | Quantum Gravity | 3 | 2026-07-31 |
+| 1100 | Javokhir Sharipov | — | AdS/CFT | 3 | 2026-11-01 |
+| 1101 | Jay Armas | — | AdS/CFT, String Theory | 3 | 2026-11-22 |
+| 1102 | Jay Hubisz | — | AdS/CFT, CFT | 3 | 2026-09-12 |
+| 1103 | Jean Baez Cuevas | — | Entanglement & Geometry | 3 | 2026-09-12 |
+| 1104 | Jean Cazalis | — | AdS/CFT, String Theory | 3 | 2026-07-18 |
+| 1105 | Jean-Luc Lehners | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-17 |
+| 1106 | Jeff Murugan | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 3 | 2026-08-19 |
+| 1107 | Ji-Seong Chae | — | CFT | 3 | 2026-10-01 |
+| 1108 | Jia Du | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-12-18 |
+| 1109 | Jia-Hui Huang | — | Quantum Gravity | 3 | 2026-11-20 |
+| 1110 | Jia-Rui Sun | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-17 |
+| 1111 | Jian-Pin Wu | — | AdS/CFT, Geometric Gravity | 3 | 2026-08-16 |
+| 1112 | Jianming Zheng | — | CFT, String Theory | 3 | 2026-10-04 |
+| 1113 | Jianqi Sheng | — | Entanglement & Geometry | 3 | 2026-08-08 |
+| 1114 | Jiawei Heng | — | AdS/CFT, String Theory | 3 | 2026-12-20 |
+| 1115 | Jie-qiang Wu | — | AdS/CFT, Asymptotic Symmetries | 3 | 2026-12-18 |
+| 1116 | Jieming Lin | — | AdS/CFT, String Theory | 3 | 2026-09-11 |
+| 1117 | Jiliang Jing | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-08-21 |
+| 1118 | Jin Mo Bok | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-12-06 |
+| 1119 | Jin-Peng Zhuge | — | Asymptotic Symmetries | 3 | 2026-10-03 |
+| 1120 | Jinbo Yang | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-06-07 |
+| 1121 | Jing-Fei Zhang | — | AdS/CFT | 3 | 2026-09-05 |
+| 1122 | Jingshu Dai | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-10-04 |
+| 1123 | Jiswin Varghese | — | Quantum Gravity | 3 | 2026-08-14 |
+| 1124 | Jitumani Kalita | — | Quantum Gravity | 3 | 2026-09-27 |
+| 1125 | Jiří Svozilík | — | Geometric Gravity | 3 | 2026-08-16 |
+| 1126 | Joaquin Liniado | — | AdS/CFT | 3 | 2026-10-01 |
+| 1127 | Joel Karlsson | — | AdS/CFT, String Theory | 3 | 2026-06-28 |
+| 1128 | Johanna Knapp | — | String Theory | 3 | 2026-11-21 |
+| 1129 | John Ellis | — | String Theory | 3 | 2026-07-03 |
+| 1130 | Jonah Berean-Dutcher | — | Asymptotic Symmetries | 3 | 2026-12-04 |
+| 1131 | Jonas Himmel | — | AdS/CFT, CFT | 3 | 2026-06-11 |
+| 1132 | Jong Yeon Lee | — | CFT, Entanglement & Geometry | 3 | 2026-08-09 |
+| 1133 | Jorge V. Rocha | — | AdS/CFT | 3 | 2026-12-17 |
+| 1134 | Jose J. Blanco-Pillado | — | String Theory | 3 | 2026-11-22 |
+| 1135 | Joseph A. Minahan | — | String Theory | 3 | 2026-09-06 |
+| 1136 | Josu C. Aurrekoetxea | — | String Theory | 3 | 2026-11-22 |
+| 1137 | José M. M. Senovilla | — | AdS/CFT, Celestial Holography | 3 | 2026-09-03 |
+| 1138 | José Navarro-Salas | — | CFT, Celestial Holography, Quantum Gravity | 3 | 2026-11-24 |
+| 1139 | José T. Gálvez Ghersi | — | String Theory | 3 | 2026-12-06 |
+| 1140 | João G. Rosa | — | String Theory | 3 | 2026-06-21 |
+| 1141 | Juan Diego Haro | — | AdS/CFT, Geometric Gravity | 3 | 2026-07-18 |
+| 1142 | Juan Margalef-Bentabol | — | Celestial Holography | 3 | 2026-06-28 |
+| 1143 | Juan Miguel Nieto García | — | AdS/CFT, String Theory | 3 | 2026-11-28 |
+| 1144 | Jules Lamers | — | CFT | 3 | 2026-06-21 |
+| 1145 | Junya Yamagishi | — | Entanglement & Geometry | 3 | 2026-08-22 |
+| 1146 | Jusak S. Kosasih | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 3 | 2026-11-22 |
+| 1147 | Justinas Rumbutis | — | Quantum Gravity | 3 | 2026-10-25 |
+| 1148 | Jyotirmoy Bhattacharya | — | AdS/CFT, CFT | 3 | 2026-11-28 |
+| 1149 | Jéssica Gonçalves | — | AdS/CFT | 3 | 2026-12-17 |
+| 1150 | Kai Shi | — | AdS/CFT | 3 | 2026-09-20 |
+| 1151 | Kaihao Jing | — | Quantum Gravity | 3 | 2026-10-11 |
+| 1152 | Karl Jansen | — | Entanglement & Geometry, String Theory | 3 | 2026-12-20 |
+| 1153 | Kartheek Hegde | — | AdS/CFT | 3 | 2026-10-22 |
+| 1154 | Kasia Budzik | — | AdS/CFT, String Theory | 3 | 2026-11-16 |
+| 1155 | Kathrin Stoldt | — | Asymptotic Symmetries | 3 | 2026-10-22 |
+| 1156 | Katja Klobas | — | Entanglement & Geometry | 3 | 2026-06-21 |
+| 1157 | Ke Chen | — | AdS/CFT, Geometric Gravity | 3 | 2026-10-11 |
+| 1158 | Ke Ren | — | CFT | 3 | 2026-11-21 |
+| 1159 | Keiichiro Furuya | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-07-20 |
+| 1160 | Keiichiro Hattori | — | String Theory | 3 | 2026-06-26 |
+| 1161 | Keisuke Izumi | — | Entanglement & Geometry | 3 | 2026-05-24 |
+| 1162 | Keisuke Nakashi | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-10-07 |
+| 1163 | Keith A. Olive | — | String Theory | 3 | 2026-07-03 |
+| 1164 | Ken-ji Hamada | — | Quantum Gravity | 3 | 2026-08-21 |
+| 1165 | Kengo Maeda | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-11-05 |
+| 1166 | Kentaro Hori | — | String Theory | 3 | 2026-11-21 |
+| 1167 | Kevin Costello | — | AdS/CFT | 3 | 2026-10-01 |
+| 1168 | Kilian Hersent | — | Quantum Gravity | 3 | 2026-06-19 |
+| 1169 | Kiminad A. Mamo | — | AdS/CFT, String Theory | 3 | 2026-10-09 |
+| 1170 | Kimyeong Lee | — | AdS/CFT, Geometric Gravity | 3 | 2026-12-18 |
+| 1171 | Kiran Adhikari | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-01 |
+| 1172 | Kiyoon Eum | — | CFT, Geometric Gravity | 3 | 2026-08-23 |
+| 1173 | Kohei Kawabata | — | CFT | 3 | 2026-06-18 |
+| 1174 | Krishna Chand Maurya | — | AdS/CFT, CFT | 3 | 2026-06-11 |
+| 1175 | Kristina Giesel | — | Quantum Gravity | 3 | 2026-10-01 |
+| 1176 | Krzysztof Cichy | — | CFT, Entanglement & Geometry | 3 | 2026-11-26 |
+| 1177 | Kuan-Nan Lin | — | Celestial Holography, Quantum Gravity | 3 | 2026-08-15 |
+| 1178 | Kuo-Wei Huang | — | AdS/CFT, CFT | 3 | 2026-11-05 |
+| 1179 | Kuroush Allameh | — | AdS/CFT, CFT | 3 | 2026-12-13 |
+| 1180 | Kyung Kiu Kim | — | AdS/CFT, Celestial Holography, String Theory | 3 | 2026-12-20 |
+| 1181 | Lara Bohnenblust | — | Asymptotic Symmetries | 3 | 2026-10-22 |
+| 1182 | Larus Thorlacius | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 3 | 2026-06-12 |
+| 1183 | Laurentiu Rodina | — | Quantum Gravity | 3 | 2026-10-25 |
+| 1184 | Lea Mele | — | Celestial Holography | 3 | 2026-07-26 |
+| 1185 | Lecheng Ren | — | AdS/CFT, CFT, String Theory | 3 | 2026-07-26 |
+| 1186 | Leila Shahkarami | — | AdS/CFT, String Theory | 3 | 2026-07-17 |
+| 1187 | Leonard Schwarze | — | AdS/CFT, CFT | 3 | 2026-07-30 |
+| 1188 | Leonardo Chataignier | — | Geometric Gravity | 3 | 2026-09-25 |
+| 1189 | Lev Senchukov | — | Quantum Gravity, String Theory | 3 | 2026-07-03 |
+| 1190 | Li-Yun Zhang | — | AdS/CFT, String Theory | 3 | 2026-12-17 |
+| 1191 | Liam McAllister | — | String Theory | 3 | 2026-12-06 |
+| 1192 | Liang Li | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-30 |
+| 1193 | Liangyu Chen | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-12-01 |
+| 1194 | Lijing Shao | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-06-07 |
+| 1195 | Ling-Long Gao | — | AdS/CFT | 3 | 2026-09-24 |
+| 1196 | Lini Devassy | — | AdS/CFT, Geometric Gravity | 3 | 2026-09-05 |
+| 1197 | Liping Li | — | AdS/CFT | 3 | 2026-10-22 |
+| 1198 | Liu Ye | — | Entanglement & Geometry | 3 | 2026-10-11 |
+| 1199 | Liyun Hu | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-12-20 |
+| 1200 | Ljubica D. Davidović | — | String Theory | 3 | 2026-06-12 |
+| 1201 | Lorenzo Di Pietro | — | AdS/CFT, String Theory | 3 | 2026-12-14 |
+| 1202 | Lorenzo M. Procopio | — | Geometric Gravity, Quantum Gravity | 3 | 2026-07-04 |
+| 1203 | Lorenzo Magnea | — | Asymptotic Symmetries, CFT | 3 | 2026-10-04 |
+| 1204 | Lorenzo Orlando | — | AdS/CFT, Geometric Gravity | 3 | 2026-06-25 |
+| 1205 | Lorenzo Ruggeri | — | CFT | 3 | 2026-12-18 |
+| 1206 | Loïc Marsot | — | CFT, Celestial Holography | 3 | 2026-06-25 |
+| 1207 | Lu Wei | — | Entanglement & Geometry | 3 | 2026-06-19 |
+| 1208 | Luca Martucci | — | Entanglement & Geometry | 3 | 2026-06-27 |
+| 1209 | Luca Romano | — | Celestial Holography, String Theory | 3 | 2026-07-09 |
+| 1210 | Lucía Castells-Tiestos | — | AdS/CFT | 3 | 2026-12-17 |
+| 1211 | Ludovic Varrin | — | Entanglement & Geometry, Geometric Gravity, Quantum Gravity | 3 | 2026-10-30 |
+| 1212 | Luiz Carlos Garcia de Andrade | — | Quantum Gravity | 3 | 2026-08-13 |
+| 1213 | Lukas Varnhorst | — | Entanglement & Geometry | 3 | 2026-09-20 |
+| 1214 | Léa Malacher | — | Quantum Gravity | 3 | 2026-06-07 |
+| 1215 | M. A. Jaraba | — | AdS/CFT | 3 | 2026-08-20 |
+| 1216 | M. A. Rajabpour | — | CFT | 3 | 2026-09-26 |
+| 1217 | M. C. Baldiotti | — | AdS/CFT | 3 | 2026-08-20 |
+| 1218 | M. Cristina Diamantini | — | Entanglement & Geometry, String Theory | 3 | 2026-12-20 |
+| 1219 | M. M. Daryaei Goki | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-10-16 |
+| 1220 | M. Mangut | — | Geometric Gravity | 3 | 2026-09-05 |
+| 1221 | Machiko Hatsuda | — | String Theory | 3 | 2026-08-02 |
+| 1222 | Madhumita Saha | — | Entanglement & Geometry, Quantum Gravity | 3 | 2026-10-24 |
+| 1223 | Madhusudhan Raman | — | AdS/CFT, String Theory | 3 | 2026-06-19 |
+| 1224 | Mahdis Ghodrati | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity +1 | 3 | 2026-08-10 |
+| 1225 | Manan Bhatia | — | Quantum Gravity | 3 | 2026-06-12 |
+| 1226 | Manas Kulkarni | — | Entanglement & Geometry, Quantum Gravity | 3 | 2026-10-24 |
+| 1227 | Manghang Limbu | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-01 |
+| 1228 | Manki Kim | — | String Theory | 3 | 2026-12-19 |
+| 1229 | Manthos Karydas | — | Quantum Gravity | 3 | 2026-11-01 |
+| 1230 | Manuel Reichert | — | Quantum Gravity | 3 | 2026-06-20 |
+| 1231 | Manuel de León | — | Geometric Gravity | 3 | 2026-08-09 |
+| 1232 | Marc Schneider | — | Quantum Gravity | 3 | 2026-09-27 |
+| 1233 | Marcell Howard | — | Quantum Gravity | 3 | 2026-11-27 |
+| 1234 | Marcelo Oyarzo | — | AdS/CFT, String Theory | 3 | 2026-07-30 |
+| 1235 | Marco Calzà | — | Quantum Gravity | 3 | 2026-06-07 |
+| 1236 | Marco Calzá | — | Entanglement & Geometry, Quantum Gravity | 3 | 2026-06-07 |
+| 1237 | Marek Liška | — | Geometric Gravity | 3 | 2026-11-12 |
+| 1238 | Marhabo Beymamatova | — | AdS/CFT | 3 | 2026-07-18 |
+| 1239 | Maria Nocchi | — | AdS/CFT, String Theory | 3 | 2026-06-11 |
+| 1240 | Maria Rosselló-Sastre | — | Asymptotic Symmetries | 3 | 2026-12-19 |
+| 1241 | Maria Santana | — | Asymptotic Symmetries | 3 | 2026-09-12 |
+| 1242 | Mariano Cadoni | — | AdS/CFT, Geometric Gravity | 3 | 2026-06-25 |
+| 1243 | Mariano Quiros | — | AdS/CFT, CFT, String Theory | 3 | 2026-08-20 |
+| 1244 | Mario Flory | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-13 |
+| 1245 | Marios Christodoulou | — | Quantum Gravity | 3 | 2026-08-20 |
+| 1246 | Marius de Leeuw | — | AdS/CFT, String Theory | 3 | 2026-11-28 |
+| 1247 | Mark Sukaiti | — | Entanglement & Geometry | 3 | 2026-11-12 |
+| 1248 | Martin B. Plenio | — | Quantum Gravity | 3 | 2026-07-03 |
+| 1249 | Martin Beneke | — | Asymptotic Symmetries | 3 | 2026-09-12 |
+| 1250 | Martin Zeiß | — | Quantum Gravity | 3 | 2026-09-03 |
+| 1251 | Masamichi Miyaji | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 3 | 2026-11-05 |
+| 1252 | Masato Nozawa | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-10-27 |
+| 1253 | Masaya Yata | — | String Theory | 3 | 2026-08-02 |
+| 1254 | Masoud Ataei | — | CFT | 3 | 2026-07-30 |
+| 1255 | Masoumeh Tavakoli | — | AdS/CFT | 3 | 2026-11-27 |
+| 1256 | Matheus D. de Oliveira | — | Entanglement & Geometry | 3 | 2026-09-11 |
+| 1257 | Matteo Tuveri | — | Quantum Gravity | 3 | 2026-06-14 |
+| 1258 | Matthias Heinrich | — | AdS/CFT, CFT | 3 | 2026-06-11 |
+| 1259 | Mattia Serrani | — | CFT, Celestial Holography | 3 | 2026-08-02 |
+| 1260 | Matías Briceño | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-11-28 |
+| 1261 | Mauricio Romo | — | String Theory | 3 | 2026-11-21 |
+| 1262 | Max Ehrhardt | — | AdS/CFT, CFT | 3 | 2026-06-11 |
+| 1263 | Max Jackson | — | AdS/CFT, CFT, String Theory | 3 | 2026-07-26 |
+| 1264 | Maxim Grigoriev | — | AdS/CFT, CFT, Celestial Holography, String Theory | 3 | 2026-11-17 |
+| 1265 | Maxwell R. Siebersma | — | Quantum Gravity | 3 | 2026-06-07 |
+| 1266 | Md Sabir Ali | — | AdS/CFT, Geometric Gravity | 3 | 2026-11-01 |
+| 1267 | Mehdi Assanioussi | — | Quantum Gravity | 3 | 2026-09-03 |
+| 1268 | Mehdi Sadeghi | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-11-26 |
+| 1269 | Mehmet Ozkan | — | AdS/CFT, CFT, String Theory | 3 | 2026-11-14 |
+| 1270 | Mehri Rahimi | — | AdS/CFT | 3 | 2026-11-27 |
+| 1271 | Mei-Hui Xiao | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-17 |
+| 1272 | Meilin Liu | — | Quantum Gravity | 3 | 2026-07-19 |
+| 1273 | Meng Xu | — | AdS/CFT | 3 | 2026-11-21 |
+| 1274 | Meng-Long Song | — | Entanglement & Geometry | 3 | 2026-10-11 |
+| 1275 | Mengxuan Wu | — | AdS/CFT | 3 | 2026-07-19 |
+| 1276 | Michael Gutperle | — | AdS/CFT, CFT, String Theory | 3 | 2026-10-01 |
+| 1277 | Michael Lublinsky | — | AdS/CFT | 3 | 2026-06-12 |
+| 1278 | Michael M. Wolf | — | Quantum Gravity | 3 | 2026-10-04 |
+| 1279 | Michael R. R. Good | — | Celestial Holography, Quantum Gravity | 3 | 2026-08-15 |
+| 1280 | Michel Rausch de Traubenberg | — | String Theory | 3 | 2026-07-04 |
+| 1281 | Michel Stillger | — | Asymptotic Symmetries | 3 | 2026-09-12 |
+| 1282 | Michele Fossati | — | CFT, Entanglement & Geometry | 3 | 2026-07-24 |
+| 1283 | Michele Galli | — | AdS/CFT, String Theory | 3 | 2026-12-17 |
+| 1284 | Michele Giorgi | — | AdS/CFT, CFT, String Theory | 3 | 2026-09-20 |
+| 1285 | Michitaka Kohara | — | AdS/CFT, CFT, Quantum Gravity | 3 | 2026-08-06 |
+| 1286 | Miguel Correia | — | AdS/CFT, CFT | 3 | 2026-10-02 |
+| 1287 | Miguel F. Paulos | — | AdS/CFT, CFT | 3 | 2026-11-28 |
+| 1288 | Mikel López-Escondrillas | — | Geometric Gravity | 3 | 2026-09-25 |
+| 1289 | Mikhail Alfimov | — | CFT | 3 | 2026-10-22 |
+| 1290 | Mikhail Bershtein | — | CFT | 3 | 2026-07-23 |
+| 1291 | Mikhail Markov | — | AdS/CFT, CFT, Celestial Holography, String Theory | 3 | 2026-11-17 |
+| 1292 | Milena D. Davidović | — | String Theory | 3 | 2026-06-12 |
+| 1293 | Miloš D. Davidović | — | String Theory | 3 | 2026-06-12 |
+| 1294 | Min-xin Huang | — | String Theory | 3 | 2026-10-03 |
+| 1295 | Minghui Yu | — | Entanglement & Geometry, Quantum Gravity | 3 | 2026-10-09 |
+| 1296 | Mingshuai Xu | — | AdS/CFT | 3 | 2026-10-11 |
+| 1297 | Mingxuan Liu | — | AdS/CFT, CFT, Quantum Gravity | 3 | 2026-11-05 |
+| 1298 | Minkyoo Kim | — | AdS/CFT, CFT | 3 | 2026-08-26 |
+| 1299 | Mir Faizal | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-15 |
+| 1300 | Mirko Pitzalis | — | AdS/CFT, Geometric Gravity | 3 | 2026-06-25 |
+| 1301 | Miroslava Mosso Rojas | — | AdS/CFT, CFT, String Theory | 3 | 2026-10-16 |
+| 1302 | Misao Sasaki | — | Quantum Gravity | 3 | 2026-06-11 |
+| 1303 | Mo Dick Wong | — | Quantum Gravity | 3 | 2026-10-01 |
+| 1304 | Mohammad Reza Khansari | — | AdS/CFT, CFT | 3 | 2026-06-20 |
+| 1305 | Mojtaba Najafizade | — | CFT, Celestial Holography | 3 | 2026-06-20 |
+| 1306 | Monireh Emami | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-09-18 |
+| 1307 | Morris Ang | — | Quantum Gravity | 3 | 2026-11-01 |
+| 1308 | Muhammad Fitrah Alfian Rangga Sakti | — | AdS/CFT, CFT | 3 | 2026-08-06 |
+| 1309 | Muhammad Israr Aslam | — | Entanglement & Geometry | 3 | 2026-10-23 |
+| 1310 | Muhammad Yasir | — | AdS/CFT | 3 | 2026-11-21 |
+| 1311 | Muneto Nitta | — | CFT, String Theory | 3 | 2026-10-03 |
+| 1312 | Murat Kologlu | — | Quantum Gravity | 3 | 2026-11-01 |
+| 1313 | Muthusamy Rajaguru | — | AdS/CFT, String Theory | 3 | 2026-12-19 |
+| 1314 | N. C. Tsamis | — | Quantum Gravity | 3 | 2026-11-04 |
+| 1315 | Na Wang | — | Quantum Gravity | 3 | 2026-08-13 |
+| 1316 | Najibullokhon Shukurullokhon | — | Quantum Gravity | 3 | 2026-06-19 |
+| 1317 | Naman Kumar | — | Celestial Holography, Entanglement & Geometry, Quantum Gravity | 3 | 2026-05-17 |
+| 1318 | Naoki Tsukamoto | — | Entanglement & Geometry | 3 | 2026-08-27 |
+| 1319 | Nat Levine | — | CFT | 3 | 2026-11-09 |
+| 1320 | Natalie M. Paquette | — | String Theory | 3 | 2026-11-15 |
+| 1321 | Nate MacFadden | — | String Theory | 3 | 2026-12-06 |
+| 1322 | Nathan Castet | — | Asymptotic Symmetries | 3 | 2026-12-04 |
+| 1323 | Nathanaël Berestycki | — | Quantum Gravity | 3 | 2026-06-28 |
+| 1324 | Nathaniel Craig | — | Quantum Gravity | 3 | 2026-06-18 |
+| 1325 | Nava Gaddam | — | Asymptotic Symmetries, Celestial Holography, Quantum Gravity | 3 | 2026-12-03 |
+| 1326 | Nayun Jia | — | AdS/CFT | 3 | 2026-09-05 |
+| 1327 | Neha | — | Entanglement & Geometry | 3 | 2026-09-06 |
+| 1328 | Neil Lambert | — | String Theory | 3 | 2026-08-22 |
+| 1329 | Nicolas Maindiaux | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-12-20 |
+| 1330 | Nicolás Salazar | — | AdS/CFT, Geometric Gravity | 3 | 2026-11-28 |
+| 1331 | Nikita Golub | — | String Theory | 3 | 2026-12-04 |
+| 1332 | Nikita M. Shirokov | — | Entanglement & Geometry | 3 | 2026-10-24 |
+| 1333 | Nikita Sopenko | — | Entanglement & Geometry | 3 | 2026-11-06 |
+| 1334 | Niklas Beisert | — | AdS/CFT, CFT, String Theory | 3 | 2026-11-30 |
+| 1335 | Niko Jokela | — | Entanglement & Geometry | 3 | 2026-07-10 |
+| 1336 | Nikolaos Angelinos | — | Entanglement & Geometry | 3 | 2026-07-16 |
+| 1337 | Nikolay S. Akintsov | — | Quantum Gravity | 3 | 2026-07-18 |
+| 1338 | Nima Lashkari | — | CFT, Entanglement & Geometry | 3 | 2026-12-04 |
+| 1339 | Nina Holden | — | Quantum Gravity | 3 | 2026-10-10 |
+| 1340 | Nirmalya Kajuri | — | AdS/CFT, Celestial Holography, Quantum Gravity | 3 | 2026-06-11 |
+| 1341 | Nissan Itzhaki | — | String Theory | 3 | 2026-11-19 |
+| 1342 | Nitesh K. Dubey | — | AdS/CFT | 3 | 2026-06-12 |
+| 1343 | Ofek Bengyat | — | Quantum Gravity | 3 | 2026-08-20 |
+| 1344 | Ohad Mamroud | — | CFT, Entanglement & Geometry, Quantum Gravity, String Theory | 3 | 2026-12-05 |
+| 1345 | Oleg Andreev | — | String Theory | 3 | 2026-11-27 |
+| 1346 | Olivera Miskovic | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-08-02 |
+| 1347 | Olmos Tursunboyev | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-07-16 |
+| 1348 | P. B. Krishna | — | AdS/CFT, Geometric Gravity | 3 | 2026-09-05 |
+| 1349 | Pablo Basteiro | — | AdS/CFT, CFT | 3 | 2026-06-11 |
+| 1350 | Pablo Tejerina-Pérez | — | AdS/CFT | 3 | 2026-07-02 |
+| 1351 | Paola Meza | — | Entanglement & Geometry | 3 | 2026-08-20 |
+| 1352 | Parham Radpay | — | Quantum Gravity | 3 | 2026-09-26 |
+| 1353 | Partha Paul | — | AdS/CFT, CFT, Celestial Holography | 3 | 2026-08-30 |
+| 1354 | Parthasarathi Majumdar | — | Entanglement & Geometry, Geometric Gravity, Quantum Gravity | 3 | 2026-07-31 |
+| 1355 | Patricio Salgado | — | Entanglement & Geometry | 3 | 2026-08-20 |
+| 1356 | Patrick Jefferson | — | Quantum Gravity, String Theory | 3 | 2026-07-09 |
+| 1357 | Pau Solé-Vilaró | — | AdS/CFT | 3 | 2026-07-02 |
+| 1358 | Paulo José Porfírio | — | Entanglement & Geometry | 3 | 2026-10-08 |
+| 1359 | Pavel Kovtun | — | AdS/CFT, CFT, String Theory | 3 | 2026-10-23 |
+| 1360 | Pavlos Protopapas | — | AdS/CFT | 3 | 2026-07-02 |
+| 1361 | Pedro Meert | — | Quantum Gravity | 3 | 2026-08-15 |
+| 1362 | Pedro Tarancón-Álvarez | — | AdS/CFT | 3 | 2026-07-02 |
+| 1363 | Pei-Ming Ho | — | Quantum Gravity | 3 | 2026-06-21 |
+| 1364 | Pelayo V. Calzada | — | Geometric Gravity | 3 | 2026-08-02 |
+| 1365 | Pengfei Zhu | — | CFT, String Theory | 3 | 2026-10-25 |
+| 1366 | Per Kraus | — | Celestial Holography, Quantum Gravity | 3 | 2026-07-17 |
+| 1367 | Petr M. Lavrov | — | Quantum Gravity | 3 | 2026-08-13 |
+| 1368 | Petya Nedkova | — | Quantum Gravity | 3 | 2026-12-20 |
+| 1369 | Philipp Hauke | — | AdS/CFT, Quantum Gravity | 3 | 2026-11-06 |
+| 1370 | Piero Beretta | — | CFT | 3 | 2026-11-05 |
+| 1371 | Pietro Capuozzo | — | CFT | 3 | 2026-11-19 |
+| 1372 | Pietro Ferrero | — | AdS/CFT, String Theory | 3 | 2026-12-17 |
+| 1373 | Pietro Fre | — | Geometric Gravity | 3 | 2026-07-30 |
+| 1374 | Pisin Chen | — | Celestial Holography, Quantum Gravity | 3 | 2026-08-15 |
+| 1375 | Piyabut Burikham | — | AdS/CFT, CFT | 3 | 2026-08-06 |
+| 1376 | Po-Yao Chang | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 3 | 2026-06-19 |
+| 1377 | Prajit Baruah | — | CFT | 3 | 2026-09-12 |
+| 1378 | Prakriti Singh | — | AdS/CFT, CFT | 3 | 2026-09-12 |
+| 1379 | Pramod Kamal Kharel | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-07-01 |
+| 1380 | Prasant Samantray | — | CFT | 3 | 2026-08-01 |
+| 1381 | Prasanta K. Tripathy | — | CFT | 3 | 2026-09-20 |
+| 1382 | Prateek Agrawal | — | AdS/CFT | 3 | 2026-08-16 |
+| 1383 | Prateksh Dhivakar | — | AdS/CFT, CFT, Celestial Holography | 3 | 2026-08-30 |
+| 1384 | Preslav Asenov | — | AdS/CFT | 3 | 2026-08-01 |
+| 1385 | Promit Ghosal | — | Quantum Gravity | 3 | 2026-12-17 |
+| 1386 | Pronobesh Maity | — | String Theory | 3 | 2026-12-13 |
+| 1387 | Puxun Wu | — | Quantum Gravity | 3 | 2026-07-30 |
+| 1388 | Q. -L. Zhao | — | Asymptotic Symmetries | 3 | 2026-10-03 |
+| 1389 | Qi Wang | — | CFT | 3 | 2026-12-19 |
+| 1390 | Qi-Qi Liang | — | AdS/CFT, String Theory | 3 | 2026-12-17 |
+| 1391 | Qianyu Hao | — | CFT | 3 | 2026-11-26 |
+| 1392 | Qicheng Tang | — | CFT | 3 | 2026-07-03 |
+| 1393 | Qing-Hua Qin | — | Quantum Gravity | 3 | 2026-07-18 |
+| 1394 | Qiyu Liu | — | CFT | 3 | 2026-09-12 |
+| 1395 | Qiyuan Pan | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-08-21 |
+| 1396 | Quentin Bonnefoy | — | String Theory | 3 | 2026-07-04 |
+| 1397 | R. P. Woodard | — | Quantum Gravity | 3 | 2026-11-04 |
+| 1398 | R. ~C. ~Rashkov | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-10-22 |
+| 1399 | Rabia Saleem | — | Entanglement & Geometry | 3 | 2026-10-23 |
+| 1400 | Radoslav C. Rashkov | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-09-18 |
+| 1401 | Rafael A. Costa-Silva | — | AdS/CFT | 3 | 2026-11-12 |
+| 1402 | Rajesh Kumar Gupta | — | CFT | 3 | 2026-06-20 |
+| 1403 | Rakesh K Jha | — | CFT | 3 | 2026-08-01 |
+| 1404 | Ramires Nascimento da Silva | — | Entanglement & Geometry | 3 | 2026-10-08 |
+| 1405 | Ramon Torres | — | Quantum Gravity | 3 | 2026-09-24 |
+| 1406 | Rana Muhammad Zulqarnain | — | Entanglement & Geometry | 3 | 2026-08-15 |
+| 1407 | Rasim Bekir | — | Quantum Gravity | 3 | 2026-12-20 |
+| 1408 | Rathindra Nath Das | — | AdS/CFT, CFT | 3 | 2026-06-11 |
+| 1409 | Raul Aguero-Santacruz | — | Geometric Gravity, Quantum Gravity | 3 | 2026-07-04 |
+| 1410 | Raul Jimenez | — | AdS/CFT | 3 | 2026-07-02 |
+| 1411 | Remo Garattini | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 3 | 2026-09-01 |
+| 1412 | Ricardo Perez-Martinez | — | String Theory | 3 | 2026-09-27 |
+| 1413 | Riccardo Gandolfo | — | Quantum Gravity | 3 | 2026-06-18 |
+| 1414 | Riccardo Salto | — | AdS/CFT, String Theory | 3 | 2026-10-02 |
+| 1415 | Riccardo Sturani | — | Asymptotic Symmetries | 3 | 2026-09-27 |
+| 1416 | Riccardo Travaglino | — | Entanglement & Geometry | 3 | 2026-06-21 |
+| 1417 | Richard Dawid | — | String Theory | 3 | 2026-12-17 |
+| 1418 | Richard Eager | — | String Theory | 3 | 2026-11-21 |
+| 1419 | Richard R. Allen | — | Entanglement & Geometry | 3 | 2026-09-06 |
+| 1420 | Richard Van Dongen | — | AdS/CFT, CFT | 3 | 2026-06-27 |
+| 1421 | Rinkesh Panigrahi | — | AdS/CFT, Celestial Holography, Quantum Gravity | 3 | 2026-06-11 |
+| 1422 | Ritabrata Bhattacharya | — | AdS/CFT, CFT, String Theory | 3 | 2026-07-31 |
+| 1423 | Robert Mann | — | AdS/CFT, CFT | 3 | 2026-08-06 |
+| 1424 | Roberto Casadio | — | Quantum Gravity | 3 | 2026-08-15 |
+| 1425 | Robi Peschanski | — | Entanglement & Geometry | 3 | 2026-11-07 |
+| 1426 | Robie A. Hennigar | — | AdS/CFT | 3 | 2026-09-20 |
+| 1427 | Rodolfo Russo | — | CFT | 3 | 2026-06-21 |
+| 1428 | Rodrigo Schmidt Pitombo | — | AdS/CFT, String Theory | 3 | 2026-06-11 |
+| 1429 | Roldao da Rocha | — | AdS/CFT, Geometric Gravity | 3 | 2026-11-07 |
+| 1430 | Romain Ruzziconi | — | AdS/CFT, CFT, Celestial Holography, String Theory | 3 | 2026-09-26 |
+| 1431 | Romain Usciati | — | CFT | 3 | 2026-08-06 |
+| 1432 | Romuald A. Janik | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-11-07 |
+| 1433 | Ronald Reid-Edwards | — | AdS/CFT, String Theory | 3 | 2026-11-07 |
+| 1434 | Ross Dempsey | — | AdS/CFT, String Theory | 3 | 2026-12-17 |
+| 1435 | Ru-Min Wang | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-12-20 |
+| 1436 | Ruben Minasian | — | String Theory | 3 | 2026-09-12 |
+| 1437 | Ruo-Cen Wu | — | AdS/CFT | 3 | 2026-11-21 |
+| 1438 | Ryan A. Lanzetta | — | CFT | 3 | 2026-09-06 |
+| 1439 | S. Lacroix | — | CFT | 3 | 2026-10-25 |
+| 1440 | S. M. Rupf | — | Quantum Gravity | 3 | 2026-11-13 |
+| 1441 | Sabahat | — | AdS/CFT, Geometric Gravity | 3 | 2026-07-25 |
+| 1442 | Safia Taj | — | AdS/CFT | 3 | 2026-11-27 |
+| 1443 | Saheb Soroushfar | — | AdS/CFT | 3 | 2026-10-23 |
+| 1444 | Sahil Devdutt | — | Geometric Gravity | 3 | 2026-08-29 |
+| 1445 | Salah Eddine Ennadifi | — | String Theory | 3 | 2026-08-15 |
+| 1446 | Salvatore Capozziello | — | Quantum Gravity | 3 | 2026-12-20 |
+| 1447 | Sameer Murthy | — | AdS/CFT, CFT, String Theory | 3 | 2026-12-05 |
+| 1448 | Sami Viollet | — | Quantum Gravity | 3 | 2026-11-26 |
+| 1449 | Samim Akhtar | — | Asymptotic Symmetries | 3 | 2026-09-27 |
+| 1450 | Samim Ul Islam | — | AdS/CFT | 3 | 2026-12-13 |
+| 1451 | Samuel Shuman | — | Quantum Gravity | 3 | 2026-06-07 |
+| 1452 | Sanjaye Ramgoolam | — | String Theory | 3 | 2026-07-31 |
+| 1453 | Sanved Kolekar | — | AdS/CFT | 3 | 2026-06-12 |
+| 1454 | Sara Zeko | — | Celestial Holography, String Theory | 3 | 2026-07-09 |
+| 1455 | Sarah Hoback | — | AdS/CFT, CFT | 3 | 2026-07-03 |
+| 1456 | Sarbinaz Bazarbaeva | — | AdS/CFT | 3 | 2026-07-18 |
+| 1457 | Sarunas Verner | — | String Theory | 3 | 2026-07-03 |
+| 1458 | Sascha Husa | — | Asymptotic Symmetries | 3 | 2026-12-19 |
+| 1459 | Sashideep Gutti | — | CFT | 3 | 2026-08-01 |
+| 1460 | Satimbay Palvanov | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-07-16 |
+| 1461 | Savdeep Sethi | — | AdS/CFT, String Theory | 3 | 2026-10-11 |
+| 1462 | Sayan Chakrabarti | — | Entanglement & Geometry | 3 | 2026-11-13 |
+| 1463 | Sayed Farooq Ahmed Shah | — | AdS/CFT | 3 | 2026-11-27 |
+| 1464 | Saúl Pilatowsky-Cameo | — | Entanglement & Geometry | 3 | 2026-09-06 |
+| 1465 | Sebastian Dreizler | — | CFT | 3 | 2026-09-12 |
+| 1466 | Semra Gurtas Dogan | — | AdS/CFT, Geometric Gravity | 3 | 2026-11-18 |
+| 1467 | Seolhwa Kim | — | Celestial Holography, Quantum Gravity | 3 | 2026-07-17 |
+| 1468 | Sepideh Bakhoda | — | AdS/CFT, Quantum Gravity | 3 | 2026-06-14 |
+| 1469 | Sepideh Forouzi | — | CFT | 3 | 2026-07-30 |
+| 1470 | Sergei Nechaev | — | Quantum Gravity | 3 | 2026-10-04 |
+| 1471 | Sergio Alameda-Calvo | — | String Theory | 3 | 2026-11-22 |
+| 1472 | Sergio Benvenuti | — | CFT | 3 | 2026-12-20 |
+| 1473 | Sergio Cacciatori | — | AdS/CFT | 3 | 2026-10-23 |
+| 1474 | Sergio Cerezo-Roquebrún | — | CFT, Entanglement & Geometry | 3 | 2026-07-12 |
+| 1475 | Sergio Sanjurjo | — | AdS/CFT, String Theory | 3 | 2026-11-15 |
+| 1476 | Seungjoon Hyun | — | AdS/CFT, Celestial Holography, String Theory | 3 | 2026-12-20 |
+| 1477 | Shahid Qaisar | — | AdS/CFT | 3 | 2026-11-21 |
+| 1478 | Shahn Majid | — | Quantum Gravity | 3 | 2026-11-20 |
+| 1479 | Shao-Chen Ho | — | Entanglement & Geometry | 3 | 2026-05-24 |
+| 1480 | Shao-Feng Wu | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-08-20 |
+| 1481 | Shauvik Biswas | — | Entanglement & Geometry | 3 | 2026-11-13 |
+| 1482 | Shiki Yoshikawa | — | AdS/CFT, CFT | 3 | 2026-05-28 |
+| 1483 | Shin Sasaki | — | String Theory | 3 | 2026-08-02 |
+| 1484 | Shin'ichi Nojiri | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-12-08 |
+| 1485 | Shinsei Ryu | — | CFT, Quantum Gravity | 3 | 2026-11-15 |
+| 1486 | Shirshendu Ganguly | — | Quantum Gravity | 3 | 2026-10-11 |
+| 1487 | Shiyang Chen | — | AdS/CFT, CFT | 3 | 2026-09-24 |
+| 1488 | Shokhzod Jumaniyozov | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-07-16 |
+| 1489 | Shokir Tursunov | — | AdS/CFT | 3 | 2026-07-18 |
+| 1490 | Shota Saito | — | String Theory | 3 | 2026-09-03 |
+| 1491 | Shotaro Kawanago | — | String Theory | 3 | 2026-09-03 |
+| 1492 | Shreyas Punacha | — | AdS/CFT | 3 | 2026-10-22 |
+| 1493 | Shu-Heng Shao | — | Entanglement & Geometry | 3 | 2026-11-06 |
+| 1494 | Shubhashis Mallik | — | Entanglement & Geometry | 3 | 2026-09-06 |
+| 1495 | Shulan Li | — | AdS/CFT, Geometric Gravity | 3 | 2026-08-16 |
+| 1496 | Si-wen Li | — | AdS/CFT | 3 | 2026-06-27 |
+| 1497 | Sichun Sun | — | AdS/CFT, Geometric Gravity | 3 | 2026-07-25 |
+| 1498 | Sid Maibach | — | CFT | 3 | 2026-08-26 |
+| 1499 | Siddhant Tiwari | — | CFT | 3 | 2026-06-20 |
+| 1500 | Silvia Nagy | — | Celestial Holography | 3 | 2026-11-19 |
+| 1501 | Simon Beaudoin | — | String Theory | 3 | 2026-07-04 |
+| 1502 | Simon Lin | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-12-19 |
+| 1503 | Simon Schreyer | — | String Theory | 3 | 2026-12-19 |
+| 1504 | Simone D'Onofrio | — | AdS/CFT, Geometric Gravity | 3 | 2026-10-11 |
+| 1505 | Simone Giombi | — | AdS/CFT, CFT | 3 | 2026-07-24 |
+| 1506 | Simone Speziale | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-12-05 |
+| 1507 | Sinong Liu | — | String Theory | 3 | 2026-07-03 |
+| 1508 | Siyi Chen | — | CFT | 3 | 2026-12-19 |
+| 1509 | Sobhan Kazempour | — | AdS/CFT, Geometric Gravity | 3 | 2026-07-25 |
+| 1510 | Sohail | — | Entanglement & Geometry | 3 | 2026-06-19 |
+| 1511 | Soham Sen | — | Quantum Gravity | 3 | 2026-06-11 |
+| 1512 | Soonwon Choi | — | Entanglement & Geometry | 3 | 2026-09-06 |
+| 1513 | Sophie Mutzel | — | Entanglement & Geometry | 3 | 2026-09-20 |
+| 1514 | Sotirios Mygdalas | — | Quantum Gravity, String Theory | 3 | 2026-10-10 |
+| 1515 | Sotirios-Neilos Vlachos | — | Quantum Gravity | 3 | 2026-05-17 |
+| 1516 | Sourav Bhattacharya | — | Quantum Gravity | 3 | 2026-06-18 |
+| 1517 | Sourav Roychowdhury | — | AdS/CFT, String Theory | 3 | 2026-11-13 |
+| 1518 | Sourav Singha | — | AdS/CFT, CFT | 3 | 2026-11-28 |
+| 1519 | Souvik Ghose | — | Geometric Gravity | 3 | 2026-06-13 |
+| 1520 | Spencer Stubbs | — | CFT | 3 | 2026-09-24 |
+| 1521 | Sreeshma A | — | AdS/CFT, Geometric Gravity | 3 | 2026-11-01 |
+| 1522 | Sruthi A. Narayanan | — | CFT, Celestial Holography | 3 | 2026-07-04 |
+| 1523 | Stefan Hohenegger | — | Quantum Gravity | 3 | 2026-11-13 |
+| 1524 | Stefan Prohazka | — | Asymptotic Symmetries | 3 | 2026-09-03 |
+| 1525 | Stefano Carignano | — | CFT, Entanglement & Geometry | 3 | 2026-07-12 |
+| 1526 | Stefano Liberati | — | Quantum Gravity | 3 | 2026-08-15 |
+| 1527 | Stefano Lionetti | — | CFT | 3 | 2026-08-09 |
+| 1528 | Stefano Maurelli | — | AdS/CFT, String Theory | 3 | 2026-07-30 |
+| 1529 | Stefano Stocchetti | — | Quantum Gravity | 3 | 2026-07-19 |
+| 1530 | Stefanos R. Kousvos | — | CFT | 3 | 2026-11-05 |
+| 1531 | Stepan N. Andreev | — | Quantum Gravity | 3 | 2026-07-18 |
+| 1532 | Stephen D. H. Hsu | — | AdS/CFT, Quantum Gravity | 3 | 2026-08-22 |
+| 1533 | Stephon Alexander | — | Quantum Gravity | 3 | 2026-11-27 |
+| 1534 | Steven Weilong Hsia | — | AdS/CFT | 3 | 2026-12-17 |
+| 1535 | Stoytcho Yazadjiev | — | Quantum Gravity | 3 | 2026-12-20 |
+| 1536 | Stylianos A. Tsilioukas | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 3 | 2026-11-20 |
+| 1537 | Subhroneel Chakrabarti | — | AdS/CFT, String Theory | 3 | 2026-06-19 |
+| 1538 | Sucheta Majumdar | — | Celestial Holography | 3 | 2026-11-19 |
+| 1539 | Suddhasattwa Brahma | — | Entanglement & Geometry | 3 | 2026-07-04 |
+| 1540 | Sudip Ghosh | — | AdS/CFT, CFT | 3 | 2026-06-19 |
+| 1541 | Sudipta Dutta | — | AdS/CFT, CFT, Celestial Holography | 3 | 2026-06-27 |
+| 1542 | Sunil Kumar Sake | — | AdS/CFT, CFT | 3 | 2026-12-13 |
+| 1543 | Supakchai Ponglertsakul | — | AdS/CFT, Geometric Gravity | 3 | 2026-08-23 |
+| 1544 | Suresh Govindarajan | — | CFT | 3 | 2026-09-20 |
+| 1545 | Susana F. Huelga | — | Quantum Gravity | 3 | 2026-07-03 |
+| 1546 | Sushant G. Ghosh | — | Quantum Gravity | 3 | 2026-06-13 |
+| 1547 | Suvendu Giri | — | AdS/CFT, String Theory | 3 | 2026-12-07 |
+| 1548 | Sven Höfling | — | AdS/CFT, CFT | 3 | 2026-06-11 |
+| 1549 | Sébastien Reymond | — | AdS/CFT, String Theory | 3 | 2026-06-28 |
+| 1550 | T. L. Campos | — | AdS/CFT | 3 | 2026-08-20 |
+| 1551 | T. P. Shestakova | — | Quantum Gravity | 3 | 2026-07-25 |
+| 1552 | T. Pedroni | — | CFT | 3 | 2026-10-25 |
+| 1553 | T. Thiemann | — | Quantum Gravity | 3 | 2026-06-26 |
+| 1554 | Taehyeon Song | — | AdS/CFT, Celestial Holography, String Theory | 3 | 2026-12-20 |
+| 1555 | Takashi Okamura | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-11-05 |
+| 1556 | Tanay Pathak | — | Entanglement & Geometry | 3 | 2026-08-13 |
+| 1557 | Tanmoy Paul | — | AdS/CFT, Geometric Gravity | 3 | 2026-10-11 |
+| 1558 | Tanmoy Sengupta | — | CFT | 3 | 2026-11-06 |
+| 1559 | Tapas K. Das | — | Geometric Gravity | 3 | 2026-06-13 |
+| 1560 | Tatjana Vukašinac | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-08-02 |
+| 1561 | Thomas M. Sangy | — | Quantum Gravity | 3 | 2026-08-13 |
+| 1562 | Thomas Tappeiner | — | Quantum Gravity | 3 | 2026-08-08 |
+| 1563 | Tian Lan | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-10-09 |
+| 1564 | Tian-Shun Chen | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-08-20 |
+| 1565 | Tianhao Wu | — | AdS/CFT, CFT, String Theory | 3 | 2026-08-16 |
+| 1566 | Tien Hsieh | — | Entanglement & Geometry | 3 | 2026-05-24 |
+| 1567 | Tim Eckert | — | Asymptotic Symmetries, Quantum Gravity | 3 | 2026-10-24 |
+| 1568 | Tim Schuhmann | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-13 |
+| 1569 | Titus K. Mathew | — | AdS/CFT, Geometric Gravity | 3 | 2026-09-05 |
+| 1570 | Tobias Hansen | — | AdS/CFT, CFT, String Theory | 3 | 2026-12-07 |
+| 1571 | Tobias Huber-Loyola | — | AdS/CFT, CFT | 3 | 2026-06-11 |
+| 1572 | Tobias Rindlisbacher | — | Entanglement & Geometry | 3 | 2026-07-10 |
+| 1573 | Toby Cubitt | — | Quantum Gravity | 3 | 2026-10-04 |
+| 1574 | Tom A. W. Wolterink | — | AdS/CFT, CFT | 3 | 2026-06-11 |
+| 1575 | Tomaž Prosen | — | Entanglement & Geometry | 3 | 2026-08-13 |
+| 1576 | Tommaso Bambagiotti | — | Quantum Gravity | 3 | 2026-08-15 |
+| 1577 | Tommaso Canneti | — | AdS/CFT | 3 | 2026-08-28 |
+| 1578 | Tomotaka Kuwahara | — | Entanglement & Geometry | 3 | 2026-11-22 |
+| 1579 | Torsten V. Zache | — | Quantum Gravity | 3 | 2026-11-07 |
+| 1580 | Trakshu Sharma | — | AdS/CFT, CFT | 3 | 2026-06-19 |
+| 1581 | Trinidad B. Lantaño | — | Quantum Gravity | 3 | 2026-07-03 |
+| 1582 | Tristan Hübsch | — | Quantum Gravity, String Theory | 3 | 2026-10-16 |
+| 1583 | Troels Harmark | — | AdS/CFT, CFT, String Theory | 3 | 2026-12-04 |
+| 1584 | Tsanimir Angelov | — | Quantum Gravity | 3 | 2026-12-20 |
+| 1585 | Tsuyoshi Okubo | — | Entanglement & Geometry | 3 | 2026-11-13 |
+| 1586 | Tuhin Chatterjee | — | Quantum Gravity | 3 | 2026-06-11 |
+| 1587 | Tursunali Xamidov | — | AdS/CFT | 3 | 2026-11-01 |
+| 1588 | Tushar Waghmare | — | Quantum Gravity | 3 | 2026-09-20 |
+| 1589 | U. K. Khidirov | — | Entanglement & Geometry | 3 | 2026-08-23 |
+| 1590 | Ugo Moschella | — | AdS/CFT | 3 | 2026-10-23 |
+| 1591 | Ulf Danielsson | — | AdS/CFT, String Theory | 3 | 2026-12-07 |
+| 1592 | Ulf Leonhardt | — | Geometric Gravity, Quantum Gravity | 3 | 2026-07-04 |
+| 1593 | Umair Anwar | — | Quantum Gravity | 3 | 2026-08-20 |
+| 1594 | Uri Peleg | — | String Theory | 3 | 2026-11-19 |
+| 1595 | Urs Schreiber | — | String Theory | 3 | 2026-12-04 |
+| 1596 | V. F. C. Belo | — | Quantum Gravity | 3 | 2026-11-13 |
+| 1597 | V. S. Khiteev | — | AdS/CFT, CFT | 3 | 2026-09-27 |
+| 1598 | Valery E. Lyubovitskij | — | AdS/CFT | 3 | 2026-10-02 |
+| 1599 | Valle Varo | — | Celestial Holography | 3 | 2026-06-28 |
+| 1600 | Vania Vellucci | — | Geometric Gravity | 3 | 2026-06-26 |
+| 1601 | Vazha Loladze | — | AdS/CFT | 3 | 2026-08-16 |
+| 1602 | Venkatesa Chandrasekaran | — | Quantum Gravity | 3 | 2026-06-07 |
+| 1603 | Victor Ginsburg | — | Quantum Gravity | 3 | 2026-10-11 |
+| 1604 | Victor Gorbenko | — | AdS/CFT, String Theory | 3 | 2026-11-01 |
+| 1605 | Victor Saulquin | — | String Theory | 3 | 2026-07-04 |
+| 1606 | Viktor Mirjanić | — | String Theory | 3 | 2026-06-28 |
+| 1607 | Vincent Lahoche | — | Quantum Gravity | 3 | 2026-09-26 |
+| 1608 | Vincent Menet | — | AdS/CFT, String Theory | 3 | 2026-12-07 |
+| 1609 | Vincenzo Branchina | — | Quantum Gravity | 3 | 2026-06-18 |
+| 1610 | Vishal Gayari | — | AdS/CFT, CFT, Quantum Gravity | 3 | 2026-07-26 |
+| 1611 | Vitalii Vertogradov | — | Entanglement & Geometry | 3 | 2026-09-12 |
+| 1612 | Vladimir Juričić | — | Entanglement & Geometry | 3 | 2026-08-15 |
+| 1613 | Vladimir Narovlansky | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-09-27 |
+| 1614 | Volodymyr Takhistov | — | Quantum Gravity | 3 | 2026-06-11 |
+| 1615 | Vyshnav Mohan | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity | 3 | 2026-06-12 |
+| 1616 | Waheed A. Dar | — | AdS/CFT, Celestial Holography, Quantum Gravity | 3 | 2026-06-11 |
+| 1617 | Wei-Hsiang Shao | — | Quantum Gravity | 3 | 2026-06-21 |
+| 1618 | Weike Deng | — | AdS/CFT, Entanglement & Geometry | 3 | 2026-09-03 |
+| 1619 | Weizhen Jia | — | AdS/CFT, Asymptotic Symmetries | 3 | 2026-12-18 |
+| 1620 | Wen-Xiang Chen | — | Geometric Gravity | 3 | 2026-11-08 |
+| 1621 | Wen-Zheng Chen | — | AdS/CFT, Geometric Gravity | 3 | 2026-08-16 |
+| 1622 | Wendelin Werner | — | CFT, Quantum Gravity | 3 | 2026-10-25 |
+| 1623 | Wenni Zheng | — | AdS/CFT, Geometric Gravity | 3 | 2026-12-18 |
+| 1624 | Wentao Cui | — | AdS/CFT, Quantum Gravity | 3 | 2026-07-18 |
+| 1625 | Wenxing Cheng | — | AdS/CFT | 3 | 2026-06-18 |
+| 1626 | Wijnand Steneker | — | Celestial Holography | 3 | 2026-07-02 |
+| 1627 | Wilfried Buchmuller | — | AdS/CFT, Quantum Gravity | 3 | 2026-10-11 |
+| 1628 | William Ballik | — | AdS/CFT, Geometric Gravity | 3 | 2026-07-02 |
+| 1629 | Wioletta Ruszel | — | CFT | 3 | 2026-09-12 |
+| 1630 | Xavier Calmet | — | AdS/CFT, Quantum Gravity | 3 | 2026-08-22 |
+| 1631 | Xi-Yang Ran | — | AdS/CFT, CFT | 3 | 2026-06-11 |
+| 1632 | Xiancong Luo | — | Entanglement & Geometry | 3 | 2026-07-04 |
+| 1633 | Xiangwen Guan | — | AdS/CFT, String Theory | 3 | 2026-06-28 |
+| 1634 | Xiankai Pang | — | Quantum Gravity | 3 | 2026-10-16 |
+| 1635 | Xiao-Han Ma | — | Quantum Gravity | 3 | 2026-06-11 |
+| 1636 | Xiao-Kan Guo | — | Quantum Gravity | 3 | 2026-10-16 |
+| 1637 | Xiaowei Li | — | AdS/CFT | 3 | 2026-07-19 |
+| 1638 | Xin Gao | — | String Theory | 3 | 2026-11-20 |
+| 1639 | Xin Zhang | — | AdS/CFT | 3 | 2026-09-05 |
+| 1640 | Xin Zhao | — | Entanglement & Geometry | 3 | 2026-07-09 |
+| 1641 | Xin-Chen He | — | Quantum Gravity | 3 | 2026-06-11 |
+| 1642 | Xin-Hao Zhou | — | CFT, Celestial Holography | 3 | 2026-06-07 |
+| 1643 | Xing-Kun Zhang | — | Entanglement & Geometry | 3 | 2026-07-09 |
+| 1644 | Xinwu Liu | — | AdS/CFT | 3 | 2026-10-22 |
+| 1645 | Xu Cao | — | String Theory | 3 | 2026-11-20 |
+| 1646 | Xuao Zhang | — | AdS/CFT, CFT, Quantum Gravity, String Theory | 3 | 2026-11-30 |
+| 1647 | Xue-Ke Song | — | Entanglement & Geometry | 3 | 2026-10-11 |
+| 1648 | Xueda Wen | — | CFT | 3 | 2026-07-03 |
+| 1649 | Xuefeng Zhao | — | Geometric Gravity | 3 | 2026-08-09 |
+| 1650 | Y. Gomez-Leyton | — | Entanglement & Geometry | 3 | 2026-09-12 |
+| 1651 | Ya-Peng Hu | — | Entanglement & Geometry | 3 | 2026-07-09 |
+| 1652 | Yacine Ikhlef | — | CFT, Entanglement & Geometry | 3 | 2026-12-18 |
+| 1653 | Yan Liu | — | AdS/CFT | 3 | 2026-09-24 |
+| 1654 | Yan-qing Zhao | — | AdS/CFT | 3 | 2026-06-27 |
+| 1655 | Yang Wang | — | AdS/CFT, CFT | 3 | 2026-09-24 |
+| 1656 | Yang Zhao | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-08-13 |
+| 1657 | Yannick Mvondo-She | — | AdS/CFT, CFT | 3 | 2026-06-18 |
+| 1658 | Yassine Sekhmani | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-07-16 |
+| 1659 | Yasuaki Hikida | — | AdS/CFT, CFT, Quantum Gravity | 3 | 2026-10-25 |
+| 1660 | Yasusada Nambu | — | Celestial Holography, Quantum Gravity | 3 | 2026-08-15 |
+| 1661 | Yen Chin Ong | — | Entanglement & Geometry, Geometric Gravity, Quantum Gravity | 3 | 2026-11-03 |
+| 1662 | Yi Tian | — | Quantum Gravity | 3 | 2026-06-12 |
+| 1663 | Yi-An Yao | — | CFT | 3 | 2026-05-28 |
+| 1664 | Yi-Xiao Tao | — | AdS/CFT, String Theory | 3 | 2026-06-11 |
+| 1665 | Yidan Zhang | — | Entanglement & Geometry | 3 | 2026-06-28 |
+| 1666 | Yiming Chen | — | AdS/CFT | 3 | 2026-07-18 |
+| 1667 | Yiwei Zhong | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-11-26 |
+| 1668 | Yo-Chung Ko | — | Entanglement & Geometry | 3 | 2026-05-24 |
+| 1669 | Yong Zhang | — | CFT, String Theory | 3 | 2026-10-25 |
+| 1670 | Yu Wang | — | Quantum Gravity | 3 | 2026-07-19 |
+| 1671 | Yu-Ping An | — | AdS/CFT | 3 | 2026-10-02 |
+| 1672 | Yu-Sen An | — | Entanglement & Geometry | 3 | 2026-07-09 |
+| 1673 | Yu-Xuan Wei | — | CFT, Celestial Holography | 3 | 2026-06-07 |
+| 1674 | Yu-tin Huang | — | Asymptotic Symmetries | 3 | 2026-09-12 |
+| 1675 | Yuber F. Perez-Gonzalez | — | Quantum Gravity | 3 | 2026-06-07 |
+| 1676 | Yun-Long Zhang | — | AdS/CFT | 3 | 2026-11-21 |
+| 1677 | Yun-Ze Li | — | CFT | 3 | 2026-08-09 |
+| 1678 | Yunfeng Jiang | — | CFT | 3 | 2026-06-21 |
+| 1679 | Yusuke Makita | — | Entanglement & Geometry | 3 | 2026-05-24 |
+| 1680 | Yutaka Yoshida | — | AdS/CFT, CFT | 3 | 2026-09-18 |
+| 1681 | Yuxiao Xie | — | CFT | 3 | 2026-10-18 |
+| 1682 | Zakariae Ennadifi | — | String Theory | 3 | 2026-08-15 |
+| 1683 | Zan Cao | — | Entanglement & Geometry | 3 | 2026-10-11 |
+| 1684 | Ze-Xuan Xiong | — | Asymptotic Symmetries | 3 | 2026-08-22 |
+| 1685 | Zejun Liu | — | CFT, Entanglement & Geometry | 3 | 2026-08-09 |
+| 1686 | Zekun Qian | — | AdS/CFT | 3 | 2026-11-27 |
+| 1687 | Zhan-Feng Mai | — | Entanglement & Geometry, Geometric Gravity | 3 | 2026-06-07 |
+| 1688 | Zhang-Yu Nie | — | AdS/CFT | 3 | 2026-09-05 |
+| 1689 | Zhaoyu Wang | — | Entanglement & Geometry | 3 | 2026-06-28 |
+| 1690 | Zhe Feng | — | AdS/CFT, Asymptotic Symmetries | 3 | 2026-12-18 |
+| 1691 | Zhengcheng Gu | — | AdS/CFT, CFT, Entanglement & Geometry | 3 | 2026-10-09 |
+| 1692 | Zhengping Gui | — | CFT | 3 | 2026-08-08 |
+| 1693 | Zhengyan Darius Shi | — | CFT | 3 | 2026-08-30 |
+| 1694 | Zhengye Zhou | — | Quantum Gravity | 3 | 2026-12-17 |
+| 1695 | Zhengyuan Du | — | AdS/CFT | 3 | 2026-09-24 |
+| 1696 | Zhi-Fu Gao | — | Quantum Gravity | 3 | 2026-08-13 |
+| 1697 | Zhihan Liu | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-08-06 |
+| 1698 | Zhou-Jian Cao | — | Quantum Gravity | 3 | 2026-08-13 |
+| 1699 | Zi-Hao Li | — | AdS/CFT | 3 | 2026-09-18 |
+| 1700 | Zi-Qiang Zhao | — | AdS/CFT | 3 | 2026-09-05 |
+| 1701 | Zi-Yang Li | — | Quantum Gravity | 3 | 2026-11-20 |
+| 1702 | Zi-qiang Zhang | — | AdS/CFT | 3 | 2026-06-18 |
+| 1703 | Zijian Liu | — | CFT, Celestial Holography | 3 | 2026-06-21 |
+| 1704 | Zishuo Zhao | — | AdS/CFT | 3 | 2026-09-26 |
+| 1705 | Ziyi Li | — | AdS/CFT, String Theory | 3 | 2026-10-16 |
+| 1706 | Ziyu Dong | — | Quantum Gravity | 3 | 2026-11-13 |
+| 1707 | Zong-Zhe Du | — | AdS/CFT, CFT | 3 | 2026-10-09 |
+| 1708 | Zongrui Yang | — | Quantum Gravity | 3 | 2026-12-17 |
+| 1709 | Zoujian Cao | — | AdS/CFT | 3 | 2026-11-21 |
+| 1710 | Éanna É. Flanagan | — | Asymptotic Symmetries, Celestial Holography | 3 | 2026-08-06 |
+| 1711 | Časlav Brukner | — | Quantum Gravity | 3 | 2026-08-20 |
+| 1712 | A Addazi | — | AdS/CFT, Quantum Gravity | 2 | 2026-12-09 |
+| 1713 | A. A. Araújo Filho | — | Geometric Gravity | 2 | 2026-07-02 |
+| 1714 | A. Alexandrov | — | CFT | 2 | 2026-08-12 |
+| 1715 | A. Bhadra | — | Quantum Gravity | 2 | 2026-07-01 |
+| 1716 | A. Chakraborty | — | Geometric Gravity | 2 | 2026-07-18 |
+| 1717 | A. Codello | — | CFT | 2 | 2026-12-11 |
+| 1718 | A. Errehymy | — | Entanglement & Geometry | 2 | 2026-10-21 |
+| 1719 | A. Errehymy G. Yergaliyeva | — | Entanglement & Geometry | 2 | 2026-10-21 |
+| 1720 | A. Faraggi | — | AdS/CFT | 2 | 2026-07-18 |
+| 1721 | A. Khaleghi Ardabili | — | Quantum Gravity | 2 | 2026-07-31 |
+| 1722 | A. López-Hormazábal | — | Entanglement & Geometry | 2 | 2026-10-29 |
+| 1723 | A. Ramesh Chandra | — | CFT, Entanglement & Geometry, String Theory | 2 | 2026-11-21 |
+| 1724 | A. Restuccia | — | String Theory | 2 | 2026-07-11 |
+| 1725 | A. Stratoudakis | — | AdS/CFT, CFT | 2 | 2026-07-02 |
+| 1726 | Aalok Misra | — | AdS/CFT, String Theory | 2 | 2026-08-29 |
+| 1727 | Aaron G. Markowitz | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1728 | Aashish A. Clerk | — | CFT | 2 | 2026-09-10 |
+| 1729 | Abdel Pérez-Lorenzana | — | Quantum Gravity | 2 | 2026-09-24 |
+| 1730 | Abdelmalek Bouzenada | — | Quantum Gravity | 2 | 2026-05-27 |
+| 1731 | Abhay Ashtekar | — | Quantum Gravity | 2 | 2026-12-09 |
+| 1732 | Abhinav Jaguri | — | Entanglement & Geometry | 2 | 2026-12-09 |
+| 1733 | Abhishek Rout | — | Quantum Gravity, String Theory | 2 | 2026-08-27 |
+| 1734 | Able Martinez | — | Asymptotic Symmetries | 2 | 2026-10-01 |
+| 1735 | Achilleas Gitsis | — | String Theory | 2 | 2026-07-09 |
+| 1736 | Achilleas Passias | — | AdS/CFT, String Theory | 2 | 2026-10-22 |
+| 1737 | Achilleas V. Koukas | — | AdS/CFT, Celestial Holography | 2 | 2026-10-24 |
+| 1738 | Adam Kmec | — | AdS/CFT, CFT | 2 | 2026-09-26 |
+| 1739 | Adar Sharon | — | AdS/CFT, CFT | 2 | 2026-11-12 |
+| 1740 | Adarsh Sudhakar | — | CFT | 2 | 2026-10-10 |
+| 1741 | Adi Armoni | — | AdS/CFT, String Theory | 2 | 2026-07-09 |
+| 1742 | Adithya A Rao | — | CFT | 2 | 2026-08-21 |
+| 1743 | Aditi V. Chandra | — | CFT, String Theory | 2 | 2026-07-18 |
+| 1744 | Adolfo Cisterna | — | AdS/CFT | 2 | 2026-12-11 |
+| 1745 | Adrian Lupascu | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1746 | Adriano Chialastri | — | Entanglement & Geometry | 2 | 2026-05-28 |
+| 1747 | Agnaldo A. da Silva | — | String Theory | 2 | 2026-08-26 |
+| 1748 | Agus Purwanto | — | Entanglement & Geometry | 2 | 2026-05-28 |
+| 1749 | Agya Sewara Alam | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1750 | Ahmad Moradpouri | — | CFT, String Theory | 2 | 2026-07-01 |
+| 1751 | Ahmet Cem Erdoğan | — | Geometric Gravity | 2 | 2026-09-10 |
+| 1752 | Ai-chen Li | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-09-11 |
+| 1753 | Aidan Etterer | — | CFT | 2 | 2026-12-19 |
+| 1754 | Akashdeep Roy | — | AdS/CFT, CFT | 2 | 2026-09-30 |
+| 1755 | Akihiro Sei | — | AdS/CFT, CFT, String Theory | 2 | 2026-12-04 |
+| 1756 | Alan Rios Fukelman | — | Entanglement & Geometry | 2 | 2026-11-12 |
+| 1757 | Alba Grassi | — | AdS/CFT, CFT | 2 | 2026-10-30 |
+| 1758 | Albert Roura | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1759 | Albert Schwarz | — | Geometric Gravity | 2 | 2026-07-22 |
+| 1760 | Alberto Castellano | — | String Theory | 2 | 2026-12-05 |
+| 1761 | Alberto Zaffaroni | — | AdS/CFT, CFT | 2 | 2026-10-08 |
+| 1762 | Aldo Riello | — | Celestial Holography | 2 | 2026-12-09 |
+| 1763 | Alejandro Rueda | — | Geometric Gravity | 2 | 2026-07-15 |
+| 1764 | Alessandra Gnecchi | — | CFT | 2 | 2026-09-03 |
+| 1765 | Alessandro Pesci | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1766 | Alessio Miscioscia | — | CFT | 2 | 2026-07-30 |
+| 1767 | Alex Goodenbour | — | AdS/CFT, CFT | 2 | 2026-09-26 |
+| 1768 | Alex Vañó-Viñuales | — | Celestial Holography, String Theory | 2 | 2026-11-26 |
+| 1769 | Alexander Frenkel | — | Entanglement & Geometry, Quantum Gravity, String Theory | 2 | 2026-10-01 |
+| 1770 | Alexander Jahn | — | Quantum Gravity | 2 | 2026-08-13 |
+| 1771 | Alexander Sandhu | — | Geometric Gravity | 2 | 2026-12-12 |
+| 1772 | Alexander Stewart | — | Quantum Gravity | 2 | 2026-07-25 |
+| 1773 | Alexandre Homrich | — | CFT | 2 | 2026-11-27 |
+| 1774 | Alexandros Siderakis | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-04 |
+| 1775 | Alexandros Zarafonitis | — | AdS/CFT, String Theory | 2 | 2026-11-12 |
+| 1776 | Alexandru Dima | — | Geometric Gravity, String Theory | 2 | 2026-12-11 |
+| 1777 | Alexandru Lupsasca | — | AdS/CFT, Asymptotic Symmetries, String Theory | 2 | 2026-08-28 |
+| 1778 | Alfio M. Bonanno | — | Quantum Gravity | 2 | 2026-10-22 |
+| 1779 | Ali Mohammadpour | — | Quantum Gravity | 2 | 2026-06-13 |
+| 1780 | Ali Riahinia | — | Quantum Gravity | 2 | 2026-12-03 |
+| 1781 | Alireza Maleki | — | Quantum Gravity | 2 | 2026-08-29 |
+| 1782 | Aliv Sahoo | — | Quantum Gravity | 2 | 2026-11-12 |
+| 1783 | Allan R. P. Moreira | — | Quantum Gravity | 2 | 2026-05-27 |
+| 1784 | Alonso Perez-Lona | — | AdS/CFT | 2 | 2026-06-06 |
+| 1785 | Alvaro Herráez | — | String Theory | 2 | 2026-09-03 |
+| 1786 | Amartya Saha | — | Celestial Holography | 2 | 2026-09-10 |
+| 1787 | Amaury Lhoste | — | CFT | 2 | 2026-09-24 |
+| 1788 | Ameya Kadhe | — | Asymptotic Symmetries | 2 | 2026-11-14 |
+| 1789 | Amilcar R. Queiroz | — | Geometric Gravity | 2 | 2026-07-02 |
+| 1790 | Amilson R. Fritsch | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-04 |
+| 1791 | Amit Giveon | — | AdS/CFT, CFT | 2 | 2026-09-12 |
+| 1792 | Amit Sever | — | String Theory | 2 | 2026-07-04 |
+| 1793 | Amit Vikram | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-18 |
+| 1794 | Ana-Maria Raclariu | — | Asymptotic Symmetries | 2 | 2026-10-29 |
+| 1795 | Anamaría Font | — | CFT | 2 | 2026-11-21 |
+| 1796 | Anatoly Konechny | — | CFT | 2 | 2026-10-24 |
+| 1797 | Anders Wallberg | — | AdS/CFT, String Theory | 2 | 2026-10-23 |
+| 1798 | Andre Kornell | — | Quantum Gravity | 2 | 2026-09-04 |
+| 1799 | Andrea Bulgarelli | — | Entanglement & Geometry | 2 | 2026-05-28 |
+| 1800 | Andrea Cipriani | — | Asymptotic Symmetries | 2 | 2026-12-04 |
+| 1801 | Andrea Mondino | — | AdS/CFT | 2 | 2026-12-19 |
+| 1802 | Andrea P. Sanna | — | Quantum Gravity | 2 | 2026-10-30 |
+| 1803 | Andrea Puhm | — | Asymptotic Symmetries | 2 | 2026-11-14 |
+| 1804 | Andreas Gleis | — | CFT | 2 | 2026-08-15 |
+| 1805 | Andreas Gustavsson | — | AdS/CFT, CFT | 2 | 2026-08-07 |
+| 1806 | Andreas Helset | — | Asymptotic Symmetries | 2 | 2026-08-01 |
+| 1807 | Andrei Katsevich | — | CFT | 2 | 2026-09-12 |
+| 1808 | Andrei O. Starinets | — | AdS/CFT | 2 | 2026-12-17 |
+| 1809 | Andrew Burbanks | — | Quantum Gravity | 2 | 2026-07-24 |
+| 1810 | Andrew Geraci | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1811 | Andrew Laeuger | — | Asymptotic Symmetries | 2 | 2026-09-19 |
+| 1812 | Andrew Lucas | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-18 |
+| 1813 | Andrés Collinucci | — | String Theory | 2 | 2026-07-09 |
+| 1814 | Angelo Bassi | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1815 | Anik Rudra | — | AdS/CFT, CFT | 2 | 2026-08-26 |
+| 1816 | Aninda Sinha | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1817 | Anirban Roy Chowdhury | — | Quantum Gravity | 2 | 2026-07-08 |
+| 1818 | Anna Chiara Rescigno | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1819 | Anna Cusenza | — | String Theory | 2 | 2026-12-05 |
+| 1820 | Anom Trenggana | — | Quantum Gravity | 2 | 2026-06-13 |
+| 1821 | Anouchah Latifi | — | AdS/CFT | 2 | 2026-07-10 |
+| 1822 | Anson Hook | — | String Theory | 2 | 2026-09-12 |
+| 1823 | Antal Jevicki | — | AdS/CFT | 2 | 2026-07-08 |
+| 1824 | Antoine Rignon-Bret | — | Celestial Holography | 2 | 2026-12-05 |
+| 1825 | Antoine Soulas | — | Quantum Gravity | 2 | 2026-09-05 |
+| 1826 | Anton Nedelin | — | AdS/CFT, String Theory | 2 | 2026-12-05 |
+| 1827 | Antonino Flachi | — | Quantum Gravity | 2 | 2026-07-01 |
+| 1828 | Antonino Marcianò | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1829 | Antonio De Felice | — | Asymptotic Symmetries | 2 | 2026-12-05 |
+| 1830 | Antonio Del Prete | — | Quantum Gravity | 2 | 2026-12-05 |
+| 1831 | Antonio F. Rotundo | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-09-05 |
+| 1832 | Antonio M. García-García | — | Quantum Gravity | 2 | 2026-07-04 |
+| 1833 | Antony Wendels | — | String Theory | 2 | 2026-10-01 |
+| 1834 | Apriadi Salim Adam | — | Entanglement & Geometry | 2 | 2026-05-28 |
+| 1835 | Ar Rohim | — | Entanglement & Geometry | 2 | 2026-05-28 |
+| 1836 | Arash Alipour Shahmiri | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-09-10 |
+| 1837 | Archana Maji | — | Quantum Gravity, String Theory | 2 | 2026-10-16 |
+| 1838 | Arda Hasar | — | String Theory | 2 | 2026-08-21 |
+| 1839 | Arhum Ansari | — | AdS/CFT, Asymptotic Symmetries | 2 | 2026-06-06 |
+| 1840 | Arif Er | — | String Theory | 2 | 2026-12-05 |
+| 1841 | Arindam Bhattacharya | — | CFT | 2 | 2026-09-26 |
+| 1842 | Arista Romadani | — | Entanglement & Geometry | 2 | 2026-05-28 |
+| 1843 | Aritra Banerjee | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-06-06 |
+| 1844 | Arián Gorza | — | Entanglement & Geometry | 2 | 2026-07-31 |
+| 1845 | Armin Ghazi | — | CFT, String Theory | 2 | 2026-07-01 |
+| 1846 | Arnab Kundu | — | AdS/CFT, CFT | 2 | 2026-08-01 |
+| 1847 | Arpita Jana | — | Geometric Gravity | 2 | 2026-09-03 |
+| 1848 | Arsam Najafian | — | AdS/CFT, String Theory | 2 | 2026-11-05 |
+| 1849 | Arvin Shahbazi-Moghaddam | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-09-12 |
+| 1850 | Arwa Alabbasi | — | String Theory | 2 | 2026-10-03 |
+| 1851 | Asad Fayiz | — | String Theory | 2 | 2026-11-26 |
+| 1852 | Ashish Khanal | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-07-01 |
+| 1853 | Ashish Rayal | — | Entanglement & Geometry | 2 | 2026-12-09 |
+| 1854 | Astha Kakkar | — | AdS/CFT, CFT | 2 | 2026-10-16 |
+| 1855 | Aswini Bala | — | CFT | 2 | 2026-08-21 |
+| 1856 | Athanasios G. Tzikas | — | Entanglement & Geometry | 2 | 2026-08-20 |
+| 1857 | Atul Sharma | — | AdS/CFT, String Theory | 2 | 2026-10-16 |
+| 1858 | Augustine Larweh Mahu | — | AdS/CFT, CFT | 2 | 2026-08-26 |
+| 1859 | Aurélien Dersy | — | CFT | 2 | 2026-09-26 |
+| 1860 | Avi Wadhwa | — | AdS/CFT, CFT | 2 | 2026-10-16 |
+| 1861 | Avik Chakraborty | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-12-12 |
+| 1862 | Avinandan Mondal | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-08-01 |
+| 1863 | Ayan Mukhopadhyay | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-12-12 |
+| 1864 | Ayush Bidlan | — | AdS/CFT, Asymptotic Symmetries, Geometric Gravity, Quantum Gravity | 2 | 2026-06-24 |
+| 1865 | B. Bose | — | Quantum Gravity | 2 | 2026-09-17 |
+| 1866 | B. Yesilyurt | — | Quantum Gravity | 2 | 2026-11-04 |
+| 1867 | Badis Labbedi | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-12-04 |
+| 1868 | Baijun Zeng | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-09-17 |
+| 1869 | Baishali Roy | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-11-21 |
+| 1870 | Baptiste Royer | — | Entanglement & Geometry | 2 | 2026-05-30 |
+| 1871 | Barry C. Sanders | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1872 | Barton Zwiebach | — | CFT, String Theory | 2 | 2026-08-14 |
+| 1873 | Bas Hensen | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1874 | Beat Nairz | — | AdS/CFT, String Theory | 2 | 2026-11-21 |
+| 1875 | Beatriz Elizaga Navascués | — | Quantum Gravity | 2 | 2026-12-09 |
+| 1876 | Bekir Can Lütfüoğlu | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-06-09 |
+| 1877 | Ben Heidenreich | — | String Theory | 2 | 2026-07-16 |
+| 1878 | Benjamin Koch | — | Quantum Gravity | 2 | 2026-12-03 |
+| 1879 | Benjamin Mellado | — | AdS/CFT | 2 | 2026-11-27 |
+| 1880 | Benjamin Moy | — | CFT | 2 | 2026-08-21 |
+| 1881 | Benjamin Withers | — | AdS/CFT, CFT | 2 | 2026-07-30 |
+| 1882 | Bercel Boldis | — | AdS/CFT, CFT | 2 | 2026-07-17 |
+| 1883 | Bernardo S. Vieira | — | String Theory | 2 | 2026-08-26 |
+| 1884 | Bhaskar Mondal | — | Entanglement & Geometry | 2 | 2026-12-12 |
+| 1885 | Bianka Meçaj | — | CFT | 2 | 2026-08-22 |
+| 1886 | Bikun Li | — | Entanglement & Geometry | 2 | 2026-09-03 |
+| 1887 | Bin Gui | — | CFT | 2 | 2026-07-02 |
+| 1888 | Binsong Xiong | — | Asymptotic Symmetries | 2 | 2026-10-29 |
+| 1889 | Bintoro Anang Subagyo | — | Entanglement & Geometry | 2 | 2026-05-28 |
+| 1890 | Bobby Acharya | — | String Theory | 2 | 2026-08-13 |
+| 1891 | Borja Diez | — | AdS/CFT, CFT | 2 | 2026-11-06 |
+| 1892 | Bowei Liu | — | Entanglement & Geometry | 2 | 2026-11-12 |
+| 1893 | Bowen Ouyang | — | Quantum Gravity | 2 | 2026-07-04 |
+| 1894 | Boyu Yang | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-08-08 |
+| 1895 | Brahim Asfour | — | Entanglement & Geometry, Geometric Gravity, Quantum Gravity | 2 | 2026-08-06 |
+| 1896 | Brayden Hull | — | String Theory | 2 | 2026-07-25 |
+| 1897 | Brett Altschul | — | Quantum Gravity, String Theory | 2 | 2026-08-27 |
+| 1898 | Brian D'Urso | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1899 | Brian Swingle | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-10-16 |
+| 1900 | Brijesh Thakkar | — | AdS/CFT, Asymptotic Symmetries | 2 | 2026-06-06 |
+| 1901 | Bu-Fan Shan | — | AdS/CFT | 2 | 2026-12-19 |
+| 1902 | Buddhadeb Ghosh | — | String Theory | 2 | 2026-10-30 |
+| 1903 | Bum-Hoon Lee | — | AdS/CFT | 2 | 2026-11-04 |
+| 1904 | Burkhard Kleihaus | — | Entanglement & Geometry | 2 | 2026-10-31 |
+| 1905 | Byoungjoon Ahn | — | AdS/CFT | 2 | 2026-07-08 |
+| 1906 | C. -J. David Lin | — | Entanglement & Geometry | 2 | 2026-11-26 |
+| 1907 | C. F. S. Pereira | — | Geometric Gravity | 2 | 2026-07-02 |
+| 1908 | C. Papageorgakis | — | AdS/CFT, CFT | 2 | 2026-07-02 |
+| 1909 | C. R. Ordóñez | — | Geometric Gravity | 2 | 2026-07-18 |
+| 1910 | Cagatay Okyay | — | AdS/CFT, CFT, String Theory | 2 | 2026-11-14 |
+| 1911 | Caius Gordon-Bruno | — | String Theory | 2 | 2026-11-11 |
+| 1912 | Camilla Lavino | — | AdS/CFT, Geometric Gravity, String Theory | 2 | 2026-07-30 |
+| 1913 | Cara Nel | — | Quantum Gravity | 2 | 2026-08-07 |
+| 1914 | Carlo Cepollaro | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1915 | Carlo Heissenberg | — | Asymptotic Symmetries | 2 | 2026-12-04 |
+| 1916 | Carlo Maccaferri | — | String Theory | 2 | 2026-07-04 |
+| 1917 | Carlos Bercini | — | CFT | 2 | 2026-12-12 |
+| 1918 | Carlos Pérez-Pardavila | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-10-24 |
+| 1919 | Carlos Sabín | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1920 | Carlos Vera | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-05-28 |
+| 1921 | Catalina Curceanu | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1922 | Catherine Notman | — | CFT, String Theory | 2 | 2026-10-08 |
+| 1923 | Cemal Berfu Senisik | — | AdS/CFT, CFT, String Theory | 2 | 2026-11-14 |
+| 1924 | Chandrasekhar Bhamidipati | — | AdS/CFT, CFT | 2 | 2026-06-06 |
+| 1925 | Chang Liu | — | Quantum Gravity | 2 | 2026-12-19 |
+| 1926 | Chang-Han Chen | — | AdS/CFT, Celestial Holography, Entanglement & Geometry | 2 | 2026-09-04 |
+| 1927 | Chanyoung Joung | — | AdS/CFT, String Theory | 2 | 2026-09-05 |
+| 1928 | Chatchai Promsiri | — | AdS/CFT, CFT | 2 | 2026-06-24 |
+| 1929 | Chen Bai | — | CFT | 2 | 2026-12-04 |
+| 1930 | Chenan Wei | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1931 | Chenyuan Li | — | CFT, Entanglement & Geometry | 2 | 2026-08-07 |
+| 1932 | Chi-Ming Chang | — | AdS/CFT, String Theory | 2 | 2026-09-10 |
+| 1933 | Chia-Hsien Shen | — | CFT | 2 | 2026-12-12 |
+| 1934 | Chiara Altavista | — | String Theory | 2 | 2026-07-04 |
+| 1935 | Chiara Marletto | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1936 | Chih-Hung Wu | — | AdS/CFT, Geometric Gravity, Quantum Gravity | 2 | 2026-09-25 |
+| 1937 | Chintan Patel | — | AdS/CFT, CFT, String Theory | 2 | 2026-11-07 |
+| 1938 | Chitrak Sarkar | — | String Theory | 2 | 2026-10-30 |
+| 1939 | Chong-Sun Chu | — | AdS/CFT, Quantum Gravity | 2 | 2026-09-17 |
+| 1940 | Chris Fields | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-11-11 |
+| 1941 | Chris Hull | — | CFT, String Theory | 2 | 2026-10-31 |
+| 1942 | Chris Stevens | — | Celestial Holography, String Theory | 2 | 2026-08-05 |
+| 1943 | Chris Waddell | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-11-19 |
+| 1944 | Christian Ferko | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-08-28 |
+| 1945 | Christoph Chiaffrino | — | CFT, String Theory | 2 | 2026-08-14 |
+| 1946 | Christoph Minz | — | Entanglement & Geometry | 2 | 2026-05-28 |
+| 1947 | Christopher M. Hirata | — | Quantum Gravity | 2 | 2026-08-07 |
+| 1948 | Christopher Monroe | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
+| 1949 | Chrysoula Markou | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-01 |
+| 1950 | Chuanxin Cui | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-11-12 |
+| 1951 | Chuying Wang | — | String Theory | 2 | 2026-07-04 |
+| 1952 | Cisco Gooding | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1953 | Claudio Furtado | — | Entanglement & Geometry | 2 | 2026-11-14 |
+| 1954 | Colin Guillarmou | — | CFT | 2 | 2026-10-05 |
+| 1955 | Conghua Liu | — | Geometric Gravity | 2 | 2026-12-03 |
+| 1956 | Cosimo Bambi | — | Quantum Gravity | 2 | 2026-12-09 |
+| 1957 | Cristhiam Lopez-Arcos | — | AdS/CFT | 2 | 2026-06-25 |
+| 1958 | Cristian Joana | — | Geometric Gravity | 2 | 2026-11-06 |
+| 1959 | Cristoforo Iossa | — | AdS/CFT, CFT | 2 | 2026-07-30 |
+| 1960 | Crystal Noel | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
+| 1961 | Curtis T. Asplund | — | Quantum Gravity | 2 | 2026-09-26 |
+| 1962 | Cynthia Yan | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-09-17 |
+| 1963 | Cyuan-Han Chang | — | AdS/CFT, CFT, Celestial Holography | 2 | 2026-08-21 |
+| 1964 | Céline Zwikel | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-09-12 |
+| 1965 | César A. Agón | — | AdS/CFT | 2 | 2026-10-03 |
+| 1966 | César García-Pérez | — | CFT, Celestial Holography | 2 | 2026-07-11 |
+| 1967 | D. Arteaga | — | AdS/CFT | 2 | 2026-07-18 |
+| 1968 | Dachen Zhang | — | AdS/CFT, CFT, Entanglement & Geometry, Geometric Gravity | 2 | 2026-12-12 |
+| 1969 | Daisuke Yamamoto | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1970 | Daiwei Zhu | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
+| 1971 | Damian R. Musk | — | CFT | 2 | 2026-09-03 |
+| 1972 | Damian van de Heisteeg | — | String Theory | 2 | 2026-12-11 |
+| 1973 | Damiano Tietto | — | AdS/CFT | 2 | 2026-06-27 |
+| 1974 | Daniel Arean | — | AdS/CFT, CFT | 2 | 2026-07-18 |
+| 1975 | Daniel Braun | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1976 | Daniel Chemisana | — | Quantum Gravity | 2 | 2026-07-04 |
+| 1977 | Daniel Fondevila | — | Entanglement & Geometry | 2 | 2026-11-19 |
+| 1978 | Daniel K. L. Oi | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1979 | Daniel McLoughlin | — | Quantum Gravity | 2 | 2026-10-30 |
+| 1980 | Daniel Vainshtein | — | AdS/CFT, CFT, Geometric Gravity, String Theory | 2 | 2026-06-27 |
+| 1981 | Daniel Waldram | — | Quantum Gravity, String Theory | 2 | 2026-05-28 |
+| 1982 | Daniele Pranzetti | — | AdS/CFT, CFT | 2 | 2026-10-30 |
+| 1983 | Dario L. Lorenzoni | — | Quantum Gravity, String Theory | 2 | 2026-08-01 |
+| 1984 | Dario Martelli | — | AdS/CFT, String Theory | 2 | 2026-08-14 |
+| 1985 | Dario Rosa | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-04 |
+| 1986 | David Garcia-Fariña | — | AdS/CFT, CFT | 2 | 2026-07-18 |
+| 1987 | David Groswasser | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1988 | David J. Bacon | — | Quantum Gravity | 2 | 2026-07-24 |
+| 1989 | David Kutasov | — | AdS/CFT, CFT | 2 | 2026-09-12 |
+| 1990 | David Lindemann | — | Quantum Gravity, String Theory | 2 | 2026-12-19 |
+| 1991 | David Rivera-Betancour | — | AdS/CFT, Geometric Gravity, String Theory | 2 | 2026-11-19 |
+| 1992 | Davide Bonomi | — | AdS/CFT, CFT | 2 | 2026-10-10 |
+| 1993 | Davide Cassani | — | AdS/CFT, CFT, String Theory | 2 | 2026-08-28 |
+| 1994 | Davide Gaiotto | — | AdS/CFT, String Theory | 2 | 2026-12-03 |
+| 1995 | Dazhuo Cheng | — | CFT, Entanglement & Geometry | 2 | 2026-11-11 |
+| 1996 | Debabrata Sahu | — | AdS/CFT, CFT | 2 | 2026-06-06 |
+| 1997 | Debapriyo Chowdhury | — | CFT, String Theory | 2 | 2026-10-22 |
+| 1998 | Debarshi Das | — | Quantum Gravity | 2 | 2026-10-08 |
+| 1999 | Debopriyo Biswas | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
+| 2000 | Debtroy Das | — | Quantum Gravity | 2 | 2026-12-09 |
+| 2001 | Demosthenes Kivotides | — | Geometric Gravity | 2 | 2026-12-12 |
+| 2002 | Denis Bernard | — | CFT | 2 | 2026-12-11 |
+| 2003 | Deniz N. Bozkurt | — | CFT | 2 | 2026-07-30 |
+| 2004 | Dennis Rätzel | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2005 | Dennis Zavaleta | — | AdS/CFT, String Theory | 2 | 2026-11-25 |
+| 2006 | Dennis le Plat | — | AdS/CFT, CFT | 2 | 2026-07-17 |
+| 2007 | Diana Muñoz-Valencia | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
+| 2008 | Diandian Wang | — | AdS/CFT, Quantum Gravity | 2 | 2026-06-24 |
+| 2009 | Dibakar Roychowdhury | — | AdS/CFT, CFT, String Theory | 2 | 2026-08-06 |
+| 2010 | Diego Blas | — | Asymptotic Symmetries | 2 | 2026-08-28 |
+| 2011 | Diego H. Correa | — | AdS/CFT, String Theory | 2 | 2026-10-16 |
+| 2012 | Diego Liska | — | AdS/CFT, CFT | 2 | 2026-10-24 |
+| 2013 | Diego M. Hofman | — | AdS/CFT, Quantum Gravity | 2 | 2026-07-18 |
+| 2014 | Diego Perugini | — | String Theory | 2 | 2026-09-24 |
+| 2015 | Diego Rodriguez-Gomez | — | String Theory | 2 | 2026-10-08 |
+| 2016 | Diego Sáez-Chillón Gómez | — | Entanglement & Geometry | 2 | 2026-05-18 |
+| 2017 | Diego de Maria Almazan | — | AdS/CFT, CFT, String Theory | 2 | 2026-07-02 |
+| 2018 | Dima Fontaine | — | Asymptotic Symmetries | 2 | 2026-10-02 |
+| 2019 | Dimitrios Katsinis | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-08-07 |
+| 2020 | Dimitrios Zoakos | — | AdS/CFT, String Theory | 2 | 2026-05-17 |
+| 2021 | Dipankar Home | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2022 | Diptarka Das | — | AdS/CFT, CFT | 2 | 2026-08-01 |
+| 2023 | Dipyendu Dhar | — | CFT | 2 | 2026-12-12 |
+| 2024 | Djedai Ayang Kamo | — | Geometric Gravity, Quantum Gravity | 2 | 2026-08-19 |
+| 2025 | Djordje Minic | — | Quantum Gravity, String Theory | 2 | 2026-10-16 |
+| 2026 | Dmitri Vassilevich | — | CFT, Celestial Holography | 2 | 2026-12-17 |
+| 2027 | Dmitry Noshchenko | — | String Theory | 2 | 2026-11-07 |
+| 2028 | Dmitry Ponomarev | — | AdS/CFT | 2 | 2026-12-12 |
+| 2029 | Dominic O. Chang | — | AdS/CFT, String Theory | 2 | 2026-06-25 |
+| 2030 | Donald Marolf | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-11-20 |
+| 2031 | Dong-Yu Fang | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-18 |
+| 2032 | Donghao Sun | — | AdS/CFT | 2 | 2026-12-04 |
+| 2033 | Dongming He | — | AdS/CFT | 2 | 2026-09-11 |
+| 2034 | Dongze Sun | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
+| 2035 | E. Ferreira | — | Quantum Gravity | 2 | 2026-09-17 |
+| 2036 | E. H. Saidi | — | AdS/CFT | 2 | 2026-12-06 |
+| 2037 | E. Kiritsis | — | AdS/CFT | 2 | 2026-12-18 |
+| 2038 | E. Sharpe | — | AdS/CFT, CFT, Quantum Gravity, String Theory | 2 | 2026-12-17 |
+| 2039 | Edilberto O. Silva | — | Quantum Gravity | 2 | 2026-09-03 |
+| 2040 | Edoardo Anastasi | — | String Theory | 2 | 2026-07-04 |
+| 2041 | Eduardo C. Andrés | — | CFT | 2 | 2026-11-21 |
+| 2042 | Eduardo Fradkin | — | CFT | 2 | 2026-08-21 |
+| 2043 | Eduardo Silva | — | CFT | 2 | 2026-12-12 |
+| 2044 | Edward Wilson-Ewing | — | Quantum Gravity | 2 | 2026-09-12 |
+| 2045 | Efraín Rojas Marcial | — | Quantum Gravity | 2 | 2026-11-20 |
+| 2046 | Eggon Viana | — | AdS/CFT | 2 | 2026-12-05 |
+| 2047 | Egor Im | — | AdS/CFT, CFT, String Theory | 2 | 2026-10-08 |
+| 2048 | Ekapong Hirunsirisawat | — | AdS/CFT, CFT | 2 | 2026-06-24 |
+| 2049 | Ekim Taylan Hanımeli | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2050 | Elena Gramellini | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-10-18 |
+| 2051 | Eliezer Rabinovici | — | String Theory | 2 | 2026-08-14 |
+| 2052 | Elif Büşra Güraksın | — | AdS/CFT, CFT | 2 | 2026-07-30 |
+| 2053 | Elisa I. Marieni | — | CFT | 2 | 2026-11-21 |
+| 2054 | Elisa Sabadini | — | Entanglement & Geometry | 2 | 2026-11-14 |
+| 2055 | Elisa Tabor | — | AdS/CFT, Celestial Holography, Entanglement & Geometry | 2 | 2026-09-04 |
+| 2056 | Ema Dimastrogiovanni | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2057 | Emanuele Di Salvo | — | Entanglement & Geometry | 2 | 2026-12-04 |
+| 2058 | Emily Koivu | — | Quantum Gravity | 2 | 2026-08-07 |
+| 2059 | Emily Nardoni | — | String Theory | 2 | 2026-11-11 |
+| 2060 | Enes Yılmaz | — | AdS/CFT, String Theory | 2 | 2026-12-09 |
+| 2061 | Enrico Cinti | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-08-29 |
+| 2062 | Enrico Marchetto | — | CFT | 2 | 2026-07-30 |
+| 2063 | Enzo Boschilia Vita | — | String Theory | 2 | 2026-11-14 |
+| 2064 | Eoin Dowd | — | AdS/CFT, String Theory | 2 | 2026-12-05 |
+| 2065 | Eric D'Hoker | — | AdS/CFT, String Theory | 2 | 2026-10-01 |
+| 2066 | Eric Sharpe | — | AdS/CFT | 2 | 2026-06-06 |
+| 2067 | Eric Woolgar | — | Geometric Gravity | 2 | 2026-12-12 |
+| 2068 | Erick Pastén | — | Entanglement & Geometry | 2 | 2026-07-24 |
+| 2069 | Erik Verlinde | — | Quantum Gravity | 2 | 2026-12-10 |
+| 2070 | Erol Aksoy | — | AdS/CFT, CFT, String Theory | 2 | 2026-11-14 |
+| 2071 | Ettore Bernardi | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2072 | Eugene Y. S. Chua | — | Quantum Gravity | 2 | 2026-05-27 |
+| 2073 | Eunwoo Lee | — | AdS/CFT, CFT, String Theory | 2 | 2026-11-07 |
+| 2074 | Eva Kilian-Rademacher | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2075 | Evgeny Epifanovsky | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
+| 2076 | Eyoab Bahiru | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-11-20 |
+| 2077 | F. Caro-Pérez | — | String Theory | 2 | 2026-07-11 |
+| 2078 | F. Nitti | — | AdS/CFT | 2 | 2026-12-18 |
+| 2079 | Fabian A. Portilla | — | String Theory | 2 | 2026-07-31 |
+| 2080 | Fabian Wagner | — | Quantum Gravity | 2 | 2026-11-07 |
+| 2081 | Fabiano F. Santos | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-08-13 |
+| 2082 | Fabián Caro-Pérez | — | String Theory | 2 | 2026-05-18 |
+| 2083 | Fabrizio Piacentini | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2084 | Facundo Arreyes | — | Entanglement & Geometry | 2 | 2026-07-31 |
+| 2085 | Fahimeh Bayeh | — | Quantum Gravity | 2 | 2026-09-04 |
+| 2086 | Faisal Karimi | — | CFT | 2 | 2026-10-10 |
+| 2087 | Faizan Bhat | — | AdS/CFT, CFT | 2 | 2026-08-20 |
+| 2088 | Falk Hassler | — | String Theory | 2 | 2026-07-09 |
+| 2089 | Faramarz Rahmani | — | AdS/CFT | 2 | 2026-11-26 |
+| 2090 | Fatima Abbasi | — | Quantum Gravity | 2 | 2026-11-12 |
+| 2091 | Federico Capeccia | — | AdS/CFT, CFT | 2 | 2026-06-25 |
+| 2092 | Federico Manzoni | — | Asymptotic Symmetries | 2 | 2026-12-05 |
+| 2093 | Felipe Dilho Alves | — | Quantum Gravity | 2 | 2026-08-06 |
+| 2094 | Felipe F. Fanchini | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-04 |
+| 2095 | Felix M. Haehl | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-11-27 |
+| 2096 | Fernando Quevedo | — | String Theory | 2 | 2026-10-03 |
+| 2097 | Filipp Chernikov | — | String Theory | 2 | 2026-07-04 |
+| 2098 | Florent Baume | — | AdS/CFT, CFT | 2 | 2026-07-16 |
+| 2099 | Florian Millo | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2100 | Francesco Benini | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-12-05 |
+| 2101 | Francesco Bertucci | — | CFT | 2 | 2026-08-08 |
+| 2102 | Francesco Di Filippo | — | Quantum Gravity | 2 | 2026-09-11 |
+| 2103 | Francesco Fazzini | — | Celestial Holography, Quantum Gravity | 2 | 2026-11-26 |
+| 2104 | Francesco Mangialardi | — | AdS/CFT, CFT | 2 | 2026-06-18 |
+| 2105 | Francesco Russo | — | AdS/CFT, CFT | 2 | 2026-06-18 |
+| 2106 | Francisco G. Pedro | — | Quantum Gravity, String Theory | 2 | 2026-08-01 |
+| 2107 | Francisco Gil Pedro | — | String Theory | 2 | 2026-07-31 |
+| 2108 | Frank Saueressig | — | Quantum Gravity | 2 | 2026-12-12 |
+| 2109 | Friederike Ihssen | — | Quantum Gravity | 2 | 2026-09-10 |
+| 2110 | G. E. Volovik | — | String Theory | 2 | 2026-12-05 |
+| 2111 | G. Mustafa | — | Quantum Gravity | 2 | 2026-07-18 |
+| 2112 | G. Valdivia-Mera | — | Geometric Gravity | 2 | 2026-07-18 |
+| 2113 | G. Y. Tuleganova | — | Quantum Gravity | 2 | 2026-07-01 |
+| 2114 | G. Yu. Prokhorov | — | CFT, Entanglement & Geometry | 2 | 2026-05-24 |
+| 2115 | Gabriel Cuomo | — | AdS/CFT, CFT | 2 | 2026-11-12 |
+| 2116 | Gabriel Vasquez | — | Quantum Gravity | 2 | 2026-08-07 |
+| 2117 | Gabriele Barbagallo | — | String Theory | 2 | 2026-10-10 |
+| 2118 | Gaetano Lambiase | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2119 | Gaetano Maria Sifo | — | AdS/CFT, String Theory | 2 | 2026-09-17 |
+| 2120 | Gaston Giribet | — | AdS/CFT, CFT, String Theory | 2 | 2026-07-16 |
+| 2121 | Gauri Batra | — | AdS/CFT | 2 | 2026-06-19 |
+| 2122 | Gautam Satishchandran | — | AdS/CFT, Celestial Holography, Entanglement & Geometry | 2 | 2026-09-04 |
+| 2123 | Gavin Hull | — | Entanglement & Geometry | 2 | 2026-10-21 |
+| 2124 | Gavin W. Morley | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2125 | Geoff Penington | — | AdS/CFT, Celestial Holography, Entanglement & Geometry | 2 | 2026-09-04 |
+| 2126 | George Georgiou | — | AdS/CFT, String Theory | 2 | 2026-05-17 |
+| 2127 | George K. Leontaris | — | String Theory | 2 | 2026-08-13 |
+| 2128 | George Koutsoumbas | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-04 |
+| 2129 | Georgios Pastras | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-08-07 |
+| 2130 | Georgios Tringas | — | AdS/CFT | 2 | 2026-12-19 |
+| 2131 | Gerardo Aldazabal | — | CFT | 2 | 2026-11-21 |
+| 2132 | Gerben Oling | — | Celestial Holography | 2 | 2026-07-11 |
+| 2133 | Gero von Gersdorff | — | Quantum Gravity | 2 | 2026-07-02 |
+| 2134 | Gerui Chen | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-11-07 |
+| 2135 | Geum Lee | — | AdS/CFT, String Theory | 2 | 2026-09-05 |
+| 2136 | Giacomo Maggiorotti | — | String Theory | 2 | 2026-10-23 |
+| 2137 | Gianluca Calcagni | — | AdS/CFT, Quantum Gravity | 2 | 2026-10-31 |
+| 2138 | Gianluca Gregori | — | AdS/CFT | 2 | 2026-12-17 |
+| 2139 | Gideon Vos | — | CFT | 2 | 2026-11-18 |
+| 2140 | Giovanni Oglialoro | — | Quantum Gravity | 2 | 2026-07-10 |
+| 2141 | Giovanni Ravazzini | — | CFT | 2 | 2026-12-10 |
+| 2142 | Gislaine Varão | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2143 | Giulia Gubitosi | — | Geometric Gravity, Quantum Gravity | 2 | 2026-08-27 |
+| 2144 | Giulio Codogni | — | CFT, Geometric Gravity | 2 | 2026-05-28 |
+| 2145 | Giulio Gasbarri | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2146 | Giulio Neri | — | Quantum Gravity | 2 | 2026-09-18 |
+| 2147 | Giulio Sanzeni | — | Geometric Gravity | 2 | 2026-12-12 |
+| 2148 | Giuseppe Di Giulio | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-12-05 |
+| 2149 | Giuseppe Filiberto Vitale | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2150 | Giuseppe Policastro | — | AdS/CFT, CFT | 2 | 2026-10-02 |
+| 2151 | Giwan Kim | — | CFT | 2 | 2026-11-27 |
+| 2152 | Gizem Şengör | — | AdS/CFT, CFT | 2 | 2026-07-30 |
+| 2153 | Gongrui Cheng | — | String Theory | 2 | 2026-11-14 |
+| 2154 | Gonzalo J. Olmo | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-09-24 |
+| 2155 | Gopal Yadav | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-10-18 |
+| 2156 | Gopinath Guin | — | Geometric Gravity | 2 | 2026-09-03 |
+| 2157 | Gordon Rogelberg | — | AdS/CFT, CFT | 2 | 2026-11-11 |
+| 2158 | Goro Ishiki | — | AdS/CFT, String Theory | 2 | 2026-07-30 |
+| 2159 | Grant Salton | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
+| 2160 | Gregory W. Moore | — | String Theory | 2 | 2026-08-14 |
+| 2161 | Guido Bonori | — | CFT | 2 | 2026-12-10 |
+| 2162 | Guido Da Re | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
+| 2163 | Guilherme E. L. Pexe | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-04 |
+| 2164 | Guoyang Fu | — | Quantum Gravity | 2 | 2026-12-19 |
+| 2165 | Guri K. Buza | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2166 | Gurudev Dutt | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2167 | Gérard M. T. Watts | — | CFT | 2 | 2026-10-24 |
+| 2168 | Géza Tóth | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2169 | H. E. Camblong | — | Geometric Gravity | 2 | 2026-07-18 |
+| 2170 | H. M. Dong | — | Entanglement & Geometry | 2 | 2026-12-09 |
+| 2171 | H. Wang | — | Geometric Gravity | 2 | 2026-07-18 |
+| 2172 | Hai-Feng Ding | — | AdS/CFT, Geometric Gravity | 2 | 2026-09-25 |
+| 2173 | Hai-Shan Liu | — | CFT | 2 | 2026-07-04 |
+| 2174 | Haiyu Wang | — | Entanglement & Geometry | 2 | 2026-12-10 |
+| 2175 | Hajar Belmahi | — | AdS/CFT | 2 | 2026-11-14 |
+| 2176 | Hajime Furuta | — | CFT | 2 | 2026-11-07 |
+| 2177 | Hamed Pejhan | — | AdS/CFT | 2 | 2026-07-22 |
+| 2178 | Han Lin | — | AdS/CFT | 2 | 2026-12-16 |
+| 2179 | Hannes Malcha | — | AdS/CFT, CFT, String Theory | 2 | 2026-10-08 |
+| 2180 | Hanzhi Jiang | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-11-07 |
+| 2181 | Hao Dai | — | Entanglement & Geometry | 2 | 2026-12-03 |
+| 2182 | Hao Geng | — | AdS/CFT, Quantum Gravity | 2 | 2026-10-10 |
+| 2183 | Hao Wu | — | CFT | 2 | 2026-10-08 |
+| 2184 | Haoyu Zhang | — | CFT | 2 | 2026-12-17 |
+| 2185 | Harvey S. Reall | — | Quantum Gravity | 2 | 2026-11-27 |
+| 2186 | Haryanto M. Siahaan | — | String Theory | 2 | 2026-08-12 |
+| 2187 | Hassaan Saleem | — | AdS/CFT | 2 | 2026-12-19 |
+| 2188 | Hassan Firouzjahi | — | Geometric Gravity, Quantum Gravity | 2 | 2026-10-18 |
+| 2189 | Hayata Yamasaki | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-02 |
+| 2190 | Helen M Sheehy | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2191 | Heliudson Bernardo | — | String Theory | 2 | 2026-07-25 |
+| 2192 | Hendrik Ulbricht | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2193 | Hengrui Zhu | — | Celestial Holography, Entanglement & Geometry, Geometric Gravity | 2 | 2026-12-09 |
+| 2194 | Henri Scheppach | — | AdS/CFT, String Theory | 2 | 2026-08-22 |
+| 2195 | Henriette Elvang | — | CFT, String Theory | 2 | 2026-07-18 |
+| 2196 | Henrique N. Sá Earp | — | String Theory | 2 | 2026-08-26 |
+| 2197 | Herman Verlinde | — | AdS/CFT | 2 | 2026-06-27 |
+| 2198 | Hexuan Li | — | CFT, Entanglement & Geometry | 2 | 2026-11-11 |
+| 2199 | Hidde Stoffels | — | CFT | 2 | 2026-08-22 |
+| 2200 | Himanshu Buragohain | — | AdS/CFT | 2 | 2026-08-27 |
+| 2201 | Himanshu Chaudhary | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
+| 2202 | Himasri Pinapothu | — | AdS/CFT | 2 | 2026-06-27 |
+| 2203 | Hirohiko Shimada | — | CFT | 2 | 2026-11-20 |
+| 2204 | Hiromasa Tajima | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-06-06 |
+| 2205 | Hiroyasu Tajima | — | CFT | 2 | 2026-09-17 |
+| 2206 | Hishan Farfán-Bachiloglu | — | Entanglement & Geometry | 2 | 2026-10-29 |
+| 2207 | Hitoshi Murayama | — | Asymptotic Symmetries | 2 | 2026-08-28 |
+| 2208 | Hong Liu | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-08-06 |
+| 2209 | Hoseob Shin | — | AdS/CFT, String Theory | 2 | 2026-10-31 |
+| 2210 | Houssam Ennoura | — | AdS/CFT, CFT | 2 | 2026-12-18 |
+| 2211 | Hrant Gharibyan | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
+| 2212 | Hu Zheng | — | AdS/CFT, Celestial Holography | 2 | 2026-06-06 |
+| 2213 | Hua Xing Zhu | — | CFT | 2 | 2026-09-18 |
+| 2214 | Huai-Dong Cao | — | AdS/CFT | 2 | 2026-12-19 |
+| 2215 | Huaxuan Zeng | — | AdS/CFT, Asymptotic Symmetries, CFT, Celestial Holography | 2 | 2026-07-10 |
+| 2216 | Hubert Saleur | — | CFT | 2 | 2026-12-10 |
+| 2217 | Hugo A. Morales | — | Quantum Gravity | 2 | 2026-05-23 |
+| 2218 | Hugo Lange | — | Quantum Gravity | 2 | 2026-11-27 |
+| 2219 | Hui Liu | — | AdS/CFT | 2 | 2026-10-08 |
+| 2220 | Hui Yang | — | AdS/CFT | 2 | 2026-07-08 |
+| 2221 | Humberto A. Borges | — | AdS/CFT, String Theory | 2 | 2026-10-02 |
+| 2222 | Humberto Gomez | — | AdS/CFT | 2 | 2026-06-25 |
+| 2223 | Hynek Paul | — | AdS/CFT, CFT, Quantum Gravity, String Theory | 2 | 2026-07-30 |
+| 2224 | Hyojoong Kim | — | AdS/CFT, String Theory | 2 | 2026-10-31 |
+| 2225 | Hyun-Cheol Kim | — | AdS/CFT | 2 | 2026-10-21 |
+| 2226 | Ian Vega | — | Entanglement & Geometry | 2 | 2026-07-01 |
+| 2227 | Iarley P. Lobo | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2228 | Ida G. Zadeh | — | CFT | 2 | 2026-11-21 |
+| 2229 | Igal Arav | — | AdS/CFT, CFT | 2 | 2026-10-02 |
+| 2230 | Ignacio Quiroz Vargas | — | AdS/CFT | 2 | 2026-09-26 |
+| 2231 | Igor Mol | — | Celestial Holography | 2 | 2026-05-27 |
+| 2232 | Igor Pikovski | — | Quantum Gravity | 2 | 2026-11-07 |
+| 2233 | Indra K. P. Chettri | — | AdS/CFT | 2 | 2026-12-04 |
+| 2234 | Ingo Runkel | — | CFT | 2 | 2026-10-24 |
+| 2235 | Ipsita Mandal | — | CFT, Entanglement & Geometry | 2 | 2026-12-04 |
+| 2236 | Iva Lovrekovic | — | AdS/CFT, Asymptotic Symmetries, CFT | 2 | 2026-09-10 |
+| 2237 | Ivan Dneprov | — | AdS/CFT, CFT | 2 | 2026-07-01 |
+| 2238 | Ivan Pérez-Castro | — | Quantum Gravity | 2 | 2026-09-24 |
+| 2239 | Ivar Martin | — | CFT | 2 | 2026-09-10 |
+| 2240 | Iván Salvador-García | — | AdS/CFT, Quantum Gravity | 2 | 2026-10-31 |
+| 2241 | J. D. D. Martin | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2242 | J. L. Raymond | — | AdS/CFT | 2 | 2026-12-18 |
+| 2243 | J. R. Villanueva | — | AdS/CFT | 2 | 2026-10-22 |
+| 2244 | J. X. Lu | — | String Theory | 2 | 2026-08-12 |
+| 2245 | Jack Isen | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-07-24 |
+| 2246 | Jack Keable-Elliott | — | Quantum Gravity | 2 | 2026-07-24 |
+| 2247 | Jacob McNamara | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-04 |
+| 2248 | Jacopo De Nardis | — | Entanglement & Geometry | 2 | 2026-12-04 |
+| 2249 | Jacopo Mazza | — | Entanglement & Geometry | 2 | 2026-08-06 |
+| 2250 | Jacques Distler | — | AdS/CFT, CFT | 2 | 2026-09-17 |
+| 2251 | Jae-Hyuk Oh | — | AdS/CFT | 2 | 2026-10-21 |
+| 2252 | Jaehyeok Choi | — | AdS/CFT, CFT | 2 | 2026-09-19 |
+| 2253 | Jaewoo Joo | — | Quantum Gravity | 2 | 2026-07-24 |
+| 2254 | Jailson Alcaniz | — | AdS/CFT, String Theory | 2 | 2026-10-02 |
+| 2255 | Jake McNaughton | — | Quantum Gravity | 2 | 2026-11-12 |
+| 2256 | Jakob Hollweck | — | CFT | 2 | 2026-06-19 |
+| 2257 | Jakob Moritz | — | String Theory | 2 | 2026-12-06 |
+| 2258 | Jakub Vošmera | — | String Theory | 2 | 2026-07-04 |
+| 2259 | James Bonifacio | — | CFT | 2 | 2026-08-08 |
+| 2260 | James Buda | — | Asymptotic Symmetries | 2 | 2026-09-19 |
+| 2261 | James F. Glazebrook | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-11-11 |
+| 2262 | James Fullwood | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-08-08 |
+| 2263 | James Mangan | — | Asymptotic Symmetries | 2 | 2026-10-01 |
+| 2264 | James Read | — | String Theory | 2 | 2026-12-18 |
+| 2265 | Jan Albert | — | CFT | 2 | 2026-11-27 |
+| 2266 | Jan Boruch | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-11-27 |
+| 2267 | Jan M. Pawlowski | — | Quantum Gravity | 2 | 2026-09-10 |
+| 2268 | Jan Schütte-Engel | — | Asymptotic Symmetries | 2 | 2026-08-28 |
+| 2269 | Jan de Boer | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-12-11 |
+| 2270 | Janek Kozicki | — | Quantum Gravity | 2 | 2026-08-06 |
+| 2271 | Jani Kastikainen | — | AdS/CFT, String Theory | 2 | 2026-08-22 |
+| 2272 | Jann Zosso | — | Asymptotic Symmetries | 2 | 2026-08-28 |
+| 2273 | Jarosław K. Korbicz | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2274 | Jason D. Lotay | — | String Theory | 2 | 2026-08-13 |
+| 2275 | Jason Hallsten | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-11-20 |
+| 2276 | Jasper Roosmale Nepveu | — | CFT | 2 | 2026-12-12 |
+| 2277 | Jatin Narde | — | AdS/CFT, CFT | 2 | 2026-08-15 |
+| 2278 | Jaume Gomis | — | AdS/CFT, CFT, String Theory | 2 | 2026-07-10 |
+| 2279 | Javier Molina-Vilaplana | — | AdS/CFT | 2 | 2026-10-03 |
+| 2280 | Jean-Marie Stéphan | — | CFT | 2 | 2026-08-06 |
+| 2281 | Jean-Pierre Gazeau | — | AdS/CFT | 2 | 2026-07-22 |
+| 2282 | Jed Thompson-Fawcett | — | Celestial Holography, String Theory | 2 | 2026-08-05 |
+| 2283 | Jeffrey V. Backus | — | String Theory | 2 | 2026-09-26 |
+| 2284 | Jennifer Lin | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-07-02 |
+| 2285 | Jeong-Hyuck Park | — | AdS/CFT | 2 | 2026-10-21 |
+| 2286 | Jeroen Monnee | — | String Theory | 2 | 2026-10-03 |
+| 2287 | Jerome P. Mecca | — | Entanglement & Geometry | 2 | 2026-07-01 |
+| 2288 | Jerzy Paczos | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2289 | Jesper Lykke Jacobsen | — | CFT | 2 | 2026-12-10 |
+| 2290 | Jesse Held | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-11-20 |
+| 2291 | Ji-Yang Wang | — | String Theory | 2 | 2026-10-22 |
+| 2292 | Jian Wang | — | Quantum Gravity | 2 | 2026-12-12 |
+| 2293 | Jian-Peng Zhang | — | AdS/CFT, CFT | 2 | 2026-09-24 |
+| 2294 | Jiaxin Qiao | — | CFT | 2 | 2026-09-24 |
+| 2295 | Jiayin Gu | — | Entanglement & Geometry | 2 | 2026-10-10 |
+| 2296 | Jie Gu | — | CFT, String Theory | 2 | 2026-11-14 |
+| 2297 | Jie Yang | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-11-26 |
+| 2298 | Jie-ping Zheng | — | Quantum Gravity | 2 | 2026-07-04 |
+| 2299 | Jin Wang | — | Geometric Gravity | 2 | 2026-12-03 |
+| 2300 | Jin-Yang Shen | — | CFT | 2 | 2026-07-04 |
+| 2301 | Jingxin Tu | — | Quantum Gravity | 2 | 2026-12-10 |
+| 2302 | Jinwei Chu | — | AdS/CFT, CFT | 2 | 2026-09-12 |
+| 2303 | Jitendra Kumar | — | Entanglement & Geometry | 2 | 2026-11-04 |
+| 2304 | Jiyuan Fang | — | Entanglement & Geometry | 2 | 2026-09-02 |
+| 2305 | Joao A. A. S. Reis | — | Quantum Gravity | 2 | 2026-09-03 |
+| 2306 | Joao Caetano | — | AdS/CFT, String Theory | 2 | 2026-10-23 |
+| 2307 | Joaquin Masias | — | String Theory | 2 | 2026-09-03 |
+| 2308 | Joerg Jaeckel | — | String Theory | 2 | 2026-11-27 |
+| 2309 | Joeri Van der Veken | — | AdS/CFT | 2 | 2026-12-19 |
+| 2310 | Johan Henriksson | — | CFT, String Theory | 2 | 2026-08-29 |
+| 2311 | John F. Dawson | — | Asymptotic Symmetries, CFT | 2 | 2026-10-23 |
+| 2312 | John Preskill | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
+| 2313 | Jonah Baerman | — | CFT | 2 | 2026-12-10 |
+| 2314 | Jonas T. Hartwig | — | CFT | 2 | 2026-11-20 |
+| 2315 | Jonathan Karl | — | AdS/CFT, String Theory | 2 | 2026-08-22 |
+| 2316 | Jonathan M. H. Gosling | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2317 | Jonathan Sorce | — | AdS/CFT, CFT | 2 | 2026-06-25 |
+| 2318 | Jonathan Steiner | — | String Theory | 2 | 2026-11-27 |
+| 2319 | Jonibek Khasanov | — | Quantum Gravity | 2 | 2026-10-15 |
+| 2320 | Jose Miguel Ladino | — | Geometric Gravity | 2 | 2026-10-03 |
+| 2321 | Joseph Thomas | — | Asymptotic Symmetries | 2 | 2026-10-01 |
+| 2322 | Joshua Foo | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2323 | Joshua Yi | — | Entanglement & Geometry | 2 | 2026-11-12 |
+| 2324 | José Calderón-Infante | — | AdS/CFT, CFT, String Theory | 2 | 2026-07-16 |
+| 2325 | José Luis Jaramillo | — | Geometric Gravity | 2 | 2026-07-30 |
+| 2326 | José Matos | — | CFT, String Theory | 2 | 2026-07-03 |
+| 2327 | José Padua-Argüelles | — | Geometric Gravity, Quantum Gravity | 2 | 2026-08-21 |
+| 2328 | João Barata | — | CFT | 2 | 2026-09-18 |
+| 2329 | João Gomide | — | AdS/CFT, String Theory | 2 | 2026-11-26 |
+| 2330 | João Paulo Cavalcante | — | String Theory | 2 | 2026-11-14 |
+| 2331 | João Vilas Boas | — | CFT | 2 | 2026-12-12 |
+| 2332 | Juan A. Valiente Kroon | — | AdS/CFT, Celestial Holography | 2 | 2026-10-24 |
+| 2333 | Juan Carlos Del Águila | — | Quantum Gravity | 2 | 2026-05-23 |
+| 2334 | Juan Maldacena | — | AdS/CFT, Asymptotic Symmetries, String Theory | 2 | 2026-08-28 |
+| 2335 | Juan Sebastián Ardenghi | — | Entanglement & Geometry | 2 | 2026-07-31 |
+| 2336 | Julio A. Méndez-Zavaleta | — | Quantum Gravity | 2 | 2026-11-20 |
+| 2337 | Julio Oliva | — | AdS/CFT | 2 | 2026-11-27 |
+| 2338 | Jun Liu | — | AdS/CFT | 2 | 2026-11-12 |
+| 2339 | Jun Maeda | — | CFT | 2 | 2026-10-31 |
+| 2340 | Jun Tao | — | CFT, Entanglement & Geometry | 2 | 2026-10-16 |
+| 2341 | Jun-Bao Wu | — | AdS/CFT | 2 | 2026-12-19 |
+| 2342 | Jun-ichi Sakamoto | — | Entanglement & Geometry | 2 | 2026-12-11 |
+| 2343 | Junding Chen | — | AdS/CFT, CFT, Quantum Gravity, String Theory | 2 | 2026-07-30 |
+| 2344 | Junwu Huang | — | String Theory | 2 | 2026-09-12 |
+| 2345 | Juri Dimaschko | — | Entanglement & Geometry | 2 | 2026-07-31 |
+| 2346 | Justin Berman | — | CFT, String Theory | 2 | 2026-07-18 |
+| 2347 | Justin Kaidi | — | String Theory | 2 | 2026-12-04 |
+| 2348 | János Östör | — | Celestial Holography, Entanglement & Geometry, Geometric Gravity | 2 | 2026-12-09 |
+| 2349 | Jörg Frauendiener | — | Celestial Holography, String Theory | 2 | 2026-08-05 |
+| 2350 | Jörg Hennig | — | Celestial Holography, String Theory | 2 | 2026-08-05 |
+| 2351 | Jörg Teschner | — | CFT | 2 | 2026-12-10 |
+| 2352 | Júlio C. Fabris | — | Entanglement & Geometry | 2 | 2026-08-20 |
+| 2353 | K. B. Alkalaev | — | CFT | 2 | 2026-05-28 |
+| 2354 | K. Karimizadeh | — | Entanglement & Geometry | 2 | 2026-07-11 |
+| 2355 | Kai Lin | — | Entanglement & Geometry | 2 | 2026-07-01 |
+| 2356 | Kai-Peng Lu | — | AdS/CFT | 2 | 2026-10-29 |
+| 2357 | Kaichi Mizohata | — | CFT | 2 | 2026-11-11 |
+| 2358 | Kamiko Kouemeni Jean Rodrigue | — | Geometric Gravity, Quantum Gravity | 2 | 2026-08-19 |
+| 2359 | Kangning Liu | — | AdS/CFT, String Theory | 2 | 2026-09-10 |
+| 2360 | Kanhu Kishore Nanda | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-10-18 |
+| 2361 | Karim Benakli | — | String Theory | 2 | 2026-11-21 |
+| 2362 | Kashif Ammar Yasir | — | Quantum Gravity | 2 | 2026-11-04 |
+| 2363 | Kathryn M. Zurek | — | Asymptotic Symmetries | 2 | 2026-06-13 |
+| 2364 | Kaustubh Singhi | — | AdS/CFT, CFT | 2 | 2026-11-06 |
+| 2365 | Kazuhiro Sakai | — | String Theory | 2 | 2026-09-12 |
+| 2366 | Kazumi Okuyama | — | AdS/CFT, String Theory | 2 | 2026-11-14 |
+| 2367 | Kazuya Yonekura | — | String Theory | 2 | 2026-11-11 |
+| 2368 | Keefe Mitman | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
+| 2369 | Kei Kaneda | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-11-04 |
+| 2370 | Keigo Horikoshi | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-06-06 |
+| 2371 | Kelly Wurtz | — | AdS/CFT | 2 | 2026-09-17 |
+| 2372 | Kemal Döner | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2373 | Kenan Oggad | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-11-11 |
+| 2374 | Kengo Kikuchi | — | Entanglement & Geometry | 2 | 2026-08-07 |
+| 2375 | Kensuke Gallock-Yoshimura | — | Geometric Gravity | 2 | 2026-05-28 |
+| 2376 | Keshav Dasgupta | — | String Theory | 2 | 2026-07-25 |
+| 2377 | Kevin Falls | — | Quantum Gravity | 2 | 2026-07-10 |
+| 2378 | Kevin Zhou | — | String Theory | 2 | 2026-09-12 |
+| 2379 | Kinjal Banerjee | — | AdS/CFT, Celestial Holography | 2 | 2026-10-31 |
+| 2380 | Kiril Hristov | — | AdS/CFT, String Theory | 2 | 2026-11-27 |
+| 2381 | Kirill A. Bronnikov | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-16 |
+| 2382 | Kiyoharu Kawana | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-15 |
+| 2383 | Klaus Kaja | — | String Theory | 2 | 2026-07-04 |
+| 2384 | Ko Sanders | — | Entanglement & Geometry | 2 | 2026-05-28 |
+| 2385 | Kohtaro Kato | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-02 |
+| 2386 | Konstantinos Boutivas | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-08-07 |
+| 2387 | Konstantinos Chalas | — | Entanglement & Geometry | 2 | 2026-12-10 |
+| 2388 | Koray Düztaş | — | Geometric Gravity | 2 | 2026-09-10 |
+| 2389 | Kotaro Tamaoka | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-09-18 |
+| 2390 | Kourosh Nozari | — | Quantum Gravity | 2 | 2026-06-13 |
+| 2391 | Krishna Jalan | — | CFT, Quantum Gravity | 2 | 2026-07-30 |
+| 2392 | Krishnanand Karthikeyan | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
+| 2393 | Krishnendu Sengupta | — | AdS/CFT, CFT | 2 | 2026-08-01 |
+| 2394 | Kristiansen Lara | — | AdS/CFT | 2 | 2026-07-10 |
+| 2395 | Krzysztof Pilch | — | AdS/CFT, String Theory | 2 | 2026-11-27 |
+| 2396 | Kumar Narain | — | CFT | 2 | 2026-11-21 |
+| 2397 | Kurt Hinterbichler | — | CFT | 2 | 2026-08-08 |
+| 2398 | Kwing Lam Leung | — | Entanglement & Geometry | 2 | 2026-11-14 |
+| 2399 | Kyle C. Nelli | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
+| 2400 | Kyriakos Papadodimas | — | CFT | 2 | 2026-09-03 |
+| 2401 | L. Marchetti | — | Quantum Gravity | 2 | 2026-09-17 |
+| 2402 | Lajos Diósi | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2403 | Lamis Al Sheikh | — | Geometric Gravity | 2 | 2026-07-30 |
+| 2404 | Laura Donnay | — | Asymptotic Symmetries | 2 | 2026-12-04 |
+| 2405 | Laurent Freidel | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2406 | Leandro A. Lessa | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-09-24 |
+| 2407 | Leandro Martinek | — | AdS/CFT | 2 | 2026-08-27 |
+| 2408 | Lei Su | — | CFT | 2 | 2026-09-10 |
+| 2409 | Lei Yin | — | AdS/CFT | 2 | 2026-12-04 |
+| 2410 | Leo C. Stein | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
+| 2411 | Leo Zhou | — | Entanglement & Geometry | 2 | 2026-10-07 |
+| 2412 | Leon Loveridge | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2413 | Leonard Susskind | — | AdS/CFT | 2 | 2026-07-09 |
+| 2414 | Leonardo Modesto | — | Entanglement & Geometry | 2 | 2026-07-16 |
+| 2415 | Leonardo Pipolo de Gioia | — | AdS/CFT | 2 | 2026-09-10 |
+| 2416 | Leonardo Rastelli | — | Quantum Gravity, String Theory | 2 | 2026-06-11 |
+| 2417 | Leonel Bixano | — | Asymptotic Symmetries, Entanglement & Geometry | 2 | 2026-10-23 |
+| 2418 | Li-Guo Qin | — | Entanglement & Geometry | 2 | 2026-12-03 |
+| 2419 | Li-Shuai Wang | — | Quantum Gravity | 2 | 2026-07-22 |
+| 2420 | Li-Yuan Chiang | — | CFT | 2 | 2026-11-07 |
+| 2421 | Liang Jiang | — | Entanglement & Geometry | 2 | 2026-09-03 |
+| 2422 | Ling-Yan Hung | — | CFT, Entanglement & Geometry | 2 | 2026-11-11 |
+| 2423 | Lionel Mason | — | AdS/CFT, CFT | 2 | 2026-09-26 |
+| 2424 | Loki L. Lin | — | CFT, String Theory | 2 | 2026-07-18 |
+| 2425 | Long-Xiang Li | — | AdS/CFT | 2 | 2026-08-05 |
+| 2426 | Lorenzo Bianchi | — | AdS/CFT, CFT | 2 | 2026-10-10 |
+| 2427 | Lorenzo Braccini | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2428 | Lorenzo Di Giacomo | — | AdS/CFT, CFT | 2 | 2026-10-30 |
+| 2429 | Lorenzo Foscolo | — | AdS/CFT | 2 | 2026-12-19 |
+| 2430 | Lorenzo Piroli | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-10-18 |
+| 2431 | Luca Brunelli | — | String Theory | 2 | 2026-07-31 |
+| 2432 | Luca Giorgetti | — | CFT | 2 | 2026-09-03 |
+| 2433 | Luca Mrini | — | Celestial Holography | 2 | 2026-12-09 |
+| 2434 | Luca Scala | — | String Theory | 2 | 2026-07-09 |
+| 2435 | Lucas A. M. Rattighieri | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-04 |
+| 2436 | Lucas N. S. Martins | — | AdS/CFT, String Theory | 2 | 2026-11-25 |
+| 2437 | Lucas de Souza | — | CFT, Celestial Holography | 2 | 2026-12-17 |
+| 2438 | Lucía Cabrera | — | String Theory | 2 | 2026-08-13 |
+| 2439 | Ludvig Chen | — | CFT | 2 | 2026-12-12 |
+| 2440 | Luigi Cacciapuoti | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2441 | Luiz C. S. Leite | — | Quantum Gravity | 2 | 2026-08-08 |
+| 2442 | Luka Vinck | — | Quantum Gravity | 2 | 2026-10-18 |
+| 2443 | Lukas Nakamura | — | String Theory | 2 | 2026-11-07 |
+| 2444 | M. A. Aguirre Cortés | — | Quantum Gravity | 2 | 2026-11-20 |
+| 2445 | M. A. Rbah | — | AdS/CFT | 2 | 2026-12-06 |
+| 2446 | M. Arroyo | — | AdS/CFT | 2 | 2026-07-18 |
+| 2447 | M. Bañados | — | AdS/CFT | 2 | 2026-07-18 |
+| 2448 | M. O. Scully | — | Geometric Gravity | 2 | 2026-07-18 |
+| 2449 | M. P Garcia del Moral | — | String Theory | 2 | 2026-07-11 |
+| 2450 | M. Reza Mohammadi Mozaffar | — | Entanglement & Geometry | 2 | 2026-12-16 |
+| 2451 | M. S. Kim | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2452 | M. Tsedrik | — | Quantum Gravity | 2 | 2026-09-17 |
+| 2453 | Maciej T. Jarema | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2454 | Maddalena Ferragatta | — | AdS/CFT, CFT | 2 | 2026-10-10 |
+| 2455 | Magdalena Zych | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2456 | Mai Qi | — | AdS/CFT | 2 | 2026-11-26 |
+| 2457 | Makana Silva | — | Quantum Gravity | 2 | 2026-08-07 |
+| 2458 | Makoto Tsubota | — | AdS/CFT | 2 | 2026-10-02 |
+| 2459 | Mandas Biswas | — | AdS/CFT | 2 | 2026-07-23 |
+| 2460 | Manizheh Botshekananfard | — | AdS/CFT, CFT | 2 | 2026-07-30 |
+| 2461 | Manu Kurian | — | AdS/CFT, CFT | 2 | 2026-09-17 |
+| 2462 | Manuel González-Espinoza | — | Geometric Gravity | 2 | 2026-07-15 |
+| 2463 | Manuel Loparco | — | AdS/CFT, CFT | 2 | 2026-07-03 |
+| 2464 | Manuel Schneider | — | Entanglement & Geometry | 2 | 2026-11-26 |
+| 2465 | Marc Schiffer | — | Quantum Gravity | 2 | 2026-12-18 |
+| 2466 | Marcelo H. Alvarenga | — | Entanglement & Geometry | 2 | 2026-08-20 |
+| 2467 | Marcelo R. Barbosa | — | String Theory | 2 | 2026-07-02 |
+| 2468 | Marco A. A. de Paula | — | Quantum Gravity | 2 | 2026-08-08 |
+| 2469 | Marco Bosquez | — | Entanglement & Geometry | 2 | 2026-07-24 |
+| 2470 | Marco Genovese | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2471 | Marco Melis | — | Geometric Gravity, String Theory | 2 | 2026-12-11 |
+| 2472 | Marco Merkli | — | Entanglement & Geometry | 2 | 2026-10-21 |
+| 2473 | Marco Muccino | — | Geometric Gravity, Quantum Gravity | 2 | 2026-07-31 |
+| 2474 | Marco Olivares | — | AdS/CFT | 2 | 2026-10-22 |
+| 2475 | Marco Panero | — | Entanglement & Geometry | 2 | 2026-05-28 |
+| 2476 | Marco Pasini | — | Quantum Gravity | 2 | 2026-07-01 |
+| 2477 | Marco Piva | — | Quantum Gravity | 2 | 2026-11-12 |
+| 2478 | Marco Zambon | — | AdS/CFT | 2 | 2026-12-19 |
+| 2479 | Marco de Cesare | — | Geometric Gravity, Quantum Gravity | 2 | 2026-08-27 |
+| 2480 | Marcos L. W. Basso | — | Entanglement & Geometry, Geometric Gravity | 2 | 2026-11-27 |
+| 2481 | Mari Carmen Bañuls | — | Entanglement & Geometry | 2 | 2026-11-26 |
+| 2482 | Maria Guadalupe Olmos Andrade | — | AdS/CFT | 2 | 2026-11-27 |
+| 2483 | Maria Muretova | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2484 | Mariano Chernicoff | — | AdS/CFT | 2 | 2026-11-27 |
+| 2485 | Mariem Magdy | — | AdS/CFT, Celestial Holography | 2 | 2026-10-24 |
+| 2486 | Marina Huerta | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-17 |
+| 2487 | Marion Cromb | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2488 | Marius Gerbershagen | — | CFT | 2 | 2026-06-19 |
+| 2489 | Marius Krumm | — | Quantum Gravity | 2 | 2026-10-23 |
+| 2490 | Mark A. Scheel | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
+| 2491 | Marko Stošić | — | String Theory | 2 | 2026-11-07 |
+| 2492 | Marko Toroš | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2493 | Marko Vojinovic | — | Quantum Gravity | 2 | 2026-12-05 |
+| 2494 | Marko Vojinović | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2495 | Markus A. G. Amano | — | AdS/CFT | 2 | 2026-11-18 |
+| 2496 | Markus Rademacher | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2497 | Marta Maria Marchese | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2498 | Martin Roetteler | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
+| 2499 | Martin Sasieta | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-10-16 |
+| 2500 | Martine Schut | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2501 | Martí Berenguer Mimó | — | AdS/CFT | 2 | 2026-10-30 |
+| 2502 | Maryam Bajalan | — | AdS/CFT | 2 | 2026-07-22 |
+| 2503 | Maryam Sharifian | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-09-10 |
+| 2504 | Maryam Shiravand | — | Quantum Gravity | 2 | 2026-07-25 |
+| 2505 | María Pilar García del Moral | — | String Theory | 2 | 2026-05-18 |
+| 2506 | Masahiro Nozaki | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-10 |
+| 2507 | Masaki Tezuka | — | AdS/CFT, Quantum Gravity | 2 | 2026-08-19 |
+| 2508 | Masayoshi Sato | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-08-26 |
+| 2509 | Masazumi Honda | — | AdS/CFT, CFT, Quantum Gravity | 2 | 2026-09-12 |
+| 2510 | Masoud Gharahi | — | Entanglement & Geometry | 2 | 2026-12-04 |
+| 2511 | Matheus Balisa | — | AdS/CFT, String Theory | 2 | 2026-07-04 |
+| 2512 | Matheus G. Barbosa | — | Geometric Gravity, Quantum Gravity | 2 | 2026-09-24 |
+| 2513 | Mathieu Boisvert | — | Quantum Gravity, String Theory | 2 | 2026-06-11 |
+| 2514 | Matilda Delgado | — | String Theory | 2 | 2026-06-19 |
+| 2515 | Matteo Della Rocca | — | Quantum Gravity | 2 | 2026-10-30 |
+| 2516 | Matteo Fadel | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2517 | Matteo G. A. Paris | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2518 | Matteo Guglielmetti | — | AdS/CFT, String Theory | 2 | 2026-11-25 |
+| 2519 | Matteo Lotito | — | String Theory | 2 | 2026-07-16 |
+| 2520 | Matteo Zatti | — | CFT, String Theory | 2 | 2026-11-05 |
+| 2521 | Matthew D. Schwartz | — | CFT | 2 | 2026-09-26 |
+| 2522 | Matthew Forslund | — | CFT | 2 | 2026-11-27 |
+| 2523 | Matthew Headrick | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-10-27 |
+| 2524 | Matthew M. Roberts | — | AdS/CFT, String Theory | 2 | 2026-11-26 |
+| 2525 | Matthew S. Mitchell | — | CFT | 2 | 2026-12-10 |
+| 2526 | Matthew T. Walters | — | CFT | 2 | 2026-08-22 |
+| 2527 | Matthieu Vilatte | — | AdS/CFT, CFT, Celestial Holography | 2 | 2026-12-10 |
+| 2528 | Matías Colaneri | — | AdS/CFT, String Theory | 2 | 2026-10-16 |
+| 2529 | Matěj Krátký | — | String Theory | 2 | 2026-12-18 |
+| 2530 | Mauro Paternostro | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2531 | Maurício Richartz | — | String Theory | 2 | 2026-11-14 |
+| 2532 | Max Downing | — | CFT | 2 | 2026-10-10 |
+| 2533 | Max Hübner | — | String Theory | 2 | 2026-11-21 |
+| 2534 | Max Wiesner | — | String Theory | 2 | 2026-10-23 |
+| 2535 | Maxence Mayrand | — | Entanglement & Geometry | 2 | 2026-05-30 |
+| 2536 | Md. Abhishek | — | AdS/CFT | 2 | 2026-12-10 |
+| 2537 | Meenu Prajapati | — | Entanglement & Geometry | 2 | 2026-12-09 |
+| 2538 | Meghaa AK | — | AdS/CFT, Celestial Holography | 2 | 2026-10-31 |
+| 2539 | Mehrdad Farhoudi | — | Quantum Gravity | 2 | 2026-07-25 |
+| 2540 | Meirong Tang | — | AdS/CFT, Geometric Gravity | 2 | 2026-09-17 |
+| 2541 | Menachem Givon | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2542 | Meng-Chwan Tan | — | String Theory | 2 | 2026-12-05 |
+| 2543 | Meng-Yao Zhang | — | Quantum Gravity | 2 | 2026-05-30 |
+| 2544 | Merlyn Barrer | — | Celestial Holography, String Theory | 2 | 2026-08-05 |
+| 2545 | Merna Youssef | — | AdS/CFT | 2 | 2026-09-26 |
+| 2546 | Michael Boyle | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
+| 2547 | Michael E Tobar | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2548 | Michał Bobula | — | Celestial Holography, Quantum Gravity | 2 | 2026-11-26 |
+| 2549 | Michelangelo Preti | — | AdS/CFT, CFT | 2 | 2026-11-26 |
+| 2550 | Michele Arzano | — | Quantum Gravity | 2 | 2026-12-05 |
+| 2551 | Michele Schiavina | — | Celestial Holography | 2 | 2026-12-09 |
+| 2552 | Michele Tortora | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-12-05 |
+| 2553 | Michelle Xu | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-11-19 |
+| 2554 | Mick van Vliet | — | Quantum Gravity | 2 | 2026-09-19 |
+| 2555 | Milton C. Mamani-Leqque | — | AdS/CFT | 2 | 2026-10-09 |
+| 2556 | Ming-Qiang Hou | — | AdS/CFT | 2 | 2026-12-19 |
+| 2557 | Mingchang Liu | — | CFT | 2 | 2026-10-08 |
+| 2558 | Mingyue Guo | — | Entanglement & Geometry | 2 | 2026-07-30 |
+| 2559 | Minjae Cho | — | AdS/CFT, String Theory | 2 | 2026-11-26 |
+| 2560 | Minyong Guo | — | Entanglement & Geometry | 2 | 2026-10-22 |
+| 2561 | Miriam Cozzolino | — | Quantum Gravity | 2 | 2026-12-05 |
+| 2562 | Mirzabek Alloqulov | — | Quantum Gravity | 2 | 2026-10-15 |
+| 2563 | Mitchell Woolley | — | AdS/CFT, CFT, String Theory | 2 | 2026-12-03 |
+| 2564 | Mohamed M. Anber | — | CFT | 2 | 2026-05-28 |
+| 2565 | Mohd Aariyan Khan | — | AdS/CFT | 2 | 2026-12-11 |
+| 2566 | Mohsen Fathi | — | AdS/CFT | 2 | 2026-10-22 |
+| 2567 | Mohsen Khodadi | — | Quantum Gravity | 2 | 2026-07-15 |
+| 2568 | Moises Bravo-Gaete | — | AdS/CFT | 2 | 2026-11-27 |
+| 2569 | Moritz Gessner | — | Quantum Gravity | 2 | 2026-07-23 |
+| 2570 | Mostafa 'Neo' Mohsenvand | — | AdS/CFT, Quantum Gravity | 2 | 2026-12-04 |
+| 2571 | Muhammad Asaduzzaman | — | Entanglement & Geometry | 2 | 2026-09-26 |
+| 2572 | Muhammad Hassan | — | String Theory | 2 | 2026-07-31 |
+| 2573 | Mustafa Gündoğan | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2574 | Muxin Han | — | Quantum Gravity | 2 | 2026-12-11 |
+| 2575 | Márk Mezei | — | AdS/CFT, Quantum Gravity | 2 | 2026-06-24 |
+| 2576 | N. Heidari | — | Geometric Gravity | 2 | 2026-07-02 |
+| 2577 | Naba Jyoti Gogoi | — | AdS/CFT | 2 | 2026-06-27 |
+| 2578 | Nabaraj Khatri | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-07-01 |
+| 2579 | Nahuel Mirón-Granese | — | Celestial Holography, String Theory | 2 | 2026-12-05 |
+| 2580 | Nanami Nakamura | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-06-19 |
+| 2581 | Naoki Yoshioka | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-09-12 |
+| 2582 | Naomi Gendler | — | String Theory | 2 | 2026-12-11 |
+| 2583 | Naor Levi | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2584 | Nathan Borak | — | CFT, String Theory | 2 | 2026-08-29 |
+| 2585 | Nathan Smeyers | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-08-07 |
+| 2586 | Navdeep Arya | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2587 | Neil Talwar | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-12-05 |
+| 2588 | Nejc Čeplak | — | AdS/CFT, CFT | 2 | 2026-09-23 |
+| 2589 | Nenad Tomasev | — | String Theory | 2 | 2026-11-19 |
+| 2590 | Netta Engelhardt | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity, String Theory | 2 | 2026-11-19 |
+| 2591 | Nicholas A. Parrilla | — | Quantum Gravity | 2 | 2026-09-26 |
+| 2592 | Nicholas P. Warner | — | AdS/CFT, CFT | 2 | 2026-12-17 |
+| 2593 | Nico Groenenboom | — | Celestial Holography, Quantum Gravity | 2 | 2026-11-27 |
+| 2594 | Nicolas Pinochet | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-12-12 |
+| 2595 | Nicolás A. Ivanovich | — | AdS/CFT, String Theory | 2 | 2026-10-16 |
+| 2596 | Nicolás Abate | — | AdS/CFT | 2 | 2026-08-27 |
+| 2597 | Nicolò De Ponti | — | AdS/CFT | 2 | 2026-12-19 |
+| 2598 | Niels A. Obers | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-12-11 |
+| 2599 | Nikolaos Tetradis | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-08-07 |
+| 2600 | Nikolay Gromov | — | String Theory | 2 | 2026-07-04 |
+| 2601 | Nils Deppe | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
+| 2602 | Noah Miller | — | AdS/CFT, Celestial Holography, Quantum Gravity | 2 | 2026-08-29 |
+| 2603 | Norbert M. Linke | — | AdS/CFT, CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-16 |
+| 2604 | Norihiro Tanahashi | — | AdS/CFT | 2 | 2026-05-23 |
+| 2605 | Norman Cruz | — | Entanglement & Geometry | 2 | 2026-07-24 |
+| 2606 | Nosratolla Jafari | — | Quantum Gravity | 2 | 2026-07-15 |
+| 2607 | Nowar E. Koning | — | AdS/CFT, String Theory | 2 | 2026-05-30 |
+| 2608 | O. V. Teryaev | — | CFT, Entanglement & Geometry | 2 | 2026-05-24 |
+| 2609 | Ohkyung Kwon | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2610 | Olaf Hohm | — | AdS/CFT, Geometric Gravity, String Theory | 2 | 2026-07-30 |
+| 2611 | Oleg Evnin | — | Quantum Gravity | 2 | 2026-11-27 |
+| 2612 | Oleksandr Stashko | — | Quantum Gravity | 2 | 2026-06-17 |
+| 2613 | Oleksandra Hrytseniak | — | Celestial Holography | 2 | 2026-12-09 |
+| 2614 | Oliver Benz | — | Quantum Gravity | 2 | 2026-10-23 |
+| 2615 | Oliver Markwell | — | Celestial Holography, String Theory | 2 | 2026-08-05 |
+| 2616 | Om Gupta | — | AdS/CFT, Quantum Gravity | 2 | 2026-06-24 |
+| 2617 | Omar Valdivia | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-05-28 |
+| 2618 | Omer Feldman | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2619 | Omkar Shetye | — | AdS/CFT | 2 | 2026-10-30 |
+| 2620 | Or Dobkowski | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2621 | P. K. Sahoo | — | Entanglement & Geometry | 2 | 2026-09-26 |
+| 2622 | Pablo Bayona-Pena | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-10-18 |
+| 2623 | Palash Singh | — | AdS/CFT, CFT | 2 | 2026-10-08 |
+| 2624 | Pan Li | — | Entanglement & Geometry | 2 | 2026-12-17 |
+| 2625 | Pankaj Sheoran | — | Entanglement & Geometry | 2 | 2026-12-09 |
+| 2626 | Pantelis Panopoulos | — | CFT | 2 | 2026-11-18 |
+| 2627 | Panyinyan Li | — | CFT, Entanglement & Geometry | 2 | 2026-10-16 |
+| 2628 | Paolo Arnaudo | — | AdS/CFT, CFT | 2 | 2026-07-30 |
+| 2629 | Paolo Bertozzini | — | Quantum Gravity | 2 | 2026-11-19 |
+| 2630 | Paolo Di Vecchia | — | String Theory | 2 | 2026-09-10 |
+| 2631 | Paolo Fragolino | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2632 | Paolo Luppi | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2633 | Paolo Palumbo | — | Quantum Gravity | 2 | 2026-12-05 |
+| 2634 | Paolo Ribeca | — | CFT | 2 | 2026-10-31 |
+| 2635 | Paolo Soresina | — | AdS/CFT, String Theory | 2 | 2026-10-23 |
+| 2636 | Paolo Stornati | — | Entanglement & Geometry | 2 | 2026-05-28 |
+| 2637 | Paolo Vallarino | — | AdS/CFT | 2 | 2026-09-11 |
+| 2638 | Papadopoulos Stylianos | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2639 | Param Gogia | — | String Theory | 2 | 2026-11-11 |
+| 2640 | Paras Balani | — | Entanglement & Geometry | 2 | 2026-09-26 |
+| 2641 | Parthapratim Pradhan | — | AdS/CFT, CFT, Geometric Gravity | 2 | 2026-07-30 |
+| 2642 | Pasquale Bosso | — | Quantum Gravity | 2 | 2026-07-04 |
+| 2643 | Patrick Hager | — | Asymptotic Symmetries | 2 | 2026-08-01 |
+| 2644 | Paul P. Sprenger | — | Quantum Gravity | 2 | 2026-09-10 |
+| 2645 | Paul Veltman | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-12-05 |
+| 2646 | Paul Wiegmann | — | CFT | 2 | 2026-12-19 |
+| 2647 | Pavel K. Kovtun | — | AdS/CFT | 2 | 2026-12-17 |
+| 2648 | Pawan Kumar Gupta | — | Asymptotic Symmetries | 2 | 2026-12-05 |
+| 2649 | Pawel Caputa | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-08-22 |
+| 2650 | Pedro Castellini Grand | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-08-22 |
+| 2651 | Pedro Martinez | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-17 |
+| 2652 | Pedro Schmied | — | AdS/CFT, CFT, String Theory | 2 | 2026-07-16 |
+| 2653 | Peng Wang | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-05-18 |
+| 2654 | Peng-Xiang Hao | — | AdS/CFT, CFT, Celestial Holography | 2 | 2026-10-08 |
+| 2655 | Peng-Yu Wu | — | Geometric Gravity | 2 | 2026-10-02 |
+| 2656 | Per Sundell | — | AdS/CFT, CFT | 2 | 2026-11-06 |
+| 2657 | Petar Petrasinovic | — | Quantum Gravity | 2 | 2026-12-05 |
+| 2658 | Petar Tadić | — | AdS/CFT | 2 | 2026-12-17 |
+| 2659 | Peter F. Barker | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2660 | Peter Skakunenko | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2661 | Peter Weck | — | String Theory | 2 | 2026-11-11 |
+| 2662 | Philine van Vliet | — | CFT | 2 | 2026-12-11 |
+| 2663 | Phuwadon Chunaksorn | — | AdS/CFT, CFT | 2 | 2026-06-24 |
+| 2664 | Piero Nicolini | — | Quantum Gravity | 2 | 2026-09-26 |
+| 2665 | Pieter Bomans | — | AdS/CFT, String Theory | 2 | 2026-10-02 |
+| 2666 | Pim van den Heuvel | — | Quantum Gravity | 2 | 2026-12-10 |
+| 2667 | Pinaki Patra | — | Quantum Gravity | 2 | 2026-06-18 |
+| 2668 | Ping Gao | — | AdS/CFT | 2 | 2026-12-16 |
+| 2669 | Piotr Kucharski | — | String Theory | 2 | 2026-11-07 |
+| 2670 | Piotr T. Grochowski | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2671 | Polina Petriakova | — | Quantum Gravity | 2 | 2026-10-30 |
+| 2672 | Pongwit Srisangyingcharoen | — | AdS/CFT, CFT | 2 | 2026-05-17 |
+| 2673 | Pouya Golmohammadi | — | Quantum Gravity | 2 | 2026-05-27 |
+| 2674 | Pralay Kumar Karmakar | — | AdS/CFT | 2 | 2026-07-10 |
+| 2675 | Pramod Shukla | — | String Theory | 2 | 2026-08-13 |
+| 2676 | Pranav Prasanthan | — | Geometric Gravity | 2 | 2026-07-03 |
+| 2677 | Pratik Roy | — | Entanglement & Geometry | 2 | 2026-07-11 |
+| 2678 | Pratika Dayal | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2679 | Pulastya Parekh | — | Celestial Holography | 2 | 2026-08-08 |
+| 2680 | Qi Chen | — | AdS/CFT, String Theory | 2 | 2026-11-27 |
+| 2681 | Qi-Feng Wu | — | Asymptotic Symmetries, CFT, Entanglement & Geometry | 2 | 2026-05-30 |
+| 2682 | Qian Xiang | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2683 | Qiaoyin Pan | — | AdS/CFT | 2 | 2026-05-28 |
+| 2684 | Qihong Huang | — | Quantum Gravity | 2 | 2026-05-30 |
+| 2685 | Qing-Guo Huang | — | Geometric Gravity | 2 | 2026-11-06 |
+| 2686 | Qingsong Li | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-06-17 |
+| 2687 | R. Ahl Laamara | — | AdS/CFT | 2 | 2026-12-06 |
+| 2688 | R. Cartas-Fuentevilla | — | Geometric Gravity | 2 | 2026-10-31 |
+| 2689 | R. Loganayagam | — | AdS/CFT, CFT | 2 | 2026-10-16 |
+| 2690 | R. V. Khakimov | — | CFT, Entanglement & Geometry | 2 | 2026-05-24 |
+| 2691 | Rafael Carrasco | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-10-24 |
+| 2692 | Rafael Carrasco Carmona | — | AdS/CFT | 2 | 2026-10-30 |
+| 2693 | Rafael Grossi | — | AdS/CFT | 2 | 2026-12-05 |
+| 2694 | Rafael Álvarez-García | — | String Theory | 2 | 2026-06-06 |
+| 2695 | Ragil Brand Tsafack Ndongmo | — | Geometric Gravity, Quantum Gravity | 2 | 2026-08-19 |
+| 2696 | Rahul Metya | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-08-22 |
+| 2697 | Rahul Roy | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-11-21 |
+| 2698 | Rainer Kaltenbaek | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2699 | Rajae Sammani | — | AdS/CFT | 2 | 2026-12-06 |
+| 2700 | Rajat Sharma | — | Quantum Gravity | 2 | 2026-10-30 |
+| 2701 | Raji Ashenafi Mamade | — | CFT, String Theory | 2 | 2026-08-14 |
+| 2702 | Ralph Jason Costales | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2703 | Ramadevi Pichai | — | String Theory | 2 | 2026-11-07 |
+| 2704 | Rana Zibakhsh | — | AdS/CFT, Entanglement & Geometry, Geometric Gravity, Quantum Gravity | 2 | 2026-10-03 |
+| 2705 | Ranveer Kumar Singh | — | String Theory | 2 | 2026-08-14 |
+| 2706 | Raphael Bousso | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-09-12 |
+| 2707 | Rashed Abu Hammour | — | Entanglement & Geometry | 2 | 2026-12-17 |
+| 2708 | Ratchaphat Nakarachinda | — | AdS/CFT, CFT | 2 | 2026-06-24 |
+| 2709 | Raz Monsonego | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-09-05 |
+| 2710 | Raúl Arias | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-12-17 |
+| 2711 | Raúl E. Arias | — | Entanglement & Geometry | 2 | 2026-11-19 |
+| 2712 | Renan B. Magalhães | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-09-24 |
+| 2713 | Reza Baghbani | — | Geometric Gravity, Quantum Gravity | 2 | 2026-10-15 |
+| 2714 | Ricardo Rodrigues | — | CFT | 2 | 2026-12-12 |
+| 2715 | Ricardo Stuardo | — | AdS/CFT, CFT, String Theory | 2 | 2026-10-02 |
+| 2716 | Richard Howl | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2717 | Riley Stewart | — | Asymptotic Symmetries | 2 | 2026-08-12 |
+| 2718 | Rishi Pokhrel | — | AdS/CFT | 2 | 2026-12-04 |
+| 2719 | Rita B. Neves | — | Quantum Gravity | 2 | 2026-08-01 |
+| 2720 | Rita Vadala | — | AdS/CFT, CFT | 2 | 2026-10-08 |
+| 2721 | Ritam Basu | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-10-03 |
+| 2722 | Robert Bourne | — | AdS/CFT, CFT | 2 | 2026-07-04 |
+| 2723 | Robert Brandenberger | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2724 | Robert M. Wald | — | AdS/CFT | 2 | 2026-09-12 |
+| 2725 | Robert Penna | — | CFT | 2 | 2026-09-18 |
+| 2726 | Roberta Angius | — | String Theory | 2 | 2026-07-04 |
+| 2727 | Roberto Conti | — | Quantum Gravity | 2 | 2026-11-19 |
+| 2728 | Roberto Volpato | — | CFT | 2 | 2026-09-05 |
+| 2729 | Robin Karlsson | — | AdS/CFT, CFT | 2 | 2026-07-30 |
+| 2730 | Robin Oberfrank | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2731 | Rodolfo Véliz | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-05-28 |
+| 2732 | Rodrigo Andrade e Silva | — | Quantum Gravity | 2 | 2026-09-03 |
+| 2733 | Rodrigo Olea | — | AdS/CFT, Geometric Gravity, String Theory | 2 | 2026-11-19 |
+| 2734 | Rodrigo Santos Bufalo | — | Entanglement & Geometry | 2 | 2026-08-20 |
+| 2735 | Rodrigo von Marttens | — | AdS/CFT, String Theory | 2 | 2026-10-02 |
+| 2736 | Roger Morales | — | CFT, String Theory | 2 | 2026-07-18 |
+| 2737 | Roji Pius | — | AdS/CFT, CFT, Quantum Gravity, String Theory | 2 | 2026-10-10 |
+| 2738 | Romain Piron | — | CFT, String Theory | 2 | 2026-08-29 |
+| 2739 | Roman Konoplya | — | Quantum Gravity | 2 | 2026-06-17 |
+| 2740 | Roman Stemplowski | — | AdS/CFT, String Theory | 2 | 2026-08-27 |
+| 2741 | Rome Samanta | — | String Theory | 2 | 2026-08-22 |
+| 2742 | Romina Ballesteros | — | Celestial Holography, String Theory | 2 | 2026-12-05 |
+| 2743 | Ron Folman | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2744 | Rong-Xin Miao | — | AdS/CFT | 2 | 2026-07-02 |
+| 2745 | Rory O'Dwyer | — | Quantum Gravity, String Theory | 2 | 2026-09-04 |
+| 2746 | Rudranil Basu | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-06-06 |
+| 2747 | Ruggero Noris | — | AdS/CFT, String Theory | 2 | 2026-11-19 |
+| 2748 | Rumi Hasegawa | — | AdS/CFT, Quantum Gravity | 2 | 2026-05-17 |
+| 2749 | Rundong Tang | — | Quantum Gravity | 2 | 2026-12-17 |
+| 2750 | Ryan J Marshman | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2751 | Ryan Rizaldy | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2752 | Ryo Adachi | — | AdS/CFT, Quantum Gravity | 2 | 2026-05-17 |
+| 2753 | Ryohei Kobayashi | — | AdS/CFT, Entanglement & Geometry, Quantum Gravity | 2 | 2026-12-10 |
+| 2754 | Ryosuke Yoshii | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2755 | Ryota Maeda | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-06-19 |
+| 2756 | Rémi Rhodes | — | CFT | 2 | 2026-10-05 |
+| 2757 | S. -H. Henry Tye | — | String Theory | 2 | 2026-08-12 |
+| 2758 | S. González-Salud | — | Geometric Gravity | 2 | 2026-10-31 |
+| 2759 | S. Mosaddegh | — | Quantum Gravity | 2 | 2026-07-31 |
+| 2760 | S. Saoud | — | AdS/CFT | 2 | 2026-12-06 |
+| 2761 | S. Shankaranarayanan | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-08-10 |
+| 2762 | Saad Eddine Baddis | — | AdS/CFT | 2 | 2026-11-14 |
+| 2763 | Sabrina Pasterski | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-11-14 |
+| 2764 | Sachin Chauhan | — | String Theory | 2 | 2026-11-07 |
+| 2765 | Sachin Grover | — | Celestial Holography | 2 | 2026-09-10 |
+| 2766 | Sachin Jain | — | CFT | 2 | 2026-08-21 |
+| 2767 | Sadia Zahid | — | Geometric Gravity | 2 | 2026-09-10 |
+| 2768 | Saeed Fakhry | — | Quantum Gravity | 2 | 2026-07-25 |
+| 2769 | Safiqul Islam | — | Entanglement & Geometry | 2 | 2026-08-27 |
+| 2770 | Safyan Mukhtar | — | Entanglement & Geometry | 2 | 2026-08-27 |
+| 2771 | Sagar Shrivastava | — | CFT | 2 | 2026-11-20 |
+| 2772 | Saibal Ray | — | Entanglement & Geometry | 2 | 2026-12-09 |
+| 2773 | Saikat Sur | — | Entanglement & Geometry | 2 | 2026-07-01 |
+| 2774 | Saleh Mahamat | — | Geometric Gravity, Quantum Gravity | 2 | 2026-08-19 |
+| 2775 | Salvatore Raucci | — | String Theory | 2 | 2026-07-02 |
+| 2776 | Sami Kaya | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-09-12 |
+| 2777 | Samira Elghaayda | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2778 | Samuel Kováčik | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2779 | Samuele Silveravalle | — | Entanglement & Geometry | 2 | 2026-11-19 |
+| 2780 | Sanjay Raman | — | Quantum Gravity | 2 | 2026-07-25 |
+| 2781 | Santanu Singh | — | CFT, Entanglement & Geometry | 2 | 2026-08-07 |
+| 2782 | Sara F. Uria | — | Quantum Gravity | 2 | 2026-09-12 |
+| 2783 | Sare Khoshdooni | — | Entanglement & Geometry | 2 | 2026-12-16 |
+| 2784 | Satyabrata Datta | — | String Theory | 2 | 2026-08-22 |
+| 2785 | Saul A. Teukolsky | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-10-24 |
+| 2786 | Saulo Carneiro | — | AdS/CFT, String Theory | 2 | 2026-10-02 |
+| 2787 | Saurya Das | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2788 | Savan Kharel | — | AdS/CFT | 2 | 2026-09-19 |
+| 2789 | Sayan Das | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-06-06 |
+| 2790 | Sayan Kar | — | Entanglement & Geometry | 2 | 2026-12-12 |
+| 2791 | Sašo Grozdanov | — | AdS/CFT, Celestial Holography | 2 | 2026-06-12 |
+| 2792 | Sean A. Hartnoll | — | AdS/CFT, Entanglement & Geometry, String Theory | 2 | 2026-12-03 |
+| 2793 | Sebastian Franco | — | String Theory | 2 | 2026-10-08 |
+| 2794 | Sebastian Harris | — | CFT | 2 | 2026-12-12 |
+| 2795 | Sebastian Murk | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2796 | Sebastiano Bernuzzi | — | Asymptotic Symmetries, Celestial Holography | 2 | 2026-12-03 |
+| 2797 | Sejin Kim | — | AdS/CFT | 2 | 2026-11-11 |
+| 2798 | Semanti Dutta | — | AdS/CFT, CFT, Entanglement & Geometry | 2 | 2026-06-18 |
+| 2799 | Sen Guo | — | Entanglement & Geometry | 2 | 2026-07-01 |
+| 2800 | Seok Kim | — | AdS/CFT, CFT | 2 | 2026-09-19 |
+| 2801 | Seongmin Jeon | — | String Theory | 2 | 2026-07-09 |
+| 2802 | Sercan Hüsnügil | — | AdS/CFT, Asymptotic Symmetries, Celestial Holography | 2 | 2026-07-23 |
+| 2803 | Sergei G. Ovchinnikov | — | AdS/CFT, Geometric Gravity, String Theory | 2 | 2026-12-16 |
+| 2804 | Sergio Patiño-López | — | Celestial Holography, String Theory | 2 | 2026-12-05 |
+| 2805 | Seyed Ehsan Qoreishi | — | String Theory | 2 | 2026-07-31 |
+| 2806 | Shafaq Gulzar Elahi | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2807 | Shahin Mamedov | — | Quantum Gravity | 2 | 2026-07-15 |
+| 2808 | Shaojie Liu | — | AdS/CFT | 2 | 2026-10-08 |
+| 2809 | Shaoqi Hou | — | Asymptotic Symmetries | 2 | 2026-12-12 |
+| 2810 | Sharang Rajesh Iyer | — | Celestial Holography | 2 | 2026-09-10 |
+| 2811 | Shatarupa Maity | — | Quantum Gravity | 2 | 2026-06-18 |
+| 2812 | Shengjing Xu | — | Quantum Gravity | 2 | 2026-09-18 |
+| 2813 | Shi Chen | — | String Theory | 2 | 2026-12-05 |
+| 2814 | Shi-Lin Wan | — | String Theory | 2 | 2026-10-22 |
+| 2815 | Shilpa Nandi | — | Quantum Gravity | 2 | 2026-06-18 |
+| 2816 | Shinji Shimasaki | — | AdS/CFT, String Theory | 2 | 2026-07-30 |
+| 2817 | Shinji Tsujikawa | — | Asymptotic Symmetries | 2 | 2026-12-05 |
+| 2818 | Shinya Tomizawa | — | Entanglement & Geometry | 2 | 2026-12-11 |
+| 2819 | Shion Yamashika | — | CFT | 2 | 2026-09-17 |
+| 2820 | Shivam K. Sharma | — | AdS/CFT | 2 | 2026-12-19 |
+| 2821 | Shonosuke Takeshita | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-09-12 |
+| 2822 | Shota Suzuki | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-09-18 |
+| 2823 | Shouryya Ray | — | Quantum Gravity | 2 | 2026-07-23 |
+| 2824 | Shuai Qi | — | Quantum Gravity | 2 | 2026-12-19 |
+| 2825 | Shuang-Yong Zhou | — | String Theory | 2 | 2026-10-22 |
+| 2826 | Shubham Kala | — | Quantum Gravity | 2 | 2026-07-18 |
+| 2827 | Shubhang Dadhich | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2828 | Shunichiro Kinoshita | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2829 | Shunta Takahashi | — | AdS/CFT, CFT, Celestial Holography | 2 | 2026-10-08 |
+| 2830 | Shunya Adachi | — | CFT | 2 | 2026-10-15 |
+| 2831 | Shuta Ishigaki | — | AdS/CFT | 2 | 2026-07-25 |
+| 2832 | Shyamalee Bora | — | AdS/CFT | 2 | 2026-07-10 |
+| 2833 | Sidan A | — | Quantum Gravity | 2 | 2026-07-04 |
+| 2834 | Siddharth Dwivedi | — | Entanglement & Geometry | 2 | 2026-11-11 |
+| 2835 | Silas Mezger | — | Quantum Gravity | 2 | 2026-09-10 |
+| 2836 | Silvia Gasparotto | — | Asymptotic Symmetries | 2 | 2026-08-28 |
+| 2837 | Simon Baier | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2838 | Simon Caron-Huot | — | CFT, String Theory | 2 | 2026-07-18 |
+| 2839 | Simone Corbo | — | String Theory | 2 | 2026-08-13 |
+| 2840 | Simran Sain | — | Entanglement & Geometry | 2 | 2026-11-11 |
+| 2841 | Sneha Pradhan | — | Entanglement & Geometry | 2 | 2026-09-26 |
+| 2842 | Sodabe Nasirimoghadam | — | Entanglement & Geometry | 2 | 2026-05-23 |
+| 2843 | Sofia Qvarfort | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2844 | Soma Elek | — | CFT | 2 | 2026-08-27 |
+| 2845 | Song Cheng | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-08-22 |
+| 2846 | Songsong Pan | — | AdS/CFT | 2 | 2026-12-12 |
+| 2847 | Songyuan Li | — | CFT | 2 | 2026-10-09 |
+| 2848 | Sougato Bose | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2849 | Soumya Adhikari | — | AdS/CFT, String Theory | 2 | 2026-09-05 |
+| 2850 | Soumya Jana | — | Entanglement & Geometry | 2 | 2026-12-12 |
+| 2851 | Sourav Chaudhary | — | Entanglement & Geometry | 2 | 2026-11-04 |
+| 2852 | Sourish Banerjee | — | AdS/CFT, Celestial Holography | 2 | 2026-10-31 |
+| 2853 | Souvik Bera | — | AdS/CFT, String Theory | 2 | 2026-05-31 |
+| 2854 | Souvik Paul | — | Quantum Gravity | 2 | 2026-07-08 |
+| 2855 | Spyros Sotiriadis | — | Entanglement & Geometry | 2 | 2026-12-10 |
+| 2856 | Srijit Bhattacharjee | — | Entanglement & Geometry | 2 | 2026-12-03 |
+| 2857 | Sriram Bharadwaj | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-07-24 |
+| 2858 | Stathis Vitouladitis | — | Entanglement & Geometry | 2 | 2026-11-12 |
+| 2859 | Stefan Czimek | — | Geometric Gravity | 2 | 2026-10-29 |
+| 2860 | Stefania De Matteo | — | Quantum Gravity | 2 | 2026-09-12 |
+| 2861 | Stefano Bellucci | — | Quantum Gravity | 2 | 2026-09-12 |
+| 2862 | Stefano Viaggiu | — | Geometric Gravity | 2 | 2026-12-10 |
+| 2863 | Stephan Stieberger | — | Celestial Holography | 2 | 2026-09-10 |
+| 2864 | Stephanie Baines | — | Quantum Gravity, String Theory | 2 | 2026-05-28 |
+| 2865 | Subhadeep De | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2866 | Subham Dutta Chowdhury | — | AdS/CFT, CFT, Celestial Holography | 2 | 2026-08-21 |
+| 2867 | Subir Sachdev | — | CFT, Entanglement & Geometry | 2 | 2026-08-07 |
+| 2868 | Sudan Hansraj | — | Entanglement & Geometry | 2 | 2026-10-23 |
+| 2869 | Suman Das | — | AdS/CFT, Quantum Gravity | 2 | 2026-07-16 |
+| 2870 | Sumilan Banerjee | — | CFT, Entanglement & Geometry | 2 | 2026-08-07 |
+| 2871 | Sumit Banik | — | AdS/CFT, String Theory | 2 | 2026-05-31 |
+| 2872 | Sunil Sake | — | AdS/CFT, Quantum Gravity | 2 | 2026-11-05 |
+| 2873 | Suprakash Paul | — | AdS/CFT, CFT | 2 | 2026-08-15 |
+| 2874 | Supratim Halder | — | AdS/CFT, CFT | 2 | 2026-09-17 |
+| 2875 | Suprit Singh | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2876 | Surajit Bera | — | CFT, Entanglement & Geometry | 2 | 2026-08-07 |
+| 2877 | Suriyah Rajalingam Kannagi | — | AdS/CFT, CFT, String Theory | 2 | 2026-07-10 |
+| 2878 | Suting Zhao | — | AdS/CFT, CFT | 2 | 2026-11-07 |
+| 2879 | Swagata Bhattacharyya | — | String Theory | 2 | 2026-08-13 |
+| 2880 | Swarnim Shashank | — | Quantum Gravity | 2 | 2026-12-09 |
+| 2881 | Sérgio V. M. C. B. Xavier | — | String Theory | 2 | 2026-11-14 |
+| 2882 | T. M. Crispim | — | Entanglement & Geometry | 2 | 2026-12-10 |
+| 2883 | Tadashi Okazaki | — | AdS/CFT, String Theory | 2 | 2026-12-04 |
+| 2884 | Tadeusz Adach | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2885 | Taishi Kawamoto | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-07-16 |
+| 2886 | Takanori Ishii | — | AdS/CFT, Quantum Gravity | 2 | 2026-05-17 |
+| 2887 | Takuya Yoda | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-07-02 |
+| 2888 | Tal Schwartzman | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-09-05 |
+| 2889 | Tanay K. Dey | — | AdS/CFT | 2 | 2026-12-04 |
+| 2890 | Tanmay Kumar Poddar | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2891 | Taoufik Ouali | — | Entanglement & Geometry, Geometric Gravity, Quantum Gravity | 2 | 2026-08-06 |
+| 2892 | Tarek Anous | — | AdS/CFT | 2 | 2026-10-30 |
+| 2893 | Tatsuya Daniel | — | String Theory | 2 | 2026-07-25 |
+| 2894 | Ted Jacobson | — | Quantum Gravity | 2 | 2026-09-03 |
+| 2895 | Temple He | — | Asymptotic Symmetries | 2 | 2026-06-13 |
+| 2896 | Teruaki Suyama | — | Geometric Gravity | 2 | 2026-11-06 |
+| 2897 | Theodore Bertrand | — | AdS/CFT, CFT | 2 | 2026-10-02 |
+| 2898 | Thiago Fleury | — | AdS/CFT, String Theory | 2 | 2026-11-25 |
+| 2899 | Thibaut Coudarchet | — | String Theory | 2 | 2026-11-27 |
+| 2900 | Thomas Bouetou Bouetou | — | Geometric Gravity, Quantum Gravity | 2 | 2026-08-19 |
+| 2901 | Thomas Faulkner | — | Entanglement & Geometry | 2 | 2026-12-19 |
+| 2902 | Thomas Junkai Wang | — | String Theory | 2 | 2026-06-18 |
+| 2903 | Thomas Koutsikos | — | Quantum Gravity | 2 | 2026-08-13 |
+| 2904 | Thomas Kögel | — | Entanglement & Geometry, Quantum Gravity | 2 | 2026-12-05 |
+| 2905 | Thomas W. Grimm | — | Quantum Gravity, String Theory | 2 | 2026-12-12 |
+| 2906 | Tian Zhou | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2907 | Timoleon Crepin Kofane | — | Geometric Gravity, Quantum Gravity | 2 | 2026-08-19 |
+| 2908 | Timothy Cohen | — | Asymptotic Symmetries | 2 | 2026-08-01 |
+| 2909 | Timothy Kovachy | — | Quantum Gravity | 2 | 2026-10-08 |
+| 2910 | Tinhong Shen | — | CFT | 2 | 2026-06-11 |
+| 2911 | Titus Lupu | — | CFT | 2 | 2026-10-08 |
+| 2912 | Tiziano Gaudio | — | CFT | 2 | 2026-09-03 |
+| 2913 | Tom Banks | — | Quantum Gravity | 2 | 2026-07-04 |
+| 2914 | Tom Rudelius | — | Quantum Gravity, String Theory | 2 | 2026-09-05 |
+| 2915 | Tom Wetzstein | — | AdS/CFT, CFT, Celestial Holography | 2 | 2026-12-10 |
+| 2916 | Tomasz R. Taylor | — | CFT | 2 | 2026-12-19 |
+| 2917 | Tommaso Marini | — | Quantum Gravity | 2 | 2026-10-30 |
+| 2918 | Tomohiro Harada | — | AdS/CFT, Entanglement & Geometry | 2 | 2026-10-07 |
+| 2919 | Tonatiuh Matos | — | Asymptotic Symmetries, Entanglement & Geometry | 2 | 2026-10-23 |
+| 2920 | Tong Liu | — | Entanglement & Geometry | 2 | 2026-07-01 |
+| 2921 | Torben Skrzypek | — | String Theory | 2 | 2026-11-21 |
+| 2922 | Toshiki Onagi | — | CFT | 2 | 2026-10-31 |
 | 2923 | Ulisses Portugal | — | String Theory | 2 | 2026-07-04 |
 | 2924 | Urbasi Sinha | — | Quantum Gravity | 2 | 2026-10-08 |
 | 2925 | V. B. Bezerra | — | Geometric Gravity | 2 | 2026-07-02 |
