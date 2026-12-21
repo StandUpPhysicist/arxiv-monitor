@@ -940,6 +940,16 @@
     "last_seen": "2026-12-10"
   },
   {
+    "name": "Andreas Schachner",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "String Theory"
+    ],
+    "count": 8,
+    "last_seen": "2026-12-21"
+  },
+  {
     "name": "Carlos Nunez",
     "institution": "",
     "topics": [
@@ -1394,16 +1404,6 @@
     "last_seen": "2026-12-20"
   },
   {
-    "name": "Andreas Schachner",
-    "institution": "",
-    "topics": [
-      "AdS/CFT",
-      "String Theory"
-    ],
-    "count": 7,
-    "last_seen": "2026-12-19"
-  },
-  {
     "name": "Arjun Bagchi",
     "institution": "",
     "topics": [
@@ -1756,6 +1756,17 @@
     ],
     "count": 7,
     "last_seen": "2026-11-18"
+  },
+  {
+    "name": "Stefano Giusto",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "CFT",
+      "String Theory"
+    ],
+    "count": 7,
+    "last_seen": "2026-12-21"
   },
   {
     "name": "Sunandan Gangopadhyay",
@@ -3084,17 +3095,6 @@
     ],
     "count": 6,
     "last_seen": "2026-11-14"
-  },
-  {
-    "name": "Stefano Giusto",
-    "institution": "",
-    "topics": [
-      "AdS/CFT",
-      "CFT",
-      "String Theory"
-    ],
-    "count": 6,
-    "last_seen": "2026-09-20"
   },
   {
     "name": "Subham Roy",
@@ -5143,6 +5143,15 @@
     "last_seen": "2026-11-21"
   },
   {
+    "name": "Bogdan Stefański",
+    "institution": "",
+    "topics": [
+      "CFT"
+    ],
+    "count": 4,
+    "last_seen": "2026-12-21"
+  },
+  {
     "name": "Bowen Chen",
     "institution": "",
     "topics": [
@@ -6696,6 +6705,16 @@
     ],
     "count": 4,
     "last_seen": "2026-10-11"
+  },
+  {
+    "name": "Rodolfo Russo",
+    "institution": "",
+    "topics": [
+      "CFT",
+      "String Theory"
+    ],
+    "count": 4,
+    "last_seen": "2026-12-21"
   },
   {
     "name": "Rolando Ramirez Camasca",
@@ -8691,15 +8710,6 @@
     ],
     "count": 3,
     "last_seen": "2026-09-19"
-  },
-  {
-    "name": "Bogdan Stefański",
-    "institution": "",
-    "topics": [
-      "CFT"
-    ],
-    "count": 3,
-    "last_seen": "2026-09-25"
   },
   {
     "name": "Boris A. Khanikati",
@@ -14293,15 +14303,6 @@
     "last_seen": "2026-09-20"
   },
   {
-    "name": "Rodolfo Russo",
-    "institution": "",
-    "topics": [
-      "CFT"
-    ],
-    "count": 3,
-    "last_seen": "2026-06-21"
-  },
-  {
     "name": "Rodrigo Schmidt Pitombo",
     "institution": "",
     "topics": [
@@ -16981,6 +16982,16 @@
     "last_seen": "2026-08-06"
   },
   {
+    "name": "Özgür Sarıoğlu",
+    "institution": "",
+    "topics": [
+      "AdS/CFT",
+      "String Theory"
+    ],
+    "count": 3,
+    "last_seen": "2026-12-21"
+  },
+  {
     "name": "Časlav Brukner",
     "institution": "",
     "topics": [
@@ -19638,6 +19649,16 @@
     ],
     "count": 2,
     "last_seen": "2026-12-19"
+  },
+  {
+    "name": "David Maibach",
+    "institution": "",
+    "topics": [
+      "Asymptotic Symmetries",
+      "Celestial Holography"
+    ],
+    "count": 2,
+    "last_seen": "2026-12-21"
   },
   {
     "name": "David Rivera-Betancour",
@@ -29887,16 +29908,6 @@
     "last_seen": "2026-12-03"
   },
   {
-    "name": "Özgür Sarıoğlu",
-    "institution": "",
-    "topics": [
-      "AdS/CFT",
-      "String Theory"
-    ],
-    "count": 2,
-    "last_seen": "2026-12-09"
-  },
-  {
     "name": "A. A. Tseytlin",
     "institution": "",
     "topics": [
@@ -30338,6 +30349,16 @@
     "last_seen": "2026-05-25"
   },
   {
+    "name": "Anthony Houppe",
+    "institution": "",
+    "topics": [
+      "CFT",
+      "String Theory"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-21"
+  },
+  {
     "name": "Antoine Dierckx",
     "institution": "",
     "topics": [
@@ -30699,6 +30720,15 @@
     "last_seen": "2026-12-09"
   },
   {
+    "name": "Carlos R. Mafra",
+    "institution": "",
+    "topics": [
+      "String Theory"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-21"
+  },
+  {
     "name": "Chanju Kim",
     "institution": "",
     "topics": [
@@ -30890,16 +30920,6 @@
     ],
     "count": 1,
     "last_seen": "2026-06-15"
-  },
-  {
-    "name": "David Maibach",
-    "institution": "",
-    "topics": [
-      "Asymptotic Symmetries",
-      "Celestial Holography"
-    ],
-    "count": 1,
-    "last_seen": "2026-08-17"
   },
   {
     "name": "David Ridout",
@@ -31140,6 +31160,16 @@
     ],
     "count": 1,
     "last_seen": "2026-11-16"
+  },
+  {
+    "name": "Francesco Gozzini",
+    "institution": "",
+    "topics": [
+      "Asymptotic Symmetries",
+      "Celestial Holography"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-21"
   },
   {
     "name": "Francisco Bento Lustosa",
@@ -31865,6 +31895,15 @@
     ],
     "count": 1,
     "last_seen": "2026-12-07"
+  },
+  {
+    "name": "John C. Baez",
+    "institution": "",
+    "topics": [
+      "String Theory"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-21"
   },
   {
     "name": "Jorge Ovalle",
